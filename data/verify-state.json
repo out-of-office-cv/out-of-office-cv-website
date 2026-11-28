@@ -7665,5 +7665,53 @@
   "scott-ryan|Adjunct Professor|University of Canberra|null": {
     "last_examined_at": "2026-11-27T15:15:55.856Z",
     "attempts": 1
+  },
+  "brendan-smyth|Adviser|Office of Senator Amanda Vanstone|null": {
+    "last_examined_at": "2026-11-28T15:15:19.305Z",
+    "attempts": 1
+  },
+  "brendan-smyth|Adviser|Office of Peter Reith|null": {
+    "last_examined_at": "2026-11-28T15:15:19.305Z",
+    "attempts": 1
+  },
+  "brendan-smyth|Member for Brindabella|Australian Capital Territory Legislative Assembly|1998-02-21": {
+    "last_examined_at": "2026-11-28T15:15:19.305Z",
+    "attempts": 1
+  },
+  "brendan-smyth|Leader of the Opposition|Australian Capital Territory Legislative Assembly|null": {
+    "last_examined_at": "2026-11-28T15:15:19.305Z",
+    "attempts": 1
+  },
+  "alan-steedman|Chair|Industry Transition Task Force (Victorian Government)|null": {
+    "last_examined_at": "2026-11-28T15:15:19.305Z",
+    "attempts": 1
+  },
+  "alan-steedman|Chair|Victorian Firearms Consultative Committee|null": {
+    "last_examined_at": "2026-11-28T15:15:19.305Z",
+    "attempts": 1
+  },
+  "alan-steedman|Chair|Commonwealth Consultative Committee on Firearms|null": {
+    "last_examined_at": "2026-11-28T15:15:19.305Z",
+    "attempts": 1
+  },
+  "david-bushby|Director|Council of Small Business Organisations Australia|null": {
+    "last_examined_at": "2026-11-28T15:15:19.305Z",
+    "attempts": 1
+  },
+  "jan-mclucas|Independent Director, Advisory Board|Australian Institute of Tropical Health and Medicine|null": {
+    "last_examined_at": "2026-11-28T15:15:19.305Z",
+    "attempts": 1
+  },
+  "mal-brough|President|Liberal Party of Australia (Queensland Division)|2008-05-31": {
+    "last_examined_at": "2026-11-28T15:15:19.305Z",
+    "attempts": 1
+  },
+  "mathias-cormann|Steering Committee Member|Council for Inclusive Capitalism|null": {
+    "last_examined_at": "2026-11-28T15:15:19.305Z",
+    "attempts": 1
+  },
+  "penny-wright|Child and Young Person's Visitor|Office of the Guardian for Children and Young People (South Australia)|2018-02-26": {
+    "last_examined_at": "2026-11-28T15:15:19.305Z",
+    "attempts": 1
   }
 }
