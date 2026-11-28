@@ -54420,7 +54420,12 @@
     "sources": [
       "https://os-data.s3-ap-southeast-2.amazonaws.com/aithm-jcu-edu-au/bundle8/online_version_jcu_aithm_ar_2023-lr.pdf"
     ],
-    "pollie_slug": "jan-mclucas"
+    "pollie_slug": "jan-mclucas",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The cited AITHM (James Cook University) 2023 annual report lists 'The Hon. Jan McLucas, Independent Board Director' under 'Advisory Board members'. The honorific and organisation fit the former Queensland senator. No start or end date was established."
+    }
   },
   {
     "role": "Child and Young Person's Visitor",
@@ -54428,20 +54433,32 @@
     "category": "Government, Public Administration & Civil Service",
     "sources": [
       "https://gcyp.sa.gov.au/wordpress/wp-content/uploads/2021/04/GCYP-Annual-Report-2018-19.pdf",
-      "https://gcyp.sa.gov.au/2021/08/24/guardian-resigns-from-her-role-of-child-and-young-persons-visitor/"
+      "https://gcyp.sa.gov.au/2021/08/24/guardian-resigns-from-her-role-of-child-and-young-persons-visitor/",
+      "https://gcyp.sa.gov.au/?p=9161"
     ],
     "start_date": "2018-02-26",
     "end_date": "2021-08-23",
-    "pollie_slug": "penny-wright"
+    "pollie_slug": "penny-wright",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Office of the Guardian's 2018-19 Annual Report (section 2.3) states: 'Penny Wright was appointed the inaugural Child and Young Person's Visitor (CYPV) on 26 February 2018 until 9 July 2022.' The office's statement of 24 August 2021 quotes her: 'I resigned from the role of Child and Young Person's Visitor, on 23rd August.' The office's 10 July 2017 announcement describes her as a former South Australian Senator."
+    }
   },
   {
     "role": "Steering Committee Member",
     "organisation": "Council for Inclusive Capitalism",
     "category": "Nonprofit, NGO and Charity",
     "sources": [
-      "https://www.inclusivecapitalism.com/news-insights/council-for-inclusive-capitalism-convenes-global-ceos-and-faith-leaders-to-advance-a-more-inclusive-and-sustainable-economy/"
+      "https://www.inclusivecapitalism.com/news-insights/council-for-inclusive-capitalism-convenes-global-ceos-and-faith-leaders-to-advance-a-more-inclusive-and-sustainable-economy/",
+      "https://www.inclusivecapitalism.com/our-advisors/steering-committee/"
     ],
-    "pollie_slug": "mathias-cormann"
+    "pollie_slug": "mathias-cormann",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The cited Council for Inclusive Capitalism release of 24 March 2023 lists 'Mathias Cormann, Secretary-General, OECD' among 'Council steering committee members in attendance'. The Council's Steering Committee page also lists him."
+    }
   },
   {
     "role": "Director",
@@ -54449,9 +54466,15 @@
     "category": "Nonprofit, NGO and Charity",
     "sources": [
       "https://www.theadviser.com.au/broker/49107-cafba-chief-elected-to-small-business-peak-body-board",
-      "https://cosboa.org.au/post/cosboa-welcomes-new-board-and-recognises-outgoing-chair-matthew-addison/"
+      "https://cosboa.org.au/post/cosboa-welcomes-new-board-and-recognises-outgoing-chair-matthew-addison/",
+      "https://www.theadviser.com.au/broker/44727-cafba-appoints-new-ceo-after-11-years"
     ],
-    "pollie_slug": "david-bushby"
+    "pollie_slug": "david-bushby",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "COSBOA's release 'COSBOA welcomes new board' names 'David Bushby, Chief Executive Officer, Commercial & Asset Finance Brokers Association of Australia (CAFBA)' among the elected directors. The Adviser likewise reports that 'David Bushby has been elected to the Council of Small Business Organisations Australia (COSBOA) board' after its 2026 AGM. Identity is confirmed by The Adviser's report on his CAFBA appointment, which says the new CEO 'served as a federal senator for Tasmania from 2007–19'."
+    }
   },
   {
     "role": "President",
@@ -54463,13 +54486,21 @@
     ],
     "start_date": "2008-05-31",
     "end_date": "2008-09-26",
-    "pollie_slug": "mal-brough"
+    "pollie_slug": "mal-brough",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ABC News (31 May 2008) reports that former Howard government minister Mal Brough comfortably won the Queensland Liberal Party presidency at the state convention in Brisbane, defeating former president Gary Spence. This was between his two parliamentary stints. The end date of 2008-09-26 rests on Wikipedia, which cites the Brisbane Times article 'Brough quits Liberal presidency'."
+    }
   },
   {
     "role": "Chair",
     "organisation": "Industry Transition Task Force (Victorian Government)",
     "category": "Agriculture, Forestry & Fisheries",
-    "sources": ["https://littledarwin.blogspot.com/2024/08/pete-steedmans-last-ride-latest.html"],
+    "sources": [
+      "https://littledarwin.blogspot.com/2024/08/pete-steedmans-last-ride-latest.html",
+      "https://www.parliament.vic.gov.au/parliamentary-activity/hansard/hansard-details/HANSARD-2145855009-28049"
+    ],
     "pollie_slug": "alan-steedman"
   },
   {
@@ -54491,33 +54522,62 @@
     "organisation": "Office of Senator Amanda Vanstone",
     "category": "Politics, Campaigning & Party Operations",
     "sources": [
-      "https://region.com.au/international-commissioner-helping-canberra-to-fly-high/262740/"
+      "https://region.com.au/international-commissioner-helping-canberra-to-fly-high/262740/",
+      "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf"
     ],
-    "pollie_slug": "brendan-smyth"
+    "pollie_slug": "brendan-smyth",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The cited Region profile says that Mr Smyth, 'after losing the normally safe Labor seat, went to work as an adviser for former SA Liberal Senator Amanda Vanstone and former Liberal MP Peter Reith'. It places this before his 1998 election to the ACT Assembly. The ACT Legislative Assembly's members list records 'Ministerial Adviser' in his earlier background, but does not name Vanstone. The source gives no exact dates for the role."
+    }
   },
   {
     "role": "Adviser",
     "organisation": "Office of Peter Reith",
     "category": "Politics, Campaigning & Party Operations",
     "sources": [
-      "https://region.com.au/international-commissioner-helping-canberra-to-fly-high/262740/"
+      "https://region.com.au/international-commissioner-helping-canberra-to-fly-high/262740/",
+      "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf"
     ],
-    "pollie_slug": "brendan-smyth"
+    "pollie_slug": "brendan-smyth",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The cited Region profile says that Mr Smyth, 'after losing the normally safe Labor seat, went to work as an adviser for former SA Liberal Senator Amanda Vanstone and former Liberal MP Peter Reith'. It places this before his 1998 election to the ACT Assembly. The ACT Legislative Assembly's members list records 'Ministerial Adviser' in his earlier background, but does not name Reith. The source gives no exact dates for the role."
+    }
   },
   {
     "role": "Member for Brindabella",
     "organisation": "Australian Capital Territory Legislative Assembly",
     "category": "Politics, Campaigning & Party Operations",
-    "sources": ["https://en.wikipedia.org/wiki/Brendan_Smyth_(politician)"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brendan_Smyth_(politician)",
+      "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf",
+      "https://region.com.au/international-commissioner-helping-canberra-to-fly-high/262740/"
+    ],
     "start_date": "1998-02-21",
     "end_date": "2016-07-15",
-    "pollie_slug": "brendan-smyth"
+    "pollie_slug": "brendan-smyth",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ACT Legislative Assembly's 7th Assembly members list has 'BRENDAN SMYTH MLA, Canberra Liberals, Brindabella', 'Elected 17 March 1998', re-elected 2001, 2004 and 2008, and 'Federal Member for Canberra (1995-1996)'. Wikipedia and Region confirm he served until July 2016. The recorded start date of 21 February 1998 is the election day, while 17 March 1998 appears to be the date the result was declared, so the dates are unchanged."
+    }
   },
   {
     "role": "Leader of the Opposition",
     "organisation": "Australian Capital Territory Legislative Assembly",
     "category": "Politics, Campaigning & Party Operations",
-    "sources": ["https://en.wikipedia.org/wiki/Brendan_Smyth_(politician)"],
-    "pollie_slug": "brendan-smyth"
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brendan_Smyth_(politician)",
+      "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf"
+    ],
+    "pollie_slug": "brendan-smyth",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ACT Legislative Assembly's 7th Assembly members list records 'Leader of the Opposition (2002-2006)' for Brendan Smyth. Wikipedia agrees: 'From 2002 to 2006 Smyth was the ACT Leader of the Opposition'."
+    }
   }
 ]
