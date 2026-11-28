@@ -54579,5 +54579,12 @@
       "by": "claude",
       "note": "The ACT Legislative Assembly's 7th Assembly members list records 'Leader of the Opposition (2002-2006)' for Brendan Smyth. Wikipedia agrees: 'From 2002 to 2006 Smyth was the ACT Leader of the Opposition'."
     }
+  },
+  {
+    "role": "Retired",
+    "organisation": "Retired",
+    "category": "Retired",
+    "sources": ["http://www.arthurgietzelt.com.au/biography.html"],
+    "pollie_slug": "arthur-gietzelt"
   }
 ]
