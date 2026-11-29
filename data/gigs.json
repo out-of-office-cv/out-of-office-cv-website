@@ -54586,5 +54586,90 @@
     "category": "Retired",
     "sources": ["http://www.arthurgietzelt.com.au/biography.html"],
     "pollie_slug": "arthur-gietzelt"
+  },
+  {
+    "role": "Member, Victorian Consumer Advisory Committee",
+    "organisation": "Alzheimer's Australia",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.gg.gov.au/sites/default/files/2020-02/ad18_media_notes_-_oam_m_-_r.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.gg.gov.au/sites/default/files/2020-02/ad18_media_notes_-_oam_m_-_r.pdf",
+      "quote": "Member, Victorian Consumer Advisory Committee, Alzheimer's Australia, 2005-2009;"
+    },
+    "pollie_slug": "john-mildren"
+  },
+  {
+    "role": "Patron",
+    "organisation": "Neighbours of Fish Farming",
+    "category": "Environment, Climate & Sustainability",
+    "sources": ["https://www.noff.au/noff-committee/"],
+    "role_evidence": {
+      "url": "https://www.noff.au/noff-committee/",
+      "quote": "Dr. Bob Brown, Patron"
+    },
+    "pollie_slug": "bob-brown"
+  },
+  {
+    "role": "Patron",
+    "organisation": "Bob Brown Foundation",
+    "category": "Environment, Climate & Sustainability",
+    "sources": ["https://bobbrownfoundation.nationbuilder.com/the_foundation"],
+    "role_evidence": {
+      "url": "https://bobbrownfoundation.nationbuilder.com/the_foundation",
+      "quote": "Patron – Bob Brown"
+    },
+    "pollie_slug": "bob-brown"
+  },
+  {
+    "role": "Secretary",
+    "organisation": "Lake Pedder Restoration Committee",
+    "category": "Environment, Climate & Sustainability",
+    "sources": ["https://www.patagonia.com.au/blogs/stories/restore-pedder"],
+    "role_evidence": {
+      "url": "https://www.patagonia.com.au/blogs/stories/restore-pedder",
+      "quote": "Bob Brown is Secretary and Chris Holliday is Treasurer."
+    },
+    "pollie_slug": "bob-brown"
+  },
+  {
+    "role": "Ambassador",
+    "organisation": "Pinnacle Foundation",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://thepinnaclefoundation.org/?p=936",
+      "https://thepinnaclefoundation.org/team-members/ambassadors/"
+    ],
+    "role_evidence": {
+      "url": "https://thepinnaclefoundation.org/?p=936",
+      "quote": "Bob Brown & Paul Thomas Ambassadors"
+    },
+    "pollie_slug": "bob-brown"
+  },
+  {
+    "role": "Owner",
+    "organisation": "Oyster HQ",
+    "category": "Retail, Hospitality & Tourism",
+    "sources": [
+      "https://www.indailysa.com.au/news/just-in/2026/04/01/not-your-normal-group-of-pollies-meet-your-one-nation-members",
+      "https://glamadelaide.com.au/new-chapter-for-coffin-bay-oyster-hq-as-1802-operators-take-the-reins/"
+    ],
+    "role_evidence": {
+      "url": "https://www.indailysa.com.au/news/just-in/2026/04/01/not-your-normal-group-of-pollies-meet-your-one-nation-members",
+      "quote": "Bernardi – who owns Oyster HQ in Coffin Bay with his wife Sinead – was a federal senator for South Australia from 2006 until 2020 and quit the Liberal Party in 2017 to set up his own party, Australian Conservatives."
+    },
+    "pollie_slug": "cory-bernardi"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Indian Ocean Territories Regional Development Organisation",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": ["https://shire.cc/images/2020/CCS1815_-_CKI_Strategic_Plan_Final.pdf"],
+    "role_evidence": {
+      "url": "https://shire.cc/images/2020/CCS1815_-_CKI_Strategic_Plan_Final.pdf",
+      "quote": "Message from the Administrator and Chair of the Regional Development Organisation, Mrs Natasha Griggs"
+    },
+    "pollie_slug": "natasha-griggs"
   }
 ]
