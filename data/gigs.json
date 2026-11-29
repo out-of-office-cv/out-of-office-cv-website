@@ -54719,5 +54719,26 @@
       "by": "claude",
       "note": "The cited Cocos (Keeling) Islands Strategic Plan (shire.cc, CCS1815) has a foreword headed 'Message from the Administrator and Chair of the Regional Development Organisation, Mrs Natasha Griggs'. The other foreword congratulates 'the Indian Ocean Territories Regional Development Organisation and Mrs Natasha Griggs, the Administrator of the Cocos (Keeling) Islands'. The plan also says 'The Administrator will chair the committee as the chair of the RDO'. Griggs became Administrator after leaving parliament in 2016, so the timing is consistent."
     }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Trioda Wilingi",
+    "category": "Pharmaceutical & Biotechnology",
+    "sources": [
+      "https://triodawilingi.com/about-us/",
+      "https://scienceinpublic.com.au/media-releases/trioda"
+    ],
+    "pollie_slug": "nigel-scullion"
+  },
+  {
+    "role": "President",
+    "organisation": "Royal Perth Golf Club",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://www.rpgc.com.au/cms/wp-content/uploads/2024/03/RPGC-2023-Annual-Report-Final-Updated.pdf",
+      "https://www.sohu.com/a/1106346573_121124301"
+    ],
+    "pollie_slug": "steve-irons",
+    "start_date": "2023-03-09"
   }
 ]
