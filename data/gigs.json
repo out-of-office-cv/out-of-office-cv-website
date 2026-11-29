@@ -54584,8 +54584,16 @@
     "role": "Retired",
     "organisation": "Retired",
     "category": "Retired",
-    "sources": ["http://www.arthurgietzelt.com.au/biography.html"],
-    "pollie_slug": "arthur-gietzelt"
+    "sources": [
+      "http://www.arthurgietzelt.com.au/biography.html",
+      "https://biography.senate.gov.au/?p=2730"
+    ],
+    "pollie_slug": "arthur-gietzelt",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The cited biography (arthurgietzelt.com.au) is about this senator and states: \"He retired from public duties in 1989.\" The Biographical Dictionary of the Australian Senate says he resigned on 27 February 1989, having planned to retire at the 1987 election but delayed so that John Faulkner could take the casual vacancy. It records no later employment or appointment, only honours, memberships and later events."
+    }
   },
   {
     "role": "Member, Victorian Consumer Advisory Committee",
@@ -54598,7 +54606,14 @@
       "url": "https://www.gg.gov.au/sites/default/files/2020-02/ad18_media_notes_-_oam_m_-_r.pdf",
       "quote": "Member, Victorian Consumer Advisory Committee, Alzheimer's Australia, 2005-2009;"
     },
-    "pollie_slug": "john-mildren"
+    "pollie_slug": "john-mildren",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The cited Governor-General OAM media notes (gg.gov.au) name Mr John Barry Mildren of Ballarat Central, 'Member for Ballarat, Parliament of Australia, 1980-1990', so this is the former MP and not a namesake. The same entry reads 'Member, Victorian Consumer Advisory Committee, Alzheimer's Australia, 2005-2009; Member, current.' The 2005-2009 range is taken as the committee term. The trailing 'Member, current' is ambiguous (it may refer to continuing membership of Alzheimer's Australia), so a human may want to check the end date."
+    },
+    "start_date": "2005",
+    "end_date": "2009"
   },
   {
     "role": "Patron",
@@ -54609,18 +54624,31 @@
       "url": "https://www.noff.au/noff-committee/",
       "quote": "Dr. Bob Brown, Patron"
     },
-    "pollie_slug": "bob-brown"
+    "pollie_slug": "bob-brown",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Neighbours of Fish Farming committee page (noff.au) lists 'Dr. Bob Brown, Patron' and describes him as co-founder of The Greens and The Wilderness Society and founder of Bush Heritage Australia, which identifies the former Senator. The page gives no appointment date, but NOFF's salmon-farming campaign activity found in searches is from well after he left parliament."
+    }
   },
   {
     "role": "Patron",
     "organisation": "Bob Brown Foundation",
     "category": "Environment, Climate & Sustainability",
-    "sources": ["https://bobbrownfoundation.nationbuilder.com/the_foundation"],
+    "sources": [
+      "https://bobbrownfoundation.nationbuilder.com/the_foundation",
+      "https://wild.com.au/features/restore-pedder-now/"
+    ],
     "role_evidence": {
       "url": "https://bobbrownfoundation.nationbuilder.com/the_foundation",
       "quote": "Patron – Bob Brown"
     },
-    "pollie_slug": "bob-brown"
+    "pollie_slug": "bob-brown",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Bob Brown Foundation's own page lists 'Patron – Bob Brown' under its board. A Wild article (28 September 2022) co-authored by him describes him as 'Patron of the Bob Brown Foundation & Former Leader of the Australian Greens', which confirms identity and a post-parliament date."
+    }
   },
   {
     "role": "Secretary",
@@ -54631,7 +54659,12 @@
       "url": "https://www.patagonia.com.au/blogs/stories/restore-pedder",
       "quote": "Bob Brown is Secretary and Chris Holliday is Treasurer."
     },
-    "pollie_slug": "bob-brown"
+    "pollie_slug": "bob-brown",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Patagonia Australia's 'Restore Pedder' page says the Lake Pedder Restoration Committee is 'Co-Convened by Christine Milne and Todd Dudley, Bob Brown is Secretary and Chris Holliday is Treasurer'. The page refers to plans for 2021 and an April fundraising deadline, so it dates from after 2012 (apparently around 2019). The link to this Bob Brown rests on context: Milne is his former Greens colleague, and a search summary of lakepedder.org says Milne and Brown launched the campaign in February 2019 and that Brown sits on the committee as co-founder of The Greens (the page text itself could not be fetched). The role may no longer be current, as a 2022 Wild article names Tabatha Badger as Secretary."
+    }
   },
   {
     "role": "Ambassador",
@@ -54645,7 +54678,12 @@
       "url": "https://thepinnaclefoundation.org/?p=936",
       "quote": "Bob Brown & Paul Thomas Ambassadors"
     },
-    "pollie_slug": "bob-brown"
+    "pollie_slug": "bob-brown",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Pinnacle Foundation's ambassadors page lists 'Bob Brown & Paul Thomas' as ambassadors, with a profile describing Robert James 'Bob' Brown as a former Senator and former Parliamentary Leader of the Australian Greens. No appointment date is given."
+    }
   },
   {
     "role": "Owner",
@@ -54659,7 +54697,12 @@
       "url": "https://www.indailysa.com.au/news/just-in/2026/04/01/not-your-normal-group-of-pollies-meet-your-one-nation-members",
       "quote": "Bernardi – who owns Oyster HQ in Coffin Bay with his wife Sinead – was a federal senator for South Australia from 2006 until 2020 and quit the Liberal Party in 2017 to set up his own party, Australian Conservatives."
     },
-    "pollie_slug": "cory-bernardi"
+    "pollie_slug": "cory-bernardi",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "InDaily (1 April 2026) says Bernardi, the former SA senator (2006 to 2020) and now SA One Nation leader, co-owns Oyster HQ in Coffin Bay with his wife Sinead. Glam Adelaide (3 August 2025) corroborates this, reporting that \"Cory and Sinead were in the process of purchasing the business\" and had partnered with the operators of 1802 Oyster Bar. Both postdate his departure from the Senate. The ownership is shared."
+    }
   },
   {
     "role": "Chair",
@@ -54670,6 +54713,11 @@
       "url": "https://shire.cc/images/2020/CCS1815_-_CKI_Strategic_Plan_Final.pdf",
       "quote": "Message from the Administrator and Chair of the Regional Development Organisation, Mrs Natasha Griggs"
     },
-    "pollie_slug": "natasha-griggs"
+    "pollie_slug": "natasha-griggs",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The cited Cocos (Keeling) Islands Strategic Plan (shire.cc, CCS1815) has a foreword headed 'Message from the Administrator and Chair of the Regional Development Organisation, Mrs Natasha Griggs'. The other foreword congratulates 'the Indian Ocean Territories Regional Development Organisation and Mrs Natasha Griggs, the Administrator of the Cocos (Keeling) Islands'. The plan also says 'The Administrator will chair the committee as the chair of the RDO'. Griggs became Administrator after leaving parliament in 2016, so the timing is consistent."
+    }
   }
 ]
