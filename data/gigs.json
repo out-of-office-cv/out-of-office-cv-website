@@ -54728,7 +54728,12 @@
       "https://triodawilingi.com/about-us/",
       "https://scienceinpublic.com.au/media-releases/trioda"
     ],
-    "pollie_slug": "nigel-scullion"
+    "pollie_slug": "nigel-scullion",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Trioda Wilingi's About page lists 'The Honourable Nigel Scullion' as Chair and describes him as a former Senator for the Northern Territory. A Science in Public media release of 21 February 2023 captions him 'Nigel Scullion (Chair-Trioda Wilingi)'."
+    }
   },
   {
     "role": "President",
@@ -54739,7 +54744,12 @@
       "https://www.sohu.com/a/1106346573_121124301"
     ],
     "pollie_slug": "steve-irons",
-    "start_date": "2023-03-09"
+    "start_date": "2023-03-09",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Royal Perth Golf Club 2023 Annual Report lists 'President: Stephen Irons' and the President's Report is signed 'Steve Irons, President of RPGC', following the March 2023 committee election. The cited Sohu article identifies the club president as a former Australian federal MP."
+    }
   },
   {
     "role": "Co-Chair of the Secretariat",
@@ -54749,7 +54759,12 @@
       "https://independentaustralia.net/politics/politics-display/aukus-public-inquiry-asks-what-parliament-wont,21597",
       "https://aukuspublicinquiry.com/Surrendering%20Australia%20-%20The%20AUKUS%20Deception%20-%20The%20AUKUS%20Public%20Inquiry%20Commissioners'%20Report.pdf"
     ],
-    "pollie_slug": "douglas-cameron"
+    "pollie_slug": "douglas-cameron",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The AUKUS Public Inquiry Commissioners' Report, Annex F: Our Secretariat, lists 'Former Senator the Hon Doug Cameron' under 'Co-Chairs'. Independent Australia (29 September 2026) corroborates that the secretariat was headed by Michael Smith and Doug Cameron."
+    }
   },
   {
     "role": "President",
@@ -54757,9 +54772,15 @@
     "category": "Arts, Culture & Sport",
     "sources": [
       "https://www.abc.net.au/news/2026-11-30/nsw-north-coast-local-news-briefing/107441250",
-      "https://www.australianrugbyfoundation.org.au/wp-content/uploads/2026/08/ARF-Newsletter-August-2026-2.pdf"
+      "https://www.australianrugbyfoundation.org.au/wp-content/uploads/2026/08/ARF-Newsletter-August-2026-2.pdf",
+      "https://www.abc.net.au/news/2022-11-18/former-mp-rob-oakeshott-graduates-with-a-medical-degree/101670584"
     ],
-    "pollie_slug": "rob-oakeshott"
+    "pollie_slug": "rob-oakeshott",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Australian Rugby Foundation newsletter (August 2026) refers to 'Dr Rob Oakeshott, President, Mid North Coast Rugby Union'; the ABC North Coast briefing of 30 November 2026 calls him 'Mid North Coast Rugby Union president Rob Oakeshott'. Identity rests on the 'Dr' title and region, with ABC News (18 November 2022) reporting the former MP's medical degree."
+    }
   },
   {
     "role": "Senior Adviser",
@@ -54774,19 +54795,31 @@
     "category": "Government, Public Administration & Civil Service",
     "sources": [
       "https://www.parliament.tas.gov.au/__data/assets/pdf_file/0007/110104/Media-release-AI_submissions-open-own-motion.pdf",
-      "https://w.media/tasmania-launches-parliamentary-inquiry-into-ai-data-centres/"
+      "https://w.media/tasmania-launches-parliamentary-inquiry-into-ai-data-centres/",
+      "https://parliament.tas.gov.au/visit-and-learn/historyindex/members/brian-keith-mitchell"
     ],
-    "pollie_slug": "brian-mitchell"
+    "pollie_slug": "brian-mitchell",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Committee media advisory of 18 August 2026 on parliament.tas.gov.au, headed 'House of Assembly Government Administration Committee A', is signed 'Brian Mitchell, MP, Committee Chair'. W.Media: 'The committee is chaired by Labor MP Brian Mitchell'. The Tasmanian Parliament member history page identifies him as 'Federal Member for Lyons 2016 - 2025' and a state member for Lyons from 19 July 2025."
+    }
   },
   {
     "role": "Director",
     "organisation": "Penrite Oil Co. Limited",
     "category": "Natural Resources (Mining, Oil & Gas)",
     "sources": [
-      "https://find-and-update.company-information.service.gov.uk/company/02659256/officers"
+      "https://find-and-update.company-information.service.gov.uk/company/02659256/officers",
+      "https://find-and-update.company-information.service.gov.uk/company/02659256/filing-history?page=1"
     ],
     "start_date": "2010-05-01",
     "end_date": "2011-07-19",
-    "pollie_slug": "phillip-barresi"
+    "pollie_slug": "phillip-barresi",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "UK Companies House officers page for Penrite Oil Co. Limited (02659256) lists 'Barresi, Phil', Director, appointed 1 May 2010, resigned 19 July 2011. Identity is inferred from the name, birth month and year (August 1955), Australian nationality and a Blackburn, Vic correspondence address; the register does not mention parliamentary service and gives country of residence as New Zealand."
+    }
   }
 ]
