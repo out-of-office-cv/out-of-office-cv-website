@@ -54850,5 +54850,22 @@
       "by": "claude",
       "note": "The cited ANU Press biography of Percival Clarence (Clarrie) Millar, MP for Wide Bay, says he \"would not contest the 1990 election\" because of the toll on his health, and that \"In retirement, the Millars lived in Brisbane, staying active and enjoying their close family.\""
     }
+  },
+  {
+    "role": "Ambassador",
+    "organisation": "Capital Punishment Justice Project",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": ["https://www.cpjp.org.au/about", "https://www.cpjp.org.au/our-ambassadors"],
+    "pollie_slug": "chris-hayes"
+  },
+  {
+    "role": "Director",
+    "organisation": "Hunter Primary Care",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://hunterprimarycare.com.au/wp-content/uploads/2019/02/HPC-Annual-Report-2015.pdf"
+    ],
+    "pollie_slug": "bob-horne",
+    "start_date": "2009-03-01"
   }
 ]
