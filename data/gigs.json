@@ -54821,5 +54821,24 @@
       "by": "claude",
       "note": "UK Companies House officers page for Penrite Oil Co. Limited (02659256) lists 'Barresi, Phil', Director, appointed 1 May 2010, resigned 19 July 2011. Identity is inferred from the name, birth month and year (August 1955), Australian nationality and a Blackburn, Vic correspondence address; the register does not mention parliamentary service and gives country of residence as New Zealand."
     }
+  },
+  {
+    "role": "Member",
+    "organisation": "Department of Foreign Affairs and Trade New International Development Policy External Advisory Group",
+    "category": "Diplomacy & International Relations",
+    "sources": [
+      "https://www.dfat.gov.au/development/new-international-development-policy/external-advisory-group-eag-members",
+      "https://www.dfat.gov.au/sites/default/files/new-international-development-policy-external-advisory-group-members.pdf"
+    ],
+    "pollie_slug": "connie-fierravanti-wells"
+  },
+  {
+    "role": "Retired",
+    "organisation": "Retired",
+    "category": "Retired",
+    "sources": [
+      "https://press-files.anu.edu.au/downloads/press/n10824/html/45_millar_percival.xhtml"
+    ],
+    "pollie_slug": "clarrie-millar"
   }
 ]
