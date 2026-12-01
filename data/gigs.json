@@ -54830,7 +54830,12 @@
       "https://www.dfat.gov.au/development/new-international-development-policy/external-advisory-group-eag-members",
       "https://www.dfat.gov.au/sites/default/files/new-international-development-policy-external-advisory-group-members.pdf"
     ],
-    "pollie_slug": "connie-fierravanti-wells"
+    "pollie_slug": "connie-fierravanti-wells",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "DFAT's page listing the new international development policy External Advisory Group members (cited, with its PDF version) names The Hon Concetta Fierravanti-Wells as a member and gives their service as Senator for NSW from 2005 to 2022. Direct fetches of the DFAT pages timed out, so this was read from search-engine extracts of the official page."
+    }
   },
   {
     "role": "Retired",
@@ -54839,6 +54844,11 @@
     "sources": [
       "https://press-files.anu.edu.au/downloads/press/n10824/html/45_millar_percival.xhtml"
     ],
-    "pollie_slug": "clarrie-millar"
+    "pollie_slug": "clarrie-millar",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The cited ANU Press biography of Percival Clarence (Clarrie) Millar, MP for Wide Bay, says he \"would not contest the 1990 election\" because of the toll on his health, and that \"In retirement, the Millars lived in Brisbane, staying active and enjoying their close family.\""
+    }
   }
 ]
