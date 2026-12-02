@@ -54920,5 +54920,59 @@
       "by": "claude",
       "note": "The Senate Biographical Dictionary entry says that \"in 1984 he and Joan retired from Cairns to a property near Cooroy in the Sunshine Coast hinterland\", after the Senate term ended in 1981."
     }
+  },
+  {
+    "role": "Northern Territory Organiser",
+    "organisation": "Australian Workers' Union",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://web.archive.org/web/20250411133327/https://palmerston.nt.gov.au/deputy-mayor-damian-hale"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20250411133327/https://palmerston.nt.gov.au/deputy-mayor-damian-hale",
+      "quote": "Since then, Damian is currently the NT organiser of the Australian Workers Union, working predominantly on the Inpex project."
+    },
+    "pollie_slug": "damian-hale"
+  },
+  {
+    "role": "Deputy Mayor",
+    "organisation": "City of Palmerston",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://palmerston.nt.gov.au/council/media-releases/2026/city-palmerston-announces-next-deputy-mayor"
+    ],
+    "role_evidence": {
+      "url": "https://palmerston.nt.gov.au/council/media-releases/2026/city-palmerston-announces-next-deputy-mayor",
+      "quote": "Deputy Mayor Damian Hale has held the position since 16 September 2025, concluding his term on 11 April 2026."
+    },
+    "pollie_slug": "damian-hale",
+    "start_date": "2025-09-16",
+    "end_date": "2026-04-11"
+  },
+  {
+    "role": "Patron",
+    "organisation": "Victorian Foundation for Survivors of Torture (Foundation House)",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.foundationhouse.org.au/wp-content/uploads/2015/11/Annual-report-2010-2011-web-pdf.pdf",
+      "https://foundationhouse.org.au/news/vale-petro-georgiou-ao/"
+    ],
+    "role_evidence": {
+      "url": "https://www.foundationhouse.org.au/wp-content/uploads/2015/11/Annual-report-2010-2011-web-pdf.pdf",
+      "quote": "We are delighted that Petro Georgiou has accepted our invitation to become a patron."
+    },
+    "pollie_slug": "petro-georgiou",
+    "end_date": "2025-04-04"
+  },
+  {
+    "role": "Member",
+    "organisation": "Tasmanian Book Council",
+    "category": "Arts, Culture & Sport",
+    "sources": ["https://libraries.tas.gov.au/about-us/tasmanian-library-advisory-board/"],
+    "role_evidence": {
+      "url": "https://libraries.tas.gov.au/about-us/tasmanian-library-advisory-board/",
+      "quote": "Dick was a National Ambassador of the National Year of Reading for 2012 and is a member of the Tasmanian Book Council."
+    },
+    "pollie_slug": "dick-adams"
   }
 ]
