@@ -54856,7 +54856,12 @@
     "organisation": "Capital Punishment Justice Project",
     "category": "Nonprofit, NGO and Charity",
     "sources": ["https://www.cpjp.org.au/about", "https://www.cpjp.org.au/our-ambassadors"],
-    "pollie_slug": "chris-hayes"
+    "pollie_slug": "chris-hayes",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Capital Punishment Justice Project About page attributes a testimonial to \"Chris Hayes, Former Australian MP for Fowler & CPJP Ambassador\", and its Our Ambassadors page identifies Hayes as the former member for Werriwa and Fowler."
+    }
   },
   {
     "role": "Director",
@@ -54866,7 +54871,12 @@
       "https://hunterprimarycare.com.au/wp-content/uploads/2019/02/HPC-Annual-Report-2015.pdf"
     ],
     "pollie_slug": "bob-horne",
-    "start_date": "2009-03-01"
+    "start_date": "2009-03-01",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Hunter Primary Care 2015 Annual Report lists \"Mr Bob Horne ... Appointed in March 2009\" in its Board of Directors section, noting previous service as Federal Member for Paterson."
+    }
   },
   {
     "role": "Retired",
@@ -54875,7 +54885,12 @@
     "sources": ["https://biography.senate.gov.au/davidson-gordon-sinclair/"],
     "pollie_slug": "gordon-davidson",
     "start_date": "1981-06-30",
-    "end_date": "2002-11-25"
+    "end_date": "2002-11-25",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Senate biography says Davidson left the Senate on 30 June 1981 and that \"In retirement he continued to enjoy music and the arts\"; the 25 November 2002 death date matches the end date."
+    }
   },
   {
     "role": "Administrator",
@@ -54887,13 +54902,23 @@
     ],
     "pollie_slug": "barry-cunningham",
     "start_date": "1990-12-01",
-    "end_date": "1992-12-04"
+    "end_date": "1992-12-04",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The APH Parliamentary Handbook record for PHID 0G4 lists \"Administrator of the Cocos (Keeling) Islands from 1990 to 1992\", and the Wikipedia list of administrative heads shows Barry T. Cunningham from 1 December 1990 to 4 December 1992. The role falls between Cunningham's two periods in the House."
+    }
   },
   {
     "role": "Retired",
     "organisation": "Retired",
     "category": "Retired",
     "sources": ["https://biography.senate.gov.au/maunsell-charles-ronald/"],
-    "pollie_slug": "charles-maunsell"
+    "pollie_slug": "charles-maunsell",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Senate Biographical Dictionary entry says that \"in 1984 he and Joan retired from Cairns to a property near Cooroy in the Sunshine Coast hinterland\", after the Senate term ended in 1981."
+    }
   }
 ]
