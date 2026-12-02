@@ -54867,5 +54867,33 @@
     ],
     "pollie_slug": "bob-horne",
     "start_date": "2009-03-01"
+  },
+  {
+    "role": "Retired",
+    "organisation": "Retired",
+    "category": "Retired",
+    "sources": ["https://biography.senate.gov.au/davidson-gordon-sinclair/"],
+    "pollie_slug": "gordon-davidson",
+    "start_date": "1981-06-30",
+    "end_date": "2002-11-25"
+  },
+  {
+    "role": "Administrator",
+    "organisation": "Cocos (Keeling) Islands",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%270G4%27",
+      "https://en.wikipedia.org/wiki/List_of_administrative_heads_of_the_Cocos_(Keeling)_Islands"
+    ],
+    "pollie_slug": "barry-cunningham",
+    "start_date": "1990-12-01",
+    "end_date": "1992-12-04"
+  },
+  {
+    "role": "Retired",
+    "organisation": "Retired",
+    "category": "Retired",
+    "sources": ["https://biography.senate.gov.au/maunsell-charles-ronald/"],
+    "pollie_slug": "charles-maunsell"
   }
 ]
