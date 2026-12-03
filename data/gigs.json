@@ -54974,5 +54974,196 @@
       "quote": "Dick was a National Ambassador of the National Year of Reading for 2012 and is a member of the Tasmanian Book Council."
     },
     "pollie_slug": "dick-adams"
+  },
+  {
+    "role": "Senior Member (Part-time)",
+    "organisation": "Administrative Appeals Tribunal",
+    "category": "Legal & Judicial",
+    "sources": [
+      "https://anglicaresa.com.au/wp-content/uploads/2025/10/AnglicareSA_Annual-Report-2024-2025.pdf",
+      "https://web.archive.org/web/2019/https://aat.gov.au/AnnualReports/201718/appendix-1.html",
+      "https://www.art.gov.au/sites/default/files/2025-10/Administrative%20Review%20Tribunal%20Annual%20Report%202024-25.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://anglicaresa.com.au/wp-content/uploads/2025/10/AnglicareSA_Annual-Report-2024-2025.pdf",
+      "quote": "Grant is a business consultant, company director, and was a part-time Senior Member of the Commonwealth Government Administrative Appeals Tribunal from 2018 to 2024."
+    },
+    "pollie_slug": "hedley-chapman"
+  },
+  {
+    "role": "Director",
+    "organisation": "AnglicareSA",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://anglicaresa.com.au/wp-content/uploads/2025/03/AnglicareSA_Annual-Report-2021-2022.pdf",
+      "https://anglicaresa.com.au/wp-content/uploads/2025/03/AnglicareSA_Annual-Report-2020-2021.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://anglicaresa.com.au/wp-content/uploads/2025/03/AnglicareSA_Annual-Report-2021-2022.pdf",
+      "quote": "Mr Grant Chapman graciously stood aside from the AnglicareSA board in April 2022 to allow the Chair Elect to join the board a few months before my retirement."
+    },
+    "pollie_slug": "hedley-chapman"
+  },
+  {
+    "role": "Director",
+    "organisation": "Believe Housing Australia",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://anglicaresa.com.au/wp-content/uploads/2025/03/AnglicareSA_Annual-Report-2021-2022.pdf",
+      "https://anglicaresa.com.au/wp-content/uploads/2025/10/AnglicareSA_Annual-Report-2024-2025.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://anglicaresa.com.au/wp-content/uploads/2025/03/AnglicareSA_Annual-Report-2021-2022.pdf",
+      "quote": "Grant remains in the AnglicareSA ‘family’ having subsequently been appointed to the Believe Housing Australia board."
+    },
+    "pollie_slug": "hedley-chapman"
+  },
+  {
+    "role": "People's Warden and Chair of Parish Council",
+    "organisation": "St Matthew's Anglican Church, Kensington",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://anglicaresa.com.au/wp-content/uploads/2025/10/AnglicareSA_Annual-Report-2024-2025.pdf",
+      "https://anglicaresa.com.au/wp-content/uploads/2025/03/AnglicareSA_Annual-Report-2022-2023.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://anglicaresa.com.au/wp-content/uploads/2025/10/AnglicareSA_Annual-Report-2024-2025.pdf",
+      "quote": "He is the People’s Warden and Chairman of Parish Council, St Matthew’s Anglican Church, Kensington, and a member of Anglican Synod."
+    },
+    "pollie_slug": "hedley-chapman"
+  },
+  {
+    "role": "Member",
+    "organisation": "Administrative Appeals Tribunal",
+    "category": "Legal & Judicial",
+    "sources": [
+      "https://metronorth.health.qld.gov.au/about-us/board",
+      "https://www.miragenews.com/administrative-appeals-tribunal-appointments/",
+      "https://www.crikey.com.au/2020/12/21/aat-christmas-appointments/"
+    ],
+    "role_evidence": {
+      "url": "https://metronorth.health.qld.gov.au/about-us/board",
+      "quote": "For the last three years Jane has served as a member of the Administrative Appeals Tribunal."
+    },
+    "start_date": "2021-02-22",
+    "pollie_slug": "jane-prentice"
+  },
+  {
+    "role": "Member",
+    "organisation": "Metro North Hospital and Health Board",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://statements.qld.gov.au/statements/100016",
+      "https://metronorth.health.qld.gov.au/about-us/board",
+      "https://metronorth.health.qld.gov.au/extranet/wp-content/uploads/sites/10/2026/04/bc-2026-04-10.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://statements.qld.gov.au/statements/100016",
+      "quote": "Five new members join the Board, bringing a wealth of experience across local government, emergency medicine, disaster management, community health, and law. These include Linda Lavarch, Dr Peter Aitken, Dr Shea Spierings, Dr Poya Sobhanian, Aimee McVeigh and the Honourable Jane Prentice."
+    },
+    "start_date": "2024-04-01",
+    "pollie_slug": "jane-prentice"
+  },
+  {
+    "role": "Board Representative",
+    "organisation": "RBWH Foundation",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": ["https://metronorth.health.qld.gov.au/about-us/board"],
+    "role_evidence": {
+      "url": "https://metronorth.health.qld.gov.au/about-us/board",
+      "quote": "Member and Board Representative of RBWH Foundation"
+    },
+    "pollie_slug": "jane-prentice"
+  },
+  {
+    "role": "Research Fellow",
+    "organisation": "Australian National University",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.abc.net.au/news/andrew-bartlett/34654",
+      "https://en.wikipedia.org/wiki/Andrew_Bartlett"
+    ],
+    "role_evidence": {
+      "url": "https://www.abc.net.au/news/andrew-bartlett/34654",
+      "quote": "He is currently employed as a Research Fellow with the Migration Law Program at the Australian National University's College of Law."
+    },
+    "pollie_slug": "andrew-bartlett"
+  },
+  {
+    "role": "Convenor",
+    "organisation": "Queensland Greens",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://greens.org.au/qld/person/andrew-bartlett",
+      "https://triplea.org.au/andrew-bartlett/"
+    ],
+    "role_evidence": {
+      "url": "https://greens.org.au/qld/person/andrew-bartlett",
+      "quote": "He also worked as public high school teacher after returning to university to obtain a teaching qualification, and served for a number of years in the voluntary role of Convenor of the Queensland Greens."
+    },
+    "pollie_slug": "andrew-bartlett"
+  },
+  {
+    "role": "High School Teacher",
+    "organisation": "Public high schools",
+    "category": "Education, Academia & Research",
+    "sources": ["https://greens.org.au/qld/person/andrew-bartlett"],
+    "role_evidence": {
+      "url": "https://greens.org.au/qld/person/andrew-bartlett",
+      "quote": "He also worked as public high school teacher after returning to university to obtain a teaching qualification, and served for a number of years in the voluntary role of Convenor of the Queensland Greens."
+    },
+    "pollie_slug": "andrew-bartlett"
+  },
+  {
+    "role": "Columnist",
+    "organisation": "Guardian Australia",
+    "category": "Media, Communications & Public Relations",
+    "sources": ["https://socialpolicy.org.au/the-board/"],
+    "role_evidence": {
+      "url": "https://socialpolicy.org.au/the-board/",
+      "quote": "Trent currently works in the health industry was also a regular columnist in the Guardian Australian in 2022 and 2023."
+    },
+    "pollie_slug": "trent-zimmerman"
+  },
+  {
+    "role": "Director",
+    "organisation": "NRM Regions Queensland",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "https://www.sqlandscapes.org.au/we-farewell-the-outgoing-board-chair-the-hon-bruce-scott-am"
+    ],
+    "role_evidence": {
+      "url": "https://www.sqlandscapes.org.au/we-farewell-the-outgoing-board-chair-the-hon-bruce-scott-am",
+      "quote": "Through his role as Chair of Southern Queensland Landscapes, Bruce became a director of NRM Regions Queensland, the state level organisation representing 12 NRM groups in Queensland."
+    },
+    "pollie_slug": "bruce-scott"
+  },
+  {
+    "role": "Editor",
+    "organisation": "After Parliament Guide",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Snow",
+      "https://www.goulburnpost.com.au/story/9072905/remembering-the-intriguing-life-and-career-of-former-mp-jim-snow/"
+    ],
+    "role_evidence": {
+      "url": "https://en.wikipedia.org/wiki/Jim_Snow",
+      "quote": "He has edited four editions of the After Parliament Guide printed by the parliament to assist former members in their transition from parliamentary life."
+    },
+    "pollie_slug": "james-snow"
+  },
+  {
+    "role": "Non-Executive Director",
+    "organisation": "Incremental Petroleum Limited",
+    "category": "Natural Resources (Mining, Oil & Gas)",
+    "sources": [
+      "https://www.businessnews.com.au/article/Former-NSW-senator-joins-Incremental",
+      "https://en.wikipedia.org/wiki/Sandy_Macdonald"
+    ],
+    "role_evidence": {
+      "url": "https://www.businessnews.com.au/article/Former-NSW-senator-joins-Incremental",
+      "quote": "Perth-based Incremental Petroleum Ltd has recruited the services of former New South Wales senator Sandy Macdonald who will join the board as non-executive director."
+    },
+    "pollie_slug": "sandy-macdonald"
   }
 ]
