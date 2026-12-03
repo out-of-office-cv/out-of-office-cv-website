@@ -54939,7 +54939,9 @@
     "organisation": "City of Palmerston",
     "category": "Government, Public Administration & Civil Service",
     "sources": [
-      "https://palmerston.nt.gov.au/council/media-releases/2026/city-palmerston-announces-next-deputy-mayor"
+      "https://palmerston.nt.gov.au/council/media-releases/2026/city-palmerston-announces-next-deputy-mayor",
+      "https://www.abc.net.au/news/2018-02-23/rubbish-warrior-former-mayors-palmerston-council-elections/9480044",
+      "https://palmerston.nt.gov.au/node/685"
     ],
     "role_evidence": {
       "url": "https://palmerston.nt.gov.au/council/media-releases/2026/city-palmerston-announces-next-deputy-mayor",
@@ -54947,7 +54949,12 @@
     },
     "pollie_slug": "damian-hale",
     "start_date": "2025-09-16",
-    "end_date": "2026-04-11"
+    "end_date": "2026-04-11",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "City of Palmerston media release: \"Deputy Mayor Damian Hale has held the position since 16 September 2025, concluding his term on 11 April 2026.\" ABC News (23 February 2018) ties the Palmerston council candidate to the former federal Labor Member for Solomon."
+    }
   },
   {
     "role": "Patron",
@@ -54962,7 +54969,12 @@
       "quote": "We are delighted that Petro Georgiou has accepted our invitation to become a patron."
     },
     "pollie_slug": "petro-georgiou",
-    "end_date": "2025-04-04"
+    "end_date": "2025-04-04",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Foundation House Annual Report 2010-11: \"We are delighted that Petro Georgiou has accepted our invitation to become a patron.\" The organisation's \"Vale Petro Georgiou AO\" tribute calls him \"our esteemed patron\"."
+    }
   },
   {
     "role": "Member",
@@ -54973,7 +54985,12 @@
       "url": "https://libraries.tas.gov.au/about-us/tasmanian-library-advisory-board/",
       "quote": "Dick was a National Ambassador of the National Year of Reading for 2012 and is a member of the Tasmanian Book Council."
     },
-    "pollie_slug": "dick-adams"
+    "pollie_slug": "dick-adams",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Libraries Tasmania advisory board page bio of Cr Dick Adams OAM, which notes his federal parliamentary service ending 2013, states he \"is a member of the Tasmanian Book Council\"."
+    }
   },
   {
     "role": "Senior Member (Part-time)",
@@ -54988,7 +55005,12 @@
       "url": "https://anglicaresa.com.au/wp-content/uploads/2025/10/AnglicareSA_Annual-Report-2024-2025.pdf",
       "quote": "Grant is a business consultant, company director, and was a part-time Senior Member of the Commonwealth Government Administrative Appeals Tribunal from 2018 to 2024."
     },
-    "pollie_slug": "hedley-chapman"
+    "pollie_slug": "hedley-chapman",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "AnglicareSA Annual Report 2024-25 bio identifies Grant Chapman as MP for Kingston (1975-83) and SA Senator (1987-2008) and says he \"was a part-time Senior Member of the Commonwealth Government Administrative Appeals Tribunal from 2018 to 2024\". The archived AAT 2017-18 Appendix 1 lists him among Senior Members with an SA appointment from 01/10/2017 to 30/11/2024 (the appendix gives a 2017 start, the bio 2018). The ART Annual Report 2024-25 lists him as a part-time Senior Member whose term ended during the AAT."
+    }
   },
   {
     "role": "Director",
@@ -55002,7 +55024,12 @@
       "url": "https://anglicaresa.com.au/wp-content/uploads/2025/03/AnglicareSA_Annual-Report-2021-2022.pdf",
       "quote": "Mr Grant Chapman graciously stood aside from the AnglicareSA board in April 2022 to allow the Chair Elect to join the board a few months before my retirement."
     },
-    "pollie_slug": "hedley-chapman"
+    "pollie_slug": "hedley-chapman",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "AnglicareSA Annual Report 2021-22 Chair's report: \"Mr Grant Chapman graciously stood aside from the AnglicareSA board in April 2022\". His bio in the same report, identifying him as the former Member for Kingston and SA Senator, says he \"served on the AnglicareSA Board until April 2022\"."
+    }
   },
   {
     "role": "Director",
@@ -55016,7 +55043,12 @@
       "url": "https://anglicaresa.com.au/wp-content/uploads/2025/03/AnglicareSA_Annual-Report-2021-2022.pdf",
       "quote": "Grant remains in the AnglicareSA ‘family’ having subsequently been appointed to the Believe Housing Australia board."
     },
-    "pollie_slug": "hedley-chapman"
+    "pollie_slug": "hedley-chapman",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "AnglicareSA Annual Report 2021-22 Chair's report: after leaving the AnglicareSA board, \"Grant remains in the AnglicareSA 'family' having subsequently been appointed to the Believe Housing Australia board\"."
+    }
   },
   {
     "role": "People's Warden and Chair of Parish Council",
@@ -55030,7 +55062,12 @@
       "url": "https://anglicaresa.com.au/wp-content/uploads/2025/10/AnglicareSA_Annual-Report-2024-2025.pdf",
       "quote": "He is the People’s Warden and Chairman of Parish Council, St Matthew’s Anglican Church, Kensington, and a member of Anglican Synod."
     },
-    "pollie_slug": "hedley-chapman"
+    "pollie_slug": "hedley-chapman",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "AnglicareSA Annual Reports 2022-23 and 2024-25 bios, identifying the former MP and Senator: \"He is the People's Warden and Chairman of Parish Council, St Matthew's Anglican Church, Kensington, and a member of Anglican Synod.\""
+    }
   },
   {
     "role": "Member",
@@ -55046,7 +55083,12 @@
       "quote": "For the last three years Jane has served as a member of the Administrative Appeals Tribunal."
     },
     "start_date": "2021-02-22",
-    "pollie_slug": "jane-prentice"
+    "pollie_slug": "jane-prentice",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Mirage News (18 December 2020) report of AAT appointments lists \"The Hon Jane Prentice\" among four full-time members for three-year terms from 22 February 2021. The official Metro North board page, which records her as former MP for Ryan, says \"For the last three years Jane has served as a member of the Administrative Appeals Tribunal\"."
+    }
   },
   {
     "role": "Member",
@@ -55062,7 +55104,12 @@
       "quote": "Five new members join the Board, bringing a wealth of experience across local government, emergency medicine, disaster management, community health, and law. These include Linda Lavarch, Dr Peter Aitken, Dr Shea Spierings, Dr Poya Sobhanian, Aimee McVeigh and the Honourable Jane Prentice."
     },
     "start_date": "2024-04-01",
-    "pollie_slug": "jane-prentice"
+    "pollie_slug": "jane-prentice",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Queensland Government statement of 28 March 2024 names \"the Honourable Jane Prentice\" among new Metro North Hospital and Health Board members. The official board page gives an appointment date of 1 April 2024."
+    }
   },
   {
     "role": "Board Representative",
@@ -55073,7 +55120,12 @@
       "url": "https://metronorth.health.qld.gov.au/about-us/board",
       "quote": "Member and Board Representative of RBWH Foundation"
     },
-    "pollie_slug": "jane-prentice"
+    "pollie_slug": "jane-prentice",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Official Metro North board page, identifying her as former MP for Ryan, lists her as \"Member and Board Representative of RBWH Foundation\"."
+    }
   },
   {
     "role": "Research Fellow",
@@ -55081,13 +55133,19 @@
     "category": "Education, Academia & Research",
     "sources": [
       "https://www.abc.net.au/news/andrew-bartlett/34654",
-      "https://en.wikipedia.org/wiki/Andrew_Bartlett"
+      "https://en.wikipedia.org/wiki/Andrew_Bartlett",
+      "https://handbook.aph.gov.au/Parliamentarian/DT6"
     ],
     "role_evidence": {
       "url": "https://www.abc.net.au/news/andrew-bartlett/34654",
       "quote": "He is currently employed as a Research Fellow with the Migration Law Program at the Australian National University's College of Law."
     },
-    "pollie_slug": "andrew-bartlett"
+    "pollie_slug": "andrew-bartlett",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ABC News author bio, identifying the former Democrats leader and Queensland senator: \"He is currently employed as a Research Fellow with the Migration Law Program at the Australian National University's College of Law.\" The Parliamentary Handbook (DT6) lists the fellowship from 2008 to 2017, between his two periods in the Senate."
+    }
   },
   {
     "role": "Convenor",
@@ -55101,18 +55159,31 @@
       "url": "https://greens.org.au/qld/person/andrew-bartlett",
       "quote": "He also worked as public high school teacher after returning to university to obtain a teaching qualification, and served for a number of years in the voluntary role of Convenor of the Queensland Greens."
     },
-    "pollie_slug": "andrew-bartlett"
+    "pollie_slug": "andrew-bartlett",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Queensland Greens bio of former Senator Andrew Bartlett: he \"served for a number of years in the voluntary role of Convenor of the Queensland Greens.\" The Triple A page also describes him as a Convenor for the Greens Queensland."
+    }
   },
   {
     "role": "High School Teacher",
     "organisation": "Public high schools",
     "category": "Education, Academia & Research",
-    "sources": ["https://greens.org.au/qld/person/andrew-bartlett"],
+    "sources": [
+      "https://greens.org.au/qld/person/andrew-bartlett",
+      "https://handbook.aph.gov.au/Parliamentarian/DT6"
+    ],
     "role_evidence": {
       "url": "https://greens.org.au/qld/person/andrew-bartlett",
       "quote": "He also worked as public high school teacher after returning to university to obtain a teaching qualification, and served for a number of years in the voluntary role of Convenor of the Queensland Greens."
     },
-    "pollie_slug": "andrew-bartlett"
+    "pollie_slug": "andrew-bartlett",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Queensland Greens bio: after leaving the Senate in 2008 \"He also worked as public high school teacher after returning to university to obtain a teaching qualification\". The Parliamentary Handbook (DT6) lists \"High School Teacher, 2015\"."
+    }
   },
   {
     "role": "Columnist",
@@ -55123,7 +55194,12 @@
       "url": "https://socialpolicy.org.au/the-board/",
       "quote": "Trent currently works in the health industry was also a regular columnist in the Guardian Australian in 2022 and 2023."
     },
-    "pollie_slug": "trent-zimmerman"
+    "pollie_slug": "trent-zimmerman",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "socialpolicy.org.au board bio, identifying him as Member for North Sydney 2015-2022, says he \"was also a regular columnist in the Guardian Australian in 2022 and 2023\". No Guardian byline was checked directly."
+    }
   },
   {
     "role": "Director",
@@ -55136,7 +55212,12 @@
       "url": "https://www.sqlandscapes.org.au/we-farewell-the-outgoing-board-chair-the-hon-bruce-scott-am",
       "quote": "Through his role as Chair of Southern Queensland Landscapes, Bruce became a director of NRM Regions Queensland, the state level organisation representing 12 NRM groups in Queensland."
     },
-    "pollie_slug": "bruce-scott"
+    "pollie_slug": "bruce-scott",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Southern Queensland Landscapes farewell article (3 March 2025) on \"The Hon Bruce Scott AM\": \"Through his role as Chair of Southern Queensland Landscapes, Bruce became a director of NRM Regions Queensland\". The Roma, political background and AM details match the former Member for Maranoa."
+    }
   },
   {
     "role": "Editor",
@@ -55144,13 +55225,19 @@
     "category": "Government, Public Administration & Civil Service",
     "sources": [
       "https://en.wikipedia.org/wiki/Jim_Snow",
-      "https://www.goulburnpost.com.au/story/9072905/remembering-the-intriguing-life-and-career-of-former-mp-jim-snow/"
+      "https://www.goulburnpost.com.au/story/9072905/remembering-the-intriguing-life-and-career-of-former-mp-jim-snow/",
+      "https://www.croakey.org/wp-content/uploads/2025/10/House-of-Representatives_2025_10_09.pdf"
     ],
     "role_evidence": {
       "url": "https://en.wikipedia.org/wiki/Jim_Snow",
       "quote": "He has edited four editions of the After Parliament Guide printed by the parliament to assist former members in their transition from parliamentary life."
     },
-    "pollie_slug": "james-snow"
+    "pollie_slug": "james-snow",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "House of Representatives Hansard, 9 October 2025 (copy hosted by Croakey), condolence for James (Jim) Snow, former Member for Eden-Monaro: \"Jim also supported his fellow parliamentarians, editing four editions of the 'After Parliament Guide'\"."
+    }
   },
   {
     "role": "Non-Executive Director",
@@ -55164,6 +55251,11 @@
       "url": "https://www.businessnews.com.au/article/Former-NSW-senator-joins-Incremental",
       "quote": "Perth-based Incremental Petroleum Ltd has recruited the services of former New South Wales senator Sandy Macdonald who will join the board as non-executive director."
     },
-    "pollie_slug": "sandy-macdonald"
+    "pollie_slug": "sandy-macdonald",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Business News (1 August 2008): \"Perth-based Incremental Petroleum Ltd has recruited the services of former New South Wales senator Sandy Macdonald who will join the board as non-executive director.\""
+    }
   }
 ]
