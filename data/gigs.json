@@ -55257,5 +55257,26 @@
       "by": "claude",
       "note": "Business News (1 August 2008): \"Perth-based Incremental Petroleum Ltd has recruited the services of former New South Wales senator Sandy Macdonald who will join the board as non-executive director.\""
     }
+  },
+  {
+    "role": "Member, Political Governance Review Team",
+    "organisation": "Australian Agency for International Development",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.dfat.gov.au/sites/default/files/governance-part2.pdf",
+      "https://www.dfat.gov.au/sites/default/files/governance-part1.pdf",
+      "https://www.dfat.gov.au/sites/default/files/governance-part3.pdf"
+    ],
+    "pollie_slug": "vicki-bourne"
+  },
+  {
+    "role": "Member, Consultative Council",
+    "organisation": "Centre for Democratic Institutions",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.dfat.gov.au/sites/default/files/governance-part3.pdf",
+      "https://www.dfat.gov.au/sites/default/files/governance-part2.pdf"
+    ],
+    "pollie_slug": "vicki-bourne"
   }
 ]
