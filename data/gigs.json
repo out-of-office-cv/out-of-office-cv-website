@@ -55278,5 +55278,50 @@
       "https://www.dfat.gov.au/sites/default/files/governance-part2.pdf"
     ],
     "pollie_slug": "vicki-bourne"
+  },
+  {
+    "role": "President",
+    "organisation": "United Nations Association of Australia",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": ["https://arp.nsw.gov.au/m1994-32-50th-anniversary-united-nations-1995"],
+    "pollie_slug": "roger-shipton"
+  },
+  {
+    "role": "Co-Chair",
+    "organisation": "National Committee for the 50th Anniversary of the United Nations",
+    "category": "Diplomacy & International Relations",
+    "sources": [
+      "https://pmtranscripts.pmc.gov.au/release/transcript-9808",
+      "https://arp.nsw.gov.au/m1994-32-50th-anniversary-united-nations-1995"
+    ],
+    "pollie_slug": "roger-shipton"
+  },
+  {
+    "role": "Director",
+    "organisation": "Flipside Circus",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://flipsidecircus.org.au/wp-content/uploads/2023/09/FC_AnnualReport2020_WEBSITE.pdf",
+      "https://documents.parliament.qld.gov.au/events/han/2021/2021_02_25_WEEKLY.pdf"
+    ],
+    "end_date": "2021-01-17",
+    "pollie_slug": "jon-sullivan"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Flipside Circus",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://flipsidecircus.org.au/wp-content/uploads/2023/09/FC_AnnualReport2020_WEBSITE.pdf",
+      "https://documents.parliament.qld.gov.au/events/han/2021/2021_02_25_WEEKLY.pdf"
+    ],
+    "pollie_slug": "jon-sullivan"
+  },
+  {
+    "role": "Management Committee Member",
+    "organisation": "Queensland Folk Federation",
+    "category": "Arts, Culture & Sport",
+    "sources": ["https://folkrag.org/profiles/jon_sullivan.html"],
+    "pollie_slug": "jon-sullivan"
   }
 ]
