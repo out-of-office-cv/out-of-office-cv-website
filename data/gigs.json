@@ -55362,5 +55362,25 @@
       "note": "Woodfordia Inc (formerly the Queensland Folk Federation) lists Jon Sullivan as a general committee member on its 'Our Organisation' page (archived December 2018). The first-person Folk Rag profile of the former MP says 'in 2014 I joined the QFF Management Committee'."
     },
     "start_date": "2014"
+  },
+  {
+    "role": "Chief Executive Officer",
+    "organisation": "Enerbi",
+    "category": "Energy (Renewables & Traditional)",
+    "sources": [
+      "https://www.go4worldbusiness.com/member/view/1345821/enerbi-pty-ltd.html",
+      "https://www.enerbi.com.au/about-us"
+    ],
+    "pollie_slug": "shayne-murphy"
+  },
+  {
+    "role": "Ophthalmologist",
+    "organisation": "St John Eye Van",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.truckandbus.net.au/i-can-see-clearly-now-ud-supports-vital-mobile-eye-care-clinic/",
+      "https://fleethvnews.com.au/ud-trucks-recognised-for-decade-of-support-to-st-john-eye-van/"
+    ],
+    "pollie_slug": "andrew-laming"
   }
 ]
