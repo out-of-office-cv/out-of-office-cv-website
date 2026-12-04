@@ -55267,7 +55267,12 @@
       "https://www.dfat.gov.au/sites/default/files/governance-part1.pdf",
       "https://www.dfat.gov.au/sites/default/files/governance-part3.pdf"
     ],
-    "pollie_slug": "vicki-bourne"
+    "pollie_slug": "vicki-bourne",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The March 2009 AusAID review 'Power to the People' (DFAT-hosted) lists Vicki Bourne under 'Review Team' and identifies them as 'Senator for New South Wales, 1990–2002'."
+    }
   },
   {
     "role": "Member, Consultative Council",
@@ -55277,14 +55282,24 @@
       "https://www.dfat.gov.au/sites/default/files/governance-part3.pdf",
       "https://www.dfat.gov.au/sites/default/files/governance-part2.pdf"
     ],
-    "pollie_slug": "vicki-bourne"
+    "pollie_slug": "vicki-bourne",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Attachment B of the March 2009 AusAID review says Ms Vicki Bourne, Democrat Senator for NSW 1990 to 2002, 'was a recent member of the CDI Consultative Council'. Part 2 shows the Council replaced the earlier Consultative Group from September 2002, after their Senate term ended."
+    }
   },
   {
     "role": "President",
     "organisation": "United Nations Association of Australia",
     "category": "Nonprofit, NGO and Charity",
     "sources": ["https://arp.nsw.gov.au/m1994-32-50th-anniversary-united-nations-1995"],
-    "pollie_slug": "roger-shipton"
+    "pollie_slug": "roger-shipton",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "NSW Government memorandum M1994-32 attaches a 1994 letter from Senator Gareth Evans about the UN 50th anniversary directing enquiries to 'Mr Roger Shipton, President, UNAA'."
+    }
   },
   {
     "role": "Co-Chair",
@@ -55294,7 +55309,12 @@
       "https://pmtranscripts.pmc.gov.au/release/transcript-9808",
       "https://arp.nsw.gov.au/m1994-32-50th-anniversary-united-nations-1995"
     ],
-    "pollie_slug": "roger-shipton"
+    "pollie_slug": "roger-shipton",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "PM Transcripts release 9808 (Paul Keating, 24 October 1995) thanks 'Australia's National Committee for the 50th Anniversary and to its co-chairs, Gareth Evans and Roger Shipton'."
+    }
   },
   {
     "role": "Director",
@@ -55305,7 +55325,12 @@
       "https://documents.parliament.qld.gov.au/events/han/2021/2021_02_25_WEEKLY.pdf"
     ],
     "end_date": "2021-01-17",
-    "pollie_slug": "jon-sullivan"
+    "pollie_slug": "jon-sullivan",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Flipside Circus 2020 Annual Report lists 'Jon Sullivan – Non-Executive Director (passed away January 2021)' and says he 'was a board member for almost a decade'. Queensland Hansard of 25 February 2021 identifies him as the former member for Longman and refers to him 'serving on Flipside's board for almost 10 years'."
+    }
   },
   {
     "role": "Chair",
@@ -55315,13 +55340,27 @@
       "https://flipsidecircus.org.au/wp-content/uploads/2023/09/FC_AnnualReport2020_WEBSITE.pdf",
       "https://documents.parliament.qld.gov.au/events/han/2021/2021_02_25_WEEKLY.pdf"
     ],
-    "pollie_slug": "jon-sullivan"
+    "pollie_slug": "jon-sullivan",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Flipside Circus 2020 Annual Report calls Jon Sullivan 'a board member for almost a decade and the immediate past chair'. Queensland Hansard of 25 February 2021, identifying him as the former member for Longman, says his board service included 'a term as chair'. The dates of his term as chair were not established; it had ended by his death in January 2021."
+    }
   },
   {
     "role": "Management Committee Member",
     "organisation": "Queensland Folk Federation",
     "category": "Arts, Culture & Sport",
-    "sources": ["https://folkrag.org/profiles/jon_sullivan.html"],
-    "pollie_slug": "jon-sullivan"
+    "sources": [
+      "https://folkrag.org/profiles/jon_sullivan.html",
+      "https://web.archive.org/web/20181215145314/https://woodfordia.org/woodfordia/our-organisation/"
+    ],
+    "pollie_slug": "jon-sullivan",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Woodfordia Inc (formerly the Queensland Folk Federation) lists Jon Sullivan as a general committee member on its 'Our Organisation' page (archived December 2018). The first-person Folk Rag profile of the former MP says 'in 2014 I joined the QFF Management Committee'."
+    },
+    "start_date": "2014"
   }
 ]
