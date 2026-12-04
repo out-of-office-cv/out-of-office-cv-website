@@ -7873,5 +7873,33 @@
   "trent-zimmerman|Columnist|Guardian Australia|null": {
     "last_examined_at": "2026-12-03T15:21:17.322Z",
     "attempts": 1
+  },
+  "jon-sullivan|Director|Flipside Circus|null": {
+    "last_examined_at": "2026-12-04T15:30:47.499Z",
+    "attempts": 1
+  },
+  "jon-sullivan|Chair|Flipside Circus|null": {
+    "last_examined_at": "2026-12-04T15:30:47.501Z",
+    "attempts": 1
+  },
+  "jon-sullivan|Management Committee Member|Queensland Folk Federation|null": {
+    "last_examined_at": "2026-12-04T15:30:47.501Z",
+    "attempts": 1
+  },
+  "roger-shipton|President|United Nations Association of Australia|null": {
+    "last_examined_at": "2026-12-04T15:30:47.501Z",
+    "attempts": 1
+  },
+  "roger-shipton|Co-Chair|National Committee for the 50th Anniversary of the United Nations|null": {
+    "last_examined_at": "2026-12-04T15:30:47.501Z",
+    "attempts": 1
+  },
+  "vicki-bourne|Member, Political Governance Review Team|Australian Agency for International Development|null": {
+    "last_examined_at": "2026-12-04T15:30:47.501Z",
+    "attempts": 1
+  },
+  "vicki-bourne|Member, Consultative Council|Centre for Democratic Institutions|null": {
+    "last_examined_at": "2026-12-04T15:30:47.502Z",
+    "attempts": 1
   }
 }
