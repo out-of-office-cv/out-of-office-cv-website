@@ -3,8 +3,8 @@ id: TASK-31
 title: Raise the find-gigs cadence to saturate the search throttle
 status: To Do
 assignee: []
-created_date: "2026-08-16 03:45"
-updated_date: "2026-08-16 06:38"
+created_date: '2026-08-16T03:45:00Z'
+updated_date: '2026-12-05T12:16:22Z'
 labels:
   - ops
   - cron
@@ -18,7 +18,6 @@ priority: medium
 ## Description
 
 <!-- SECTION:DESCRIPTION:BEGIN -->
-
 Daily find runs are badly under-provisioned for the roster, and free Matilda tokens make a higher cadence affordable. Raising it is not safe today, though: one specific interaction silently breaks the search throttle as soon as PRs stop being merged promptly.
 
 ## The roster arithmetic
@@ -68,7 +67,6 @@ This decision leaves PR volume unaddressed: gig PRs still accumulate one per run
 ## Implementation Notes
 
 <!-- SECTION:NOTES:BEGIN -->
-
 ---
 
 Blocker cleared ahead of the cadence work: both state files are untracked as of commit 49cd8b5, the cron worktree's copy is authoritative, and each run mirrors the pair onto the cron-state branch.
@@ -90,4 +88,6 @@ AC #8 answered with data rather than judgement: verify's batch cap is 60 gigs pe
 As predicted by the note in this task, editing the timer with Persistent=true fired an immediate catch-up run. Harmless now the jobs hold a lock --- it just cost one unplanned agent run.
 
 Still open: AC #2 needs two runs with the first PR deliberately left unmerged, which auto-merge makes awkward to arrange and which #1 plus per-pollie selection already implies; AC #3 needs a few days of watching PR volume; AC #6's catch-up phase is running now, so its token cost accrues over the coming week.
+
+Archived by audit 2026-12-05: the 7-runs/day catch-up cadence was cut to 2 runs/day for cost on 2026-08-20 (~/.config/systemd/user/ooc-find-gigs.timer.d/cadence.conf), and the Cadence section was removed from the docs in 4220d4f, so AC #2, #4 and #6 (observations at the raised cadence) no longer apply. The state-out-of-PR-flow work (49cd8b5/7209991) stands.
 <!-- SECTION:NOTES:END -->
