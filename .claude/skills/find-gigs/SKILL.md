@@ -91,6 +91,21 @@ Each subagent prompt must include:
 > 4. `"[Name]" company board OR director OR chair OR advisor`
 > 5. Site-specific: `site:linkedin.com "[Name]"`, `site:afr.com "[Name]"`
 >
+> Check the registers and filings that record these roles, as well as news
+> coverage:
+>
+> - ASIC company extracts and the ASIC company register (directorships and
+>   company officeholders)
+> - ASX announcements and disclosures (listed-company board appointments)
+> - annual reports and company filings
+> - the federal Register of Lobbyists (lobbyists.ag.gov.au) and the state
+>   lobbyist registers
+> - the ACNC charity register (nonprofit and charity board roles)
+> - government appointment announcements (ministerial media releases, gazette
+>   notices)
+>
+> Wikipedia is fine for finding leads, but cite the primary source it points to.
+>
 > Look for ALL types of post-parliamentary roles:
 >
 > - Board positions (director, chair, advisory board member)
