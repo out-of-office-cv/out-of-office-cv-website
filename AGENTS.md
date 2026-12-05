@@ -25,7 +25,7 @@ before building.
 ## Scheduled jobs
 
 `cron-find-gigs.sh` and `cron-verify-gigs.sh` run on weddle from systemd user
-timers (`ops/systemd/`), through matilda, in a separate detached worktree at
+timers (`ops/systemd/`), through `agent-run`, in a separate detached worktree at
 `../out-of-office-cv-website-cron`. Never work in that worktree. The scripts'
 headers and `cron-lib.sh` explain the lock, the sync and re-exec, `RUN_BASE`,
 the `cron-state` mirror and the agent profile; read them before changing the git

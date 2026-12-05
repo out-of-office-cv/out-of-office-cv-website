@@ -9,10 +9,9 @@ log() { echo "$(date -Iseconds) $*" >>"$LOG_FILE"; }
 # under the first. The lockfile is untracked, so `git reset --hard` leaves it
 # alone.
 #
-# Waits rather than giving up the moment it finds the lock held: a serial
-# matilda run can hold it for over an hour, and an instant exit would silently
-# skip the whole slot. Bounded, though, so a stuck holder can never make this
-# run outlive the unit's TimeoutStartSec.
+# Waits rather than giving up the moment it finds the lock held: an instant
+# exit would silently skip the whole slot. Bounded, though, so a stuck holder
+# can never make this run outlive the unit's TimeoutStartSec.
 take_lock() {
     local wait_secs="${LOCK_WAIT_SECS:-900}"
 
@@ -148,12 +147,12 @@ format_data() {
 
 # Replay this run's data-only commit onto current origin/main before pushing.
 #
-# A run commits against the tree it checked out, which can be an hour or more
-# stale by the time a serial matilda run finishes --- and origin/main is a
-# shared ref across every worktree of this repo, so a fetch anywhere moves it
-# under a running job. GitHub squash-merges a PR against main's tip, so a branch
-# built on a stale base does not merely omit what landed in between, it reverts
-# it. This is not hypothetical: it clobbered a skill and two docs on 2026-08-16.
+# A run commits against the tree it checked out, which is stale by the time the
+# run finishes --- and origin/main is a shared ref across every worktree of this
+# repo, so a fetch anywhere moves it under a running job. GitHub squash-merges a
+# PR against main's tip, so a branch built on a stale base does not merely omit
+# what landed in between, it reverts it. This is not hypothetical: it clobbered
+# a skill and two docs on 2026-08-16.
 #
 # Rebasing one data-only commit cannot wedge the job: a conflict aborts, the
 # worktree goes back to origin/main, and the run fails loudly for the health
