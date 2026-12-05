@@ -55379,9 +55379,17 @@
     "category": "Health, Medical & Aged Care",
     "sources": [
       "https://www.truckandbus.net.au/i-can-see-clearly-now-ud-supports-vital-mobile-eye-care-clinic/",
-      "https://fleethvnews.com.au/ud-trucks-recognised-for-decade-of-support-to-st-john-eye-van/"
+      "https://fleethvnews.com.au/ud-trucks-recognised-for-decade-of-support-to-st-john-eye-van/",
+      "https://www.udtrucks.com/australia/news-and-stories/news/ud-trucks-recognised-st-john-eye-van-support",
+      "https://www.brcnow.bundaberg.qld.gov.au/2023/07/05/eye-van-returns-to-bundaberg/",
+      "https://redlandbaysidenews.com.au/laming-redlands-mayor-bid/"
     ],
-    "pollie_slug": "andrew-laming"
+    "pollie_slug": "andrew-laming",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "UD Trucks' corporate news release 'UD Trucks Recognised for St John Eye Van Support' (dated 1 December 2025) quotes 'Dr Andrew Laming, Ophthalmologist, St John Eye Van'; both cited trade articles also name him in that role. A Bundaberg Regional Council item (5 July 2023) captions photos of 'Dr Andrew Lamming' (sic) at the Eye Van. The Eye Van pages do not mention parliament, so identity is inferred: Wikipedia describes the former Bowman MP as ophthalmology-trained, Redland Bayside News (January 2024) quotes the former federal MP as 'now working as an eye surgeon', and searches surfaced no Queensland namesake. Start date of the role not established."
+    }
   },
   {
     "role": "Campaign Director",
