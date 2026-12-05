@@ -55399,5 +55399,61 @@
       "https://web.archive.org/web/20240217120337/https://rwc.org.au/wp-content/uploads/2023/09/AnnualReport2023_Web.pdf"
     ],
     "pollie_slug": "daryl-melham"
+  },
+  {
+    "role": "Founding Member",
+    "organisation": "Institute for Populism and Economic Nationalism",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fraser_Anning",
+      "https://www.theguardian.com/australia-news/2021/feb/20/australia-electoral-commission-drops-case-against-missing-former-far-right-senator-fraser-anning",
+      "https://www.crikey.com.au/2020/09/29/fraser-anning-nationalist-think-tank/"
+    ],
+    "role_evidence": {
+      "url": "https://en.wikipedia.org/wiki/Fraser_Anning",
+      "quote": "In September 2020, Anning was announced as a founding member of the Institute for Populism and Economic Nationalism, alongside Steve Bannon."
+    },
+    "pollie_slug": "fraser-anning"
+  },
+  {
+    "role": "Water Committee Chair",
+    "organisation": "National Farmers' Federation",
+    "category": "Agriculture, Forestry & Fisheries",
+    "sources": [
+      "https://nff.org.au/media-release/nff-questions-new-water-buybacks-amid-cost-of-living-crisis/",
+      "https://www.sheepcentral.com/rice-and-sheep-farmer-peter-herrmann-is-new-nff-vice-president/"
+    ],
+    "role_evidence": {
+      "url": "https://nff.org.au/media-release/nff-questions-new-water-buybacks-amid-cost-of-living-crisis/",
+      "quote": "NFF Water Committee Chair Perin Davey said the announcement also raised serious questions about policy consistency."
+    },
+    "start_date": "2026-10-30",
+    "pollie_slug": "perin-davey"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Vision 2020 Australia",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://v2020.org.au/2025/11/25/post-1/",
+      "https://v2020.org.au/about-us/our-board/",
+      "https://www.optometry.org.au/sector_news/optometry-australia-and-vision-2020-strengthen-collaboration-on-eye-health/"
+    ],
+    "role_evidence": {
+      "url": "https://v2020.org.au/2025/11/25/post-1/",
+      "quote": "We are pleased to announce the appointment of Graham Perrett as the new Chair of Vision 2020 Australia, following his election as a Director at our Annual General Meeting and his subsequent election as Chair at last week’s Board meeting."
+    },
+    "pollie_slug": "graham-perrett"
+  },
+  {
+    "role": "Ambassador",
+    "organisation": "Parliamentarians for Diabetes Global Network",
+    "category": "Health, Medical & Aged Care",
+    "sources": ["https://www.pdgn.org.uk/about.php"],
+    "role_evidence": {
+      "url": "https://www.pdgn.org.uk/about.php",
+      "quote": "Graham Perrett, former MP Australia Ambassador"
+    },
+    "pollie_slug": "graham-perrett"
   }
 ]
