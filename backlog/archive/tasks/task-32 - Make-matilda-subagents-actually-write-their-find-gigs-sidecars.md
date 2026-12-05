@@ -3,8 +3,8 @@ id: TASK-32
 title: Make matilda subagents actually write their find-gigs sidecars
 status: To Do
 assignee: []
-created_date: '2026-08-16T09:52:00Z'
-updated_date: '2026-12-05T12:16:22Z'
+created_date: "2026-08-16T09:52:00Z"
+updated_date: "2026-12-05T12:16:22Z"
 labels:
   - ops
   - cron
@@ -16,6 +16,7 @@ priority: medium
 ## Description
 
 <!-- SECTION:DESCRIPTION:BEGIN -->
+
 The per-pollie sidecar in task-29.1 is what makes a killed find run keep the pollies it had already researched. It matters most under matilda, where a run takes 45--105 minutes instead of 7, so there is far more run to lose.
 
 Matilda does not reliably honour the instruction. In the pinned comparison of 2026-08-16 the orchestrator reported: "No sidecar was written (directory doesn't exist). Falling back to the returned JSON". The fallback did its job, so nothing was lost in that run --- but a run killed mid-fan-out has no returned JSON to fall back to, which is the entire scenario the sidecar exists for.
@@ -49,5 +50,6 @@ Two things follow. The merge in Step 5 should reject a sidecar that does not par
 ## Implementation Notes
 
 <!-- SECTION:NOTES:BEGIN -->
+
 Archived by audit 2026-12-05: the cron jobs no longer run under matilda; 1c85e00 routed them through agent-run, whose profiles have no matilda runner, and runs default to claude-sub. Step 3 of .claude/skills/find-gigs/SKILL.md already validates sidecars against the schema and logs dropped slugs, which covers most of AC #4.
 <!-- SECTION:NOTES:END -->

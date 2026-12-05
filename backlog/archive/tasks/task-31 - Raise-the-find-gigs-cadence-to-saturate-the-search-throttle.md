@@ -3,8 +3,8 @@ id: TASK-31
 title: Raise the find-gigs cadence to saturate the search throttle
 status: To Do
 assignee: []
-created_date: '2026-08-16T03:45:00Z'
-updated_date: '2026-12-05T12:16:22Z'
+created_date: "2026-08-16T03:45:00Z"
+updated_date: "2026-12-05T12:16:22Z"
 labels:
   - ops
   - cron
@@ -18,6 +18,7 @@ priority: medium
 ## Description
 
 <!-- SECTION:DESCRIPTION:BEGIN -->
+
 Daily find runs are badly under-provisioned for the roster, and free Matilda tokens make a higher cadence affordable. Raising it is not safe today, though: one specific interaction silently breaks the search throttle as soon as PRs stop being merged promptly.
 
 ## The roster arithmetic
@@ -67,6 +68,7 @@ This decision leaves PR volume unaddressed: gig PRs still accumulate one per run
 ## Implementation Notes
 
 <!-- SECTION:NOTES:BEGIN -->
+
 ---
 
 Blocker cleared ahead of the cadence work: both state files are untracked as of commit 49cd8b5, the cron worktree's copy is authoritative, and each run mirrors the pair onto the cron-state branch.
