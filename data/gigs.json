@@ -55407,13 +55407,19 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Fraser_Anning",
       "https://www.theguardian.com/australia-news/2021/feb/20/australia-electoral-commission-drops-case-against-missing-former-far-right-senator-fraser-anning",
-      "https://www.crikey.com.au/2020/09/29/fraser-anning-nationalist-think-tank/"
+      "https://www.crikey.com.au/2020/09/29/fraser-anning-nationalist-think-tank/",
+      "https://www.splcenter.org/resources/hatewatch/steve-bannon-promotes-populist-movement-down-under-stirs-free-speech-debate/"
     ],
     "role_evidence": {
       "url": "https://en.wikipedia.org/wiki/Fraser_Anning",
       "quote": "In September 2020, Anning was announced as a founding member of the Institute for Populism and Economic Nationalism, alongside Steve Bannon."
     },
-    "pollie_slug": "fraser-anning"
+    "pollie_slug": "fraser-anning",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Wikipedia: \"In September 2020, Anning was announced as a founding member of the Institute for Populism and Economic Nationalism\"; SPLC Hatewatch coverage of the launch added."
+    }
   },
   {
     "role": "Water Committee Chair",
@@ -55428,7 +55434,12 @@
       "quote": "NFF Water Committee Chair Perin Davey said the announcement also raised serious questions about policy consistency."
     },
     "start_date": "2026-10-30",
-    "pollie_slug": "perin-davey"
+    "pollie_slug": "perin-davey",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "NFF media release: \"NFF Water Committee Chair Perin Davey said...\"; SheepCentral (26 Oct 2026) quotes NFF president welcoming Perin Davey as Water Committee chair. Both post-date her leaving the Senate."
+    }
   },
   {
     "role": "Chair",
@@ -55443,7 +55454,12 @@
       "url": "https://v2020.org.au/2025/11/25/post-1/",
       "quote": "We are pleased to announce the appointment of Graham Perrett as the new Chair of Vision 2020 Australia, following his election as a Director at our Annual General Meeting and his subsequent election as Chair at last week’s Board meeting."
     },
-    "pollie_slug": "graham-perrett"
+    "pollie_slug": "graham-perrett",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Vision 2020 Australia announcement (v2020.org.au, 25 Nov 2025): \"We are pleased to announce the appointment of Graham Perrett as the new Chair of Vision 2020 Australia\"; board page also lists him as Chair."
+    }
   },
   {
     "role": "Ambassador",
@@ -55454,6 +55470,11 @@
       "url": "https://www.pdgn.org.uk/about.php",
       "quote": "Graham Perrett, former MP Australia Ambassador"
     },
-    "pollie_slug": "graham-perrett"
+    "pollie_slug": "graham-perrett",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "PDGN about page lists \"Graham Perrett, former MP, Australia, Ambassador\" under Leadership Profiles."
+    }
   }
 ]
