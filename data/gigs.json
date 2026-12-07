@@ -55491,5 +55491,32 @@
       "by": "claude",
       "note": "Wagga Wagga and District Historical Society newsletters: No. 400 (2013) lists 'WWDHS Patrons: ... the Honourable Wal Fife'; No. 428 (2017) obituary says 'Wal Fife was also a Patron of our society.'"
     }
+  },
+  {
+    "role": "Part-time Member",
+    "organisation": "Administrative Appeals Tribunal",
+    "category": "Legal & Judicial",
+    "sources": [
+      "https://www.crikey.com.au/2016/05/06/pre-election-clearance-sale-roles-must-filled/",
+      "https://www.lawyersweekly.com.au/the-bar/18561-aat-welcomes-new-members-and-re-appointees"
+    ],
+    "pollie_slug": "judith-troeth",
+    "start_date": "2016-05-30"
+  },
+  {
+    "role": "Farmer",
+    "organisation": "Self-employed",
+    "category": "Agriculture, Forestry & Fisheries",
+    "sources": ["https://www.hobartshowground.com.au/showlegends"],
+    "pollie_slug": "paul-calvert"
+  },
+  {
+    "role": "Secretary",
+    "organisation": "H. S. Chapman Society",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.crikey.com.au/2011/06/23/hanson-hoaxer-speaks-out-and-the-trail-leads-to-mickey-mouse/"
+    ],
+    "pollie_slug": "alasdair-webster"
   }
 ]
