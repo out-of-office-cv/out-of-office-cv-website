@@ -55485,6 +55485,11 @@
       "https://www.wwdhs.org.au/wp-content/uploads/2017/12/wwdhs-newsletter-428-combo-colour.pdf",
       "https://www.wwdhs.org.au/wp-content/uploads/2013/04/wwdhs-newsletter-400-combo-colour.pdf"
     ],
-    "pollie_slug": "wal-fife"
+    "pollie_slug": "wal-fife",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Wagga Wagga and District Historical Society newsletters: No. 400 (2013) lists 'WWDHS Patrons: ... the Honourable Wal Fife'; No. 428 (2017) obituary says 'Wal Fife was also a Patron of our society.'"
+    }
   }
 ]
