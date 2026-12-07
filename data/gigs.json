@@ -55476,5 +55476,15 @@
       "by": "claude",
       "note": "PDGN about page lists \"Graham Perrett, former MP, Australia, Ambassador\" under Leadership Profiles."
     }
+  },
+  {
+    "role": "Patron",
+    "organisation": "Wagga Wagga and District Historical Society",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://www.wwdhs.org.au/wp-content/uploads/2017/12/wwdhs-newsletter-428-combo-colour.pdf",
+      "https://www.wwdhs.org.au/wp-content/uploads/2013/04/wwdhs-newsletter-400-combo-colour.pdf"
+    ],
+    "pollie_slug": "wal-fife"
   }
 ]
