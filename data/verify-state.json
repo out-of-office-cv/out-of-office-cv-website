@@ -7751,8 +7751,8 @@
     "attempts": 1
   },
   "cameron-thompson|Senior Adviser|Office of Queensland National Party Leader Lawrence Springborg|null": {
-    "last_examined_at": "2026-11-30T15:03:26.488Z",
-    "attempts": 1
+    "last_examined_at": "2026-12-07T15:26:12.358Z",
+    "attempts": 2
   },
   "douglas-cameron|Co-Chair of the Secretariat|AUKUS Public Inquiry|null": {
     "last_examined_at": "2026-11-30T15:03:26.488Z",
@@ -7928,6 +7928,10 @@
   },
   "perin-davey|Water Committee Chair|National Farmers' Federation|2026-10-30": {
     "last_examined_at": "2026-12-06T15:12:16.139Z",
+    "attempts": 1
+  },
+  "wal-fife|Patron|Wagga Wagga and District Historical Society|null": {
+    "last_examined_at": "2026-12-07T15:26:12.359Z",
     "attempts": 1
   }
 }
