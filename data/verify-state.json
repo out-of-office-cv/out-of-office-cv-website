@@ -7933,5 +7933,21 @@
   "wal-fife|Patron|Wagga Wagga and District Historical Society|null": {
     "last_examined_at": "2026-12-07T15:26:12.359Z",
     "attempts": 1
+  },
+  "alasdair-webster|Secretary|H. S. Chapman Society|null": {
+    "last_examined_at": "2026-12-08T15:04:11.411Z",
+    "attempts": 1
+  },
+  "david-beddall|Managing Director|David Beddall and Associates|null": {
+    "last_examined_at": "2026-12-08T15:04:11.411Z",
+    "attempts": 1
+  },
+  "judith-troeth|Part-time Member|Administrative Appeals Tribunal|2016-05-30": {
+    "last_examined_at": "2026-12-08T15:04:11.411Z",
+    "attempts": 1
+  },
+  "paul-calvert|Farmer|Self-employed|null": {
+    "last_examined_at": "2026-12-08T15:04:11.411Z",
+    "attempts": 1
   }
 }
