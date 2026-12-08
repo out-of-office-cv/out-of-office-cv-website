@@ -55501,14 +55501,24 @@
       "https://www.lawyersweekly.com.au/the-bar/18561-aat-welcomes-new-members-and-re-appointees"
     ],
     "pollie_slug": "judith-troeth",
-    "start_date": "2016-05-30"
+    "start_date": "2016-05-30",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Lawyers Weekly lists 'the Honourable Judith Mary Troeth AM' among part-time AAT appointees from 30 May 2016; Crikey identifies her as a former Liberal senator appointed to the AAT part time."
+    }
   },
   {
     "role": "Farmer",
     "organisation": "Self-employed",
     "category": "Agriculture, Forestry & Fisheries",
     "sources": ["https://www.hobartshowground.com.au/showlegends"],
-    "pollie_slug": "paul-calvert"
+    "pollie_slug": "paul-calvert",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Hobart Showground 'Show Legends' page profiles Senator Paul Calvert (President of the Senate 2002-2007) and states he 'retired from politics and returned to farming'."
+    }
   },
   {
     "role": "Secretary",
@@ -55517,13 +55527,23 @@
     "sources": [
       "https://www.crikey.com.au/2011/06/23/hanson-hoaxer-speaks-out-and-the-trail-leads-to-mickey-mouse/"
     ],
-    "pollie_slug": "alasdair-webster"
+    "pollie_slug": "alasdair-webster",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Crikey (23 June 2011) names the H. S. Chapman Society's \"secretary — the former Liberal member for Macquarie and 1996 Fred Nile Senate candidate Alasdair Webster\"."
+    }
   },
   {
     "role": "Managing Director",
     "organisation": "David Beddall and Associates",
     "category": "Professional Services & Management Consulting",
     "sources": ["https://www.pmc.gov.au/sites/default/files/foi-logs/FOI-2017-131.pdf"],
-    "pollie_slug": "david-beddall"
+    "pollie_slug": "david-beddall",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "PM&C FOI-2017-131 (August 2017 Lobbyist Register extract) lists David Beddall and Associates Pty Ltd, with owner 'David Peter Beddall' and 'David Beddall - Managing Director'. The full name matches the former MP."
+    }
   }
 ]
