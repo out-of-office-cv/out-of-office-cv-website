@@ -55545,5 +55545,17 @@
       "by": "claude",
       "note": "PM&C FOI-2017-131 (August 2017 Lobbyist Register extract) lists David Beddall and Associates Pty Ltd, with owner 'David Peter Beddall' and 'David Beddall - Managing Director'. The full name matches the former MP."
     }
+  },
+  {
+    "role": "Director",
+    "organisation": "Games Independent Infrastructure and Coordination Authority",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://newsreel.com.au/article/people/david-edwards-and-jackie-kelly-join-2032-games-board/",
+      "https://governmentbodies.premiers.qld.gov.au/BodyDisplay.aspx?Parameter=944",
+      "https://www.miragenews.com/board-bolstered-as-delivery-for-2032-and-beyond-1781109/"
+    ],
+    "start_date": "2026-11-19",
+    "pollie_slug": "jackie-kelly"
   }
 ]
