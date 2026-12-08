@@ -55518,5 +55518,12 @@
       "https://www.crikey.com.au/2011/06/23/hanson-hoaxer-speaks-out-and-the-trail-leads-to-mickey-mouse/"
     ],
     "pollie_slug": "alasdair-webster"
+  },
+  {
+    "role": "Managing Director",
+    "organisation": "David Beddall and Associates",
+    "category": "Professional Services & Management Consulting",
+    "sources": ["https://www.pmc.gov.au/sites/default/files/foi-logs/FOI-2017-131.pdf"],
+    "pollie_slug": "david-beddall"
   }
 ]
