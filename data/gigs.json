@@ -55556,6 +55556,11 @@
       "https://www.miragenews.com/board-bolstered-as-delivery-for-2032-and-beyond-1781109/"
     ],
     "start_date": "2026-11-19",
-    "pollie_slug": "jackie-kelly"
+    "pollie_slug": "jackie-kelly",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Queensland Government bodies register (governmentbodies.premiers.qld.gov.au, body 944) lists Kelly, Jackie as Director, appointed 19-11-2026. Newsreel and Mirage News (20 Nov 2026) report that former Federal Minister for Sport and Tourism Jackie Kelly was appointed to the GIICA Board."
+    }
   }
 ]
