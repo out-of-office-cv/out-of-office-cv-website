@@ -55562,5 +55562,18 @@
       "by": "claude",
       "note": "The Queensland Government bodies register (governmentbodies.premiers.qld.gov.au, body 944) lists Kelly, Jackie as Director, appointed 19-11-2026. Newsreel and Mirage News (20 Nov 2026) report that former Federal Minister for Sport and Tourism Jackie Kelly was appointed to the GIICA Board."
     }
+  },
+  {
+    "role": "Director",
+    "organisation": "Group Colleges Australia",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.crikey.com.au/2024/10/24/gravy-train-post-parliament-careers-advisers-consultants/"
+    ],
+    "role_evidence": {
+      "url": "https://www.crikey.com.au/2024/10/24/gravy-train-post-parliament-careers-advisers-consultants/",
+      "quote": "He is also a director of Group Colleges Australia and Campion Australia."
+    },
+    "pollie_slug": "zed-seselja"
   }
 ]
