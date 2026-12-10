@@ -7843,8 +7843,8 @@
     "attempts": 1
   },
   "damian-hale|Northern Territory Organiser|Australian Workers' Union|null": {
-    "last_examined_at": "2026-12-03T15:21:17.322Z",
-    "attempts": 1
+    "last_examined_at": "2026-12-10T15:31:31.338Z",
+    "attempts": 2
   },
   "damian-hale|Deputy Mayor|City of Palmerston|2025-09-16": {
     "last_examined_at": "2026-12-03T15:21:17.322Z",
@@ -7952,6 +7952,18 @@
   },
   "jackie-kelly|Director|Games Independent Infrastructure and Coordination Authority|2026-11-19": {
     "last_examined_at": "2026-12-09T15:10:57.267Z",
+    "attempts": 1
+  },
+  "richard-di-natale|Acting Director of Drug and Alcohol Programs|cohealth|null": {
+    "last_examined_at": "2026-12-10T15:31:31.338Z",
+    "attempts": 1
+  },
+  "steven-dargavel|State Industrial Officer|Australian Manufacturing Workers' Union Victorian Branch|null": {
+    "last_examined_at": "2026-12-10T15:31:31.338Z",
+    "attempts": 1
+  },
+  "zed-seselja|Director|Group Colleges Australia|null": {
+    "last_examined_at": "2026-12-10T15:31:31.338Z",
     "attempts": 1
   }
 }
