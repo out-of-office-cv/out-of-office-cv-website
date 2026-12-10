@@ -55621,5 +55621,16 @@
       "quote": "But when the Victorian council appointed a replacement, state industrial officer Steve Dargavel, until new elections could be held in 2003, this was overruled by the national office, which insisted that Oliver remain in control of the branch."
     },
     "pollie_slug": "steven-dargavel"
+  },
+  {
+    "role": "Chair",
+    "organisation": "New Energy Directions",
+    "category": "Energy (Renewables & Traditional)",
+    "sources": ["https://www.pmc.gov.au/sites/default/files/foi-logs/FOI-2017-131.pdf"],
+    "role_evidence": {
+      "url": "https://www.pmc.gov.au/sites/default/files/foi-logs/FOI-2017-131.pdf",
+      "quote": "551 Chris Gallus Chairman"
+    },
+    "pollie_slug": "christine-gallus"
   }
 ]
