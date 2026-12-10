@@ -54926,13 +54926,21 @@
     "organisation": "Australian Workers' Union",
     "category": "Politics, Campaigning & Party Operations",
     "sources": [
-      "https://web.archive.org/web/20250411133327/https://palmerston.nt.gov.au/deputy-mayor-damian-hale"
+      "https://web.archive.org/web/20250411133327/https://palmerston.nt.gov.au/deputy-mayor-damian-hale",
+      "https://www.abc.net.au/news/elections/nt/2016/guide/blai",
+      "https://palmerston.nt.gov.au/sites/default/files/uploads/files/2021/CoP_MP_2021_Final.pdf"
     ],
     "role_evidence": {
       "url": "https://web.archive.org/web/20250411133327/https://palmerston.nt.gov.au/deputy-mayor-damian-hale",
       "quote": "Since then, Damian is currently the NT organiser of the Australian Workers Union, working predominantly on the Inpex project."
     },
-    "pollie_slug": "damian-hale"
+    "pollie_slug": "damian-hale",
+    "end_date": "2019-03",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ABC News' 2016 NT election guide for Blain says of the former MP for Solomon: \"More recently he has been employed as a Union Organiser for the Australian Workers Union.\" The City of Palmerston Municipal Plan 2021 identifies him as the former Member for Solomon (2007-2010) and says he resigned from the Australian Workers Union in March 2019."
+    }
   },
   {
     "role": "Deputy Mayor",
@@ -55568,26 +55576,38 @@
     "organisation": "Group Colleges Australia",
     "category": "Education, Academia & Research",
     "sources": [
-      "https://www.crikey.com.au/2024/10/24/gravy-train-post-parliament-careers-advisers-consultants/"
+      "https://www.crikey.com.au/2024/10/24/gravy-train-post-parliament-careers-advisers-consultants/",
+      "https://www.gca.edu.au/wp-content/uploads/2025/05/bod-membership-february-2025.pdf"
     ],
     "role_evidence": {
       "url": "https://www.crikey.com.au/2024/10/24/gravy-train-post-parliament-careers-advisers-consultants/",
       "quote": "He is also a director of Group Colleges Australia and Campion Australia."
     },
-    "pollie_slug": "zed-seselja"
+    "pollie_slug": "zed-seselja",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Group Colleges Australia's Board of Directors document (as at 19 February 2025) lists \"Hon. Zed Seselja\" as an independent Non-Executive Director. The cited Crikey article (24 October 2024) says: \"He is also a director of Group Colleges Australia and Campion Australia.\""
+    }
   },
   {
     "role": "Acting Director of Drug and Alcohol Programs",
     "organisation": "cohealth",
     "category": "Health, Medical & Aged Care",
     "sources": [
-      "https://www.abc.net.au/listen/programs/melbourne-mornings/supervised-injecting-room-hydromorphone-flinders-street/103773136"
+      "https://www.abc.net.au/listen/programs/melbourne-mornings/supervised-injecting-room-hydromorphone-flinders-street/103773136",
+      "https://www.abc.net.au/listen/programs/melbourne-mornings/di-natale-injecting-room/102900612"
     ],
     "role_evidence": {
       "url": "https://www.abc.net.au/listen/programs/melbourne-mornings/supervised-injecting-room-hydromorphone-flinders-street/103773136",
       "quote": "Cohealth acting director of drug and alcohol programs Dr Richard Di Natale says the decision to axe plans for a supervised injecting room in the Melbourne CBD is a \"devastating blow\"."
     },
-    "pollie_slug": "richard-di-natale"
+    "pollie_slug": "richard-di-natale",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The cited ABC Melbourne Mornings item (26 April 2024) names \"Cohealth acting director of drug and alcohol programs Dr Richard Di Natale\". An ABC item of 26 September 2023 describes \"Cohealth public health advisor and former Greens leader Richard Di Natale\", tying the former senator to cohealth."
+    }
   },
   {
     "role": "State Industrial Officer",
