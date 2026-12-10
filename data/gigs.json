@@ -55575,5 +55575,31 @@
       "quote": "He is also a director of Group Colleges Australia and Campion Australia."
     },
     "pollie_slug": "zed-seselja"
+  },
+  {
+    "role": "Acting Director of Drug and Alcohol Programs",
+    "organisation": "cohealth",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.abc.net.au/listen/programs/melbourne-mornings/supervised-injecting-room-hydromorphone-flinders-street/103773136"
+    ],
+    "role_evidence": {
+      "url": "https://www.abc.net.au/listen/programs/melbourne-mornings/supervised-injecting-room-hydromorphone-flinders-street/103773136",
+      "quote": "Cohealth acting director of drug and alcohol programs Dr Richard Di Natale says the decision to axe plans for a supervised injecting room in the Melbourne CBD is a \"devastating blow\"."
+    },
+    "pollie_slug": "richard-di-natale"
+  },
+  {
+    "role": "State Industrial Officer",
+    "organisation": "Australian Manufacturing Workers' Union Victorian Branch",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.greenleft.org.au/2002/512/news/amwu-court-decision-fails-resolve-dispute"
+    ],
+    "role_evidence": {
+      "url": "https://www.greenleft.org.au/2002/512/news/amwu-court-decision-fails-resolve-dispute",
+      "quote": "But when the Victorian council appointed a replacement, state industrial officer Steve Dargavel, until new elections could be held in 2003, this was overruled by the national office, which insisted that Oliver remain in control of the branch."
+    },
+    "pollie_slug": "steven-dargavel"
   }
 ]
