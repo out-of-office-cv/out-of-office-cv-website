@@ -55632,5 +55632,30 @@
       "quote": "551 Chris Gallus Chairman"
     },
     "pollie_slug": "christine-gallus"
+  },
+  {
+    "role": "Business Advisor",
+    "organisation": "Busselton Population Medical Research Institute",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://bpmri.org.au/about-us/governance/bpmri-board.html",
+      "https://web.archive.org/web/20180224074301/http://bpmri.org.au/about-us/governance/bpmri-board.html"
+    ],
+    "role_evidence": {
+      "url": "https://bpmri.org.au/about-us/governance/bpmri-board.html",
+      "quote": "Former Australian Senator and BPMRI Board Member/Business Advisor (Dec 13/05/2025)"
+    },
+    "pollie_slug": "alan-eggleston"
+  },
+  {
+    "role": "Committee Member",
+    "organisation": "Devonport Choral Society",
+    "category": "Arts, Culture & Sport",
+    "sources": ["http://devonportchoral.org/wp-content/uploads/2019/12/Newsletter-Dec-19.pdf"],
+    "role_evidence": {
+      "url": "http://devonportchoral.org/wp-content/uploads/2019/12/Newsletter-Dec-19.pdf",
+      "quote": "Current Committee President - Maree Brodzinski Senior Vice President - Meegan Hughes 2nd Vice President - Emil Djakic Secretary/Public Officer - Jane Foote Treasurer - Felicity Sly Assets Manager - Kimbra Westcott Choir Liaison Officer - Felicity Sly Wardrobe Custodian - Jenny Slater Members: Sid Sidebottom, John Lee-Archer, Belinda Gunson, Guy Carey, Will Lawson, Andrea Harding, Barbara Gilbery"
+    },
+    "pollie_slug": "sid-sidebottom"
   }
 ]
