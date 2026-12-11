@@ -55631,7 +55631,12 @@
       "url": "https://www.pmc.gov.au/sites/default/files/foi-logs/FOI-2017-131.pdf",
       "quote": "551 Chris Gallus Chairman"
     },
-    "pollie_slug": "christine-gallus"
+    "pollie_slug": "christine-gallus",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "PM&C FOI release FOI-2017-131 (Register of Lobbyists extract) lists entity 551, 'new energy directions Pty Ltd', with '551 Chris Gallus Chairman'. Identity rests on the name and on co-director Susan Jeanes, a former SA Liberal MHR; the register does not say Gallus was an MP. Start and end dates unknown."
+    }
   },
   {
     "role": "Business Advisor",
@@ -55645,7 +55650,12 @@
       "url": "https://bpmri.org.au/about-us/governance/bpmri-board.html",
       "quote": "Former Australian Senator and BPMRI Board Member/Business Advisor (Dec 13/05/2025)"
     },
-    "pollie_slug": "alan-eggleston"
+    "pollie_slug": "alan-eggleston",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The institute's own board page (bpmri.org.au) carries a 'Vale Dr Alan Eggleston' tribute describing him as 'Former Australian Senator and BPMRI Board Member/Business Advisor'. The page gives no start or end date for the role."
+    }
   },
   {
     "role": "Committee Member",
@@ -55656,6 +55666,11 @@
       "url": "http://devonportchoral.org/wp-content/uploads/2019/12/Newsletter-Dec-19.pdf",
       "quote": "Current Committee President - Maree Brodzinski Senior Vice President - Meegan Hughes 2nd Vice President - Emil Djakic Secretary/Public Officer - Jane Foote Treasurer - Felicity Sly Assets Manager - Kimbra Westcott Choir Liaison Officer - Felicity Sly Wardrobe Custodian - Jenny Slater Members: Sid Sidebottom, John Lee-Archer, Belinda Gunson, Guy Carey, Will Lawson, Andrea Harding, Barbara Gilbery"
     },
-    "pollie_slug": "sid-sidebottom"
+    "pollie_slug": "sid-sidebottom",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Devonport Choral Society newsletter, December 2019, lists 'Sid Sidebottom' under 'Members' in its 'Current Committee' block. Identity is inferred from the distinctive name and Devonport being in the electorate of Braddon; the newsletter does not say he was an MP."
+    }
   }
 ]
