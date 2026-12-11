@@ -55672,5 +55672,15 @@
       "by": "claude",
       "note": "Devonport Choral Society newsletter, December 2019, lists 'Sid Sidebottom' under 'Members' in its 'Current Committee' block. Identity is inferred from the distinctive name and Devonport being in the electorate of Braddon; the newsletter does not say he was an MP."
     }
+  },
+  {
+    "role": "Member, National Political Advisory Board",
+    "organisation": "Women for Election",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://aapnews.aap.com.au/news/former-political-rivals-band-together-on-gender-parity",
+      "https://nit.com.au/04-08-2025/19450/former-minister-linda-burney-joins-cross-party-effort-for-gender-parity"
+    ],
+    "pollie_slug": "rachel-siewert"
   }
 ]
