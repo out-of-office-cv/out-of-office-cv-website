@@ -55681,6 +55681,11 @@
       "https://aapnews.aap.com.au/news/former-political-rivals-band-together-on-gender-parity",
       "https://nit.com.au/04-08-2025/19450/former-minister-linda-burney-joins-cross-party-effort-for-gender-parity"
     ],
-    "pollie_slug": "rachel-siewert"
+    "pollie_slug": "rachel-siewert",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "AAP News: \"Board members include former Liberal minister Karen Andrews, former Labor minister Linda Burney, former Greens senator Rachel Siewert and former independent MP Zoe Daniel.\" NIT (4 Aug 2025) repeats this. Sources call it a political/national advisory board; exact title not stated."
+    }
   }
 ]
