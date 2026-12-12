@@ -7907,12 +7907,12 @@
     "attempts": 1
   },
   "daryl-melham|Campaign Director|Australian Labor Party Banks Federal Electorate Council|null": {
-    "last_examined_at": "2026-12-05T15:15:59.920Z",
-    "attempts": 1
+    "last_examined_at": "2026-12-12T15:09:41.954Z",
+    "attempts": 2
   },
   "shayne-murphy|Chief Executive Officer|Enerbi|null": {
-    "last_examined_at": "2026-12-05T15:15:59.920Z",
-    "attempts": 1
+    "last_examined_at": "2026-12-12T15:09:41.954Z",
+    "attempts": 2
   },
   "graham-perrett|Chair|Vision 2020 Australia|null": {
     "last_examined_at": "2026-12-06T15:12:16.139Z",
@@ -7976,6 +7976,10 @@
   },
   "sid-sidebottom|Committee Member|Devonport Choral Society|null": {
     "last_examined_at": "2026-12-11T15:12:42.413Z",
+    "attempts": 1
+  },
+  "rachel-siewert|Member, National Political Advisory Board|Women for Election|null": {
+    "last_examined_at": "2026-12-12T15:09:41.954Z",
     "attempts": 1
   }
 }
