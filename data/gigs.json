@@ -55687,5 +55687,14 @@
       "by": "claude",
       "note": "AAP News: \"Board members include former Liberal minister Karen Andrews, former Labor minister Linda Burney, former Greens senator Rachel Siewert and former independent MP Zoe Daniel.\" NIT (4 Aug 2025) repeats this. Sources call it a political/national advisory board; exact title not stated."
     }
+  },
+  {
+    "role": "Secretary",
+    "organisation": "Australian Labor Party, Charlestown Branch",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.patconroy.com.au/media/parliamentary-speeches/condolence-motion-the-passing-of-the-hon-peter-frederick-morris-oam/"
+    ],
+    "pollie_slug": "peter-morris"
   }
 ]
