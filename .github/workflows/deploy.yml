@@ -7,8 +7,7 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
+  pages: read
 
 concurrency:
   group: pages
@@ -24,18 +23,18 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
+      - run: pnpm run format:check
+
       - run: pnpm run typecheck
 
       - run: pnpm run lint
-
-      - run: pnpm run format:check
 
       - run: pnpm run test
 
       - uses: actions/cache@v6.1.0
         with:
           path: node_modules/.astro
-          key: astro-${{ github.sha }}
+          key: astro-${{ hashFiles('pnpm-lock.yaml', 'astro.config.ts') }}
           restore-keys: astro-
 
       - run: pnpm run build
@@ -47,6 +46,9 @@ jobs:
           path: dist
 
   deploy:
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
