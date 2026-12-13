@@ -55695,6 +55695,11 @@
     "sources": [
       "https://www.patconroy.com.au/media/parliamentary-speeches/condolence-motion-the-passing-of-the-hon-peter-frederick-morris-oam/"
     ],
-    "pollie_slug": "peter-morris"
+    "pollie_slug": "peter-morris",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Pat Conroy MP's condolence speech for the Hon Peter Frederick Morris OAM (patconroy.com.au) says: \"He was secretary of the mighty Charlestown branch of the party up until 2015.\" It places this 17 years after he left parliament in 1998, so the role is post-parliamentary. The speech is about the former Shortland MP himself, so there is no namesake problem. It gives no start date, so none was added."
+    }
   }
 ]
