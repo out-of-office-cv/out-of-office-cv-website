@@ -55,6 +55,11 @@ sync_checkout_and_reexec() {
     exec "$0" "$@"
 }
 
+# Claude Code stops web searches at 200 per session, counted across every
+# subagent. A find run wants about 25 per pollie for 15 pollies; at the default,
+# the last several get no searches and still count as searched.
+export CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION="${CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION:-600}"
+
 # Run one skill through the shared dotfiles dispatcher, leaving its exit status
 # in AGENT_EXIT rather than swallowing it: a crashed agent and a genuinely quiet
 # run both produce no diff, and only the exit code tells them apart afterwards.
