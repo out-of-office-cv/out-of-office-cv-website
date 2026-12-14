@@ -6,8 +6,7 @@ description: >
   new gigs, searching for politician jobs after parliament, or adding roles to
   the dataset.
 disable-model-invocation: true
-argument-hint: "[pollie-slug or strategy]"
-model: sonnet
+argument-hint: "[pollie-slug...]"
 allowed-tools: Read, Grep, Glob, Bash, WebSearch, WebFetch, Task
 ---
 
@@ -34,202 +33,31 @@ If the directory is missing or empty, carry on.
 
 ## Step 1: select target politicians
 
-Read in this order:
+Run `pnpm -s exec tsx scripts/select-pollies.ts`. It prints up to 15 pollies as
+JSON, each with its roster record, `lastSearched` and existing gigs. If the
+invocation supplied one or more pollie slugs (e.g.
+`/find-gigs christopher-pyne`), pass them as arguments and only those are
+selected, due or not. Read them off the invocation line as given: do not expect
+them to have been substituted into this file.
 
-1. `data/pollies.csv` --- pollie metadata.
-2. `data/gigs.json` --- all gigs.
-3. `data/find-state.json` --- `{slug: ISO-timestamp}` of last find attempts.
-   Treat as `{}` if the file doesn't exist yet.
+Use the script's selection and order as they are. Its comments explain the
+rules.
 
-If the invocation supplied a pollie slug (e.g. `/find-gigs christopher-pyne`),
-use that single pollie and skip the eligibility check below. Read it off the
-invocation line as given: do not expect it to have been substituted into this
-file.
-
-Otherwise, build the eligible set:
-
-- A pollie is _eligible_ if their slug is either absent from `find-state.json`
-  or has a `last_searched_at` more than 14 days before today.
-- Put pollies who have never been searched (absent from `find-state.json`) ahead
-  of those merely due a re-search. Most of the roster has never been searched,
-  and treating both groups alike means a run spends most of its budget
-  re-searching pollies who already came up empty.
-- Within each group, sort by current gig count (ascending) so those with fewer
-  gigs are checked first. Among ties, randomise.
-- Select up to 15 pollies.
-
-The 15-pollie cap bounds the run; there's no separate gig cap.
-
-Print the selection (slug + current gig count) before dispatching.
+Print the selection (slug, last searched, current gig count) before dispatching.
 
 ## Step 2: dispatch one subagent per pollie in parallel
 
-Dispatch one sonnet subagent per pollie, concurrently.
+Dispatch one subagent per pollie, concurrently. Do not set a model on them: they
+inherit this run's, which the caller chooses.
 
-Each subagent prompt must include:
+The research brief is `.claude/skills/find-gigs/researcher.md`. Each subagent
+prompt is:
 
-- The pollie record: name, party, electorate, house, ceased date, slug.
-- The pollie's existing gigs (so the subagent can avoid re-discovering them ---
-  soft signal only; you do authoritative dedup in Step 4).
-- The search instructions below (verbatim).
-- The role-naming rules below (verbatim).
-- The category list below (verbatim).
-- The required output schema.
-- An instruction to write its result to `data/.find-inflight/<pollie_slug>.json`
-  (creating the directory if needed) as its last action before returning, and to
-  return that same JSON in a single fenced block. The file is what survives an
-  interrupted run; the returned block is only a fallback for a subagent that
-  died before writing.
+- an instruction to read that file in full, by absolute path, and follow it
+- that pollie's JSON object from Step 1, unabridged
 
-### Search instructions (verbatim in subagent prompt)
-
-> Search the web using these query patterns:
->
-> 1. `"[Name]" former politician board director appointment`
-> 2. `"[Name]" after parliament consulting advisory role`
-> 3. `"[Name]" [party] [state] new role position`
-> 4. `"[Name]" company board OR director OR chair OR advisor`
-> 5. Site-specific: `site:linkedin.com "[Name]"`, `site:afr.com "[Name]"`
->
-> Check the registers and filings that record these roles, as well as news
-> coverage:
->
-> - ASIC company extracts and the ASIC company register (directorships and
->   company officeholders)
-> - ASX announcements and disclosures (listed-company board appointments)
-> - annual reports and company filings
-> - the federal Register of Lobbyists (lobbyists.ag.gov.au) and the state
->   lobbyist registers
-> - the ACNC charity register (nonprofit and charity board roles)
-> - government appointment announcements (ministerial media releases, gazette
->   notices)
->
-> Wikipedia is fine for finding leads, but cite the primary source it points to.
->
-> Look for ALL types of post-parliamentary roles:
->
-> - Board positions (director, chair, advisory board member)
-> - Consulting or lobbying work
-> - Academic positions (professor, fellow, visiting scholar)
-> - Corporate roles (CEO, executive, advisor)
-> - Nonprofit or charity work
-> - Government appointments (ambassador, commissioner)
-> - Media roles (columnist, commentator, presenter)
-> - Industry association roles
->
-> For each potential gig, use WebFetch to visit the source page and confirm:
->
-> - The person is indeed the former politician (not a namesake).
-> - The role was taken after leaving parliament.
-> - The source URL actually confirms the role.
->
-> **What counts as a gig.** A gig is a _position held over time_: a board seat,
-> a standing column, a professorship, an appointment, an executive or advisory
-> role. A one-off act is not a gig, however well sourced --- a single opinion
-> piece, one conference talk, a one-time award, a single quoted comment. If the
-> evidence shows the person doing something once, there is no gig to add.
->
-> **The source must state the role.** At least one source has to say, in its own
-> words, that this person holds or held this position. A source that merely
-> shows them doing the activity does not establish a role: three bylined
-> articles are not evidence of the title "Columnist" unless something says they
-> write a column. Quote the sentence that states it --- see `role_evidence` in
-> the output schema. If you cannot quote one, do not return the candidate.
->
-> **Self-published sources are fine, as long as they are linkable.** The
-> person's own LinkedIn profile or posts, X, or personal blog all count. What
-> matters is that you can cite the specific post or page by URL, so a human can
-> follow it and see the same thing you did --- not a screenshot, not "their
-> LinkedIn feed", not a search results page. A self-published source still has
-> to _state the role_ like any other: "delighted to be joining the board of X"
-> passes, three posts linking their own articles do not, because none of them
-> says what the position is.
->
-> **Obituaries and vale pieces** are good evidence for roles they explicitly
-> name, and no evidence at all for roles you infer from them.
->
-> Missing dates are still fine --- omit `start_date` rather than guessing. It is
-> role existence that has to be evidenced, not its detail.
->
-> Prefer precision over coverage. A wrong gig goes onto a public site and costs
-> a human a verification pass to remove; a missed gig is picked up next sweep.
-> Do not fabricate gigs or source URLs. If your search turns up nothing, return
-> an empty `candidates` array rather than making things up.
-
-### Role-naming rules (verbatim in subagent prompt)
-
-> To keep the dataset consistent and reduce accidental duplicates across runs:
->
-> - **Expand acronyms** to their canonical full form. Write
->   `Chief Executive Officer` not `CEO`, `Chief Financial Officer` not `CFO`,
->   `Chief Operating Officer` not `COO`, `Non-Executive Director` not `NED`,
->   `Australian Broadcasting Corporation` not `ABC` (in the organisation field),
->   and so on. If the source uses an acronym, expand it before storing.
-> - **Use Australian English** spellings (`organisation`, not `organization`).
-> - **Strip leading articles** ("The", "A") from organisation names unless
->   they're part of a registered legal name.
-> - **Drop redundant qualifiers** that don't change the role's identity: prefer
->   `Director` over `Board Director` (a director is by definition on the board);
->   prefer `Chair` over `Chairperson` / `Chairman` / `Chairwoman`.
-
-### Categories (verbatim in subagent prompt)
-
-> Each gig must use one of these exact categories:
->
-> - Natural Resources (Mining, Oil & Gas)
-> - Energy (Renewables & Traditional)
-> - Agriculture, Forestry & Fisheries
-> - Environment, Climate & Sustainability
-> - Health, Medical & Aged Care
-> - Pharmaceutical & Biotechnology
-> - Education, Academia & Research
-> - Government, Public Administration & Civil Service
-> - Diplomacy & International Relations
-> - Politics, Campaigning & Party Operations
-> - Defence & Military and Security
-> - Nonprofit, NGO and Charity
-> - Legal & Judicial
-> - Professional Services & Management Consulting
-> - Financial Services and Banking
-> - Technology (Software, IT & Digital Services)
-> - Telecommunications & Network Infrastructure
-> - Media, Communications & Public Relations
-> - Gambling, Gaming and Racing
-> - Retail, Hospitality & Tourism
-> - Arts, Culture & Sport
-> - Science, Engineering & Technical Professions
-> - Retired
-
-### Required output schema
-
-```ts
-type Candidate = {
-  role: string;
-  organisation: string;
-  category: string; // one of the categories listed above
-  sources: string[]; // at least one URL
-  role_evidence: {
-    url: string; // which source, must be one of `sources`
-    quote: string; // sentence from that page stating the person holds the role
-  };
-  start_date?: string; // YYYY-MM-DD if known, omit otherwise
-  end_date?: string; // YYYY-MM-DD if known, omit otherwise
-};
-
-type SubagentOutput = {
-  pollie_slug: string;
-  candidates: Candidate[]; // empty array if nothing found
-};
-```
-
-The subagent must return exactly one fenced JSON block matching
-`SubagentOutput`. It must not include a `verification` field: these are
-unverified candidates, and `verification` is only set by the human verification
-flow or by the verify-gigs skill.
-
-`role_evidence.quote` must be copied from the page, not paraphrased or composed.
-It is what Step 3a checks, and a candidate that cannot supply one does not
-belong in the output.
+Do not summarise the brief, restate parts of it, or add a budget or a request to
+be quick: subagents given a shortened prompt stop after two or three searches.
 
 ## Step 3: collect findings
 
@@ -238,10 +66,14 @@ For each pollie dispatched this run and each leftover sidecar found in Step 0:
 - Read `data/.find-inflight/<slug>.json`. Fall back to the subagent's returned
   fenced JSON block only when the sidecar is missing.
 - Parse the JSON.
-- Validate against the schema. Drop entire subagent outputs that fail to parse;
+- Validate against the schema in `researcher.md`. Drop entire subagent outputs that fail to parse;
   log which slugs were dropped.
 - A subagent that returns nothing parseable causes that pollie to be skipped,
   not the whole run aborted.
+
+If an output lists fewer than 8 `searches`, dispatch that pollie once more, with
+the earlier `searches` and `candidates` included so the second pass covers new
+ground, and merge the two sets of candidates. Never a third time.
 
 Attach `pollie_slug` (from the wrapper) to each candidate before passing to
 Step 4.
@@ -341,6 +173,7 @@ next run can retry them, and abort.
 
 Per pollie:
 
+- Searches run, pages opened: N, N
 - Candidates returned: N
 - Screened out on evidence (Step 3a): N
 - Added: N
