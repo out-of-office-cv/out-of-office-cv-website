@@ -1160,7 +1160,11 @@
     "role": "Consultant and Advocate",
     "organisation": "Alliance for Gambling Reform",
     "category": "Nonprofit, NGO and Charity",
-    "sources": ["https://au.linkedin.com/in/zoe-daniel"],
+    "sources": [
+      "https://au.linkedin.com/in/zoe-daniel",
+      "https://www.themonthly.com.au/december-2025-january-2026/nation-reviewed/rorting-life",
+      "https://www.agr.org.au/_files/ugd/f3b93a_82cab88832524c57959a9e41452dda52.pdf"
+    ],
     "pollie_slug": "zoe-daniel"
   },
   {
@@ -9056,8 +9060,16 @@
     "role": "Board Member",
     "organisation": "National Institute of Circus Arts",
     "category": "Arts, Culture & Sport",
-    "sources": ["https://sourcewatch.org/index.php/Charles_Roderick_Kemp"],
-    "pollie_slug": "rod-kemp"
+    "sources": [
+      "https://sourcewatch.org/index.php/Charles_Roderick_Kemp",
+      "https://www.swinburne.edu.au/news/latest-news/2020/01/australia-day-honours-for-swinburne-community.php"
+    ],
+    "pollie_slug": "rod-kemp",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Swinburne University (NICA's parent institution at the time) lists in its 2020 Australia Day honours page: 'The Hon Charles Rod Kemp, former Chairman of the National Institute of Circus Arts (NICA)', AM 'for significant service to the Parliament of Australia and to the people of Victoria'. The Governor-General's gazette carries the same citation for The Honourable Charles Roderick Kemp, which confirms identity. Chairing the board establishes board membership, though the recorded title 'Board Member' understates the role. The Swinburne page gives no dates for his term. Post-parliament timing is inferred: NICA is a federally supported school and he was federal Arts Minister until 2007 and a senator until June 2008. No source with exact dates was found. The cited SourceWatch page returned HTTP 403 and was not read, so it is kept but not relied on."
+    }
   },
   {
     "role": "Board Member",
@@ -17266,7 +17278,10 @@
     "role": "Director",
     "organisation": "Calliope Investments Pty Ltd",
     "category": "Professional Services & Management Consulting",
-    "sources": ["https://au.linkedin.com/in/hon-de-anne-kelly-b34b738a"],
+    "sources": [
+      "https://au.linkedin.com/in/hon-de-anne-kelly-b34b738a",
+      "https://www.abc.net.au/news/2026-10-02/former-minister-de-anne-kelly-co-founded-offshore-casino/107197106"
+    ],
     "pollie_slug": "de-anne-kelly"
   },
   {
@@ -20688,7 +20703,12 @@
       "https://www.hawkerbritton.com/wp-content/uploads/2017/03/Jan%20McLucas%20(March%2012)(1).pdf"
     ],
     "pollie_slug": "jan-mclucas",
-    "start_date": "2017"
+    "start_date": "2017",
+    "verification": {
+      "decision": "rejected",
+      "by": "claude",
+      "note": "The cited source is not evidence of employment; the role appears to be a misreading of where the PDF was hosted. The live URL now redirects to Hawker Britton's insights archive, but the Wayback copy (https://web.archive.org/web/20230203042118id_/https://www.hawkerbritton.com/wp-content/uploads/2017/03/Jan%20McLucas%20%28March%2012%29%281%29.pdf) is a profile of her as a serving politician: 'Senator the Hon. Jan McLucas, Senator for Queensland, Parliamentary Secretary to the Prime Minister, Parliamentary Secretary for Disabilities and Carers'. It ends with the March 2012 reshuffle and never mentions a role at Hawker Britton. 'March 12' in the filename means March 2012, four years before she left the Senate. The 2017 start date seems to come from the '2017/03' upload folder, which also holds other Hawker Britton client briefings from 2012 to 2015. Search results also show a Hawker Britton 'New Gillard Ministry' briefing from March 2012 covering her appointment. Nothing else supports the role: two targeted web searches for McLucas with Hawker Britton found no link, the firm's current team and about pages do not name her, and her Wikipedia article does not mention the firm. Not conclusively checked: the Victorian lobbyist register page returned no usable content, and no archived team pages from 2016-2020 could be retrieved. Possible separate gig, seen only in search results and not verified: independent director, Australian Institute of Tropical Health and Medicine (James Cook University), https://www.aithm.jcu.edu.au/aithm-welcomes-new-board-director/ (now redirects)."
+    }
   },
   {
     "role": "Co-Chair, Consumer Reference Group",
@@ -24772,7 +24792,7 @@
     "role": "Founder and Chief Executive Officer",
     "organisation": "Castlereagh Honey",
     "category": "Agriculture, Forestry & Fisheries",
-    "sources": ["https://castlereaghhoney.au/pages/about-us"],
+    "sources": ["https://abr.business.gov.au/ABN/View?abn=17620658308"],
     "start_date": "2019-01-01"
   },
   {
@@ -36731,7 +36751,10 @@
     "organisation": "CPAC Australia",
     "category": "Politics, Campaigning & Party Operations",
     "sources": [
-      "https://www.facebook.com/CPACaustralia/videos/ross-cameron-on-the-cpac-stage-when-you-have-a-situation-when-an-australian-prim/1075084369837969/"
+      "https://www.facebook.com/CPACaustralia/videos/ross-cameron-on-the-cpac-stage-when-you-have-a-situation-when-an-australian-prim/1075084369837969/",
+      "https://www.cpac.network/cpac-2026-speakers",
+      "https://www.cpac.network/cpac-2026-agenda",
+      "https://www.youtube.com/watch?v=BM03notwHXc"
     ],
     "pollie_slug": "ross-cameron"
   },
@@ -41557,9 +41580,16 @@
     "category": "Legal & Judicial",
     "sources": [
       "https://www.innsofcourt.com.au/barristers-area-of-practice-first",
-      "https://www.innsofcourt.com.au/barristers-floor-first-name-1"
+      "https://www.innsofcourt.com.au/barristers-floor-first-name-1",
+      "https://web.archive.org/web/20220304032814/https://www.innsofcourt.com.au/joseph-ludwig",
+      "https://www.aph.gov.au/senator_ludwig"
     ],
-    "pollie_slug": "joe-ludwig"
+    "pollie_slug": "joe-ludwig",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Inns of Court chambers' own profile page (archived 4 March 2022) is headed 'The Hon. Joseph W Ludwig | Barrister | Brisbane', Level 16, practising in industrial and employment law and commissions of inquiry, admitted 2004. The 'Hon.' title and the name match the former minister, Joseph William Ludwig, whose parliamentary biography lists 'Barrister' and work as an industrial advocate. The profile does not itself mention the Senate. The current chambers directory pages still list him, though the individual profile page now returns 404. No start date was found."
+    }
   },
   {
     "role": "Vice-Chancellor's Professorial Fellow",
@@ -42069,7 +42099,8 @@
     "category": "Legal & Judicial",
     "sources": [
       "https://lawyerlist.com.au/5511-Eamon-Lindsay-and-Richard-Lindsay.aspx",
-      "https://www.openinghours-au.com/solicitors/townsville"
+      "https://www.openinghours-au.com/solicitors/townsville",
+      "https://www.qlsproctor.com.au/2020/09/book-review-a-journey-with-the-pub-sols-of-papua-and-new-guinea/"
     ],
     "pollie_slug": "eamon-lindsay"
   },
@@ -43129,11 +43160,16 @@
     "role": "Adjunct Professor",
     "organisation": "University of Canberra",
     "category": "Education, Academia & Research",
-    "sources": ["https://au.linkedin.com/in/michaelsukkar"],
+    "sources": ["https://au.linkedin.com/in/michaelsukkar", "https://www.simondsgroup.com.au/"],
     "pollie_slug": "michael-sukkar",
     "role_evidence": {
       "url": "https://au.linkedin.com/in/michaelsukkar",
       "quote": "Michael Sukkar currently works as Adjunct Professor at University of Canberra"
+    },
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the Simonds Group (ASX-listed home builder) board of directors page, https://www.simondsgroup.com.au/. His Non-Executive Director biography identifies him as a former federal member of parliament, Assistant Treasurer and Minister for Housing, and states: \"He is also an Adjunct Professor at the University of Canberra, in the Faculty of Business, Government and Law.\" He joined the Simonds board in August 2025, after leaving parliament on 2025-05-03, and the biography describes the adjunct role as current. The cited LinkedIn profile could not be checked (HTTP 999 to automated requests) and is retained as a supporting source. No University of Canberra page naming him was found: its newsroom and staff directory pages showed no match, and its research profiles site returned HTTP 403. Web search was unavailable (search budget exhausted), so only directly fetched pages were checked. No start date for the role was found."
     }
   },
   {
@@ -43319,11 +43355,18 @@
     "category": "Education, Academia & Research",
     "sources": [
       "https://linkedin.com/in/alan-eggleston-62b2171b",
-      "https://au.linkedin.com/in/alan-eggleston-33b983150"
+      "https://au.linkedin.com/in/alan-eggleston-33b983150",
+      "https://web.archive.org/web/20170310032139/http://www.murdoch.edu.au/Research-capabilities/Asia-Research-Centre/_document/Asia-Research-Centre-Annual-Report-2015.pdf",
+      "https://australianpolitics.com/2014/06/18/valedictory-speech-senator-alan-eggleston-lib-wa.html/"
     ],
     "role_evidence": {
       "url": "https://linkedin.com/in/alan-eggleston-62b2171b",
       "quote": "Formerly Senator for WA now Research Fellow Asia Research Centre Murdoch University"
+    },
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by Murdoch University's Asia Research Centre 2015 Annual Report (p. 2, archived PDF), which lists 'Alan Eggleston (Honorary Research Fellow)' under 'Centre Researchers'. The report does not itself call him a former senator. Identity comes from his June 2014 Senate valedictory speech, where he says he has a Murdoch degree in politics and international studies 'largely focused on Asia' and 'I have been offered a post at Murdoch post-Senate'. The recorded LinkedIn headline ('Formerly Senator for WA now Research Fellow Asia Research Centre Murdoch University') agrees, but both LinkedIn URLs returned HTTP 999 (bot block, not 404), so I could not re-read them and have kept them. The position was honorary. The 2015 listing is after he left the Senate on 2014-06-30. No source found gives exact start or end dates, so none are proposed."
     }
   },
   {
@@ -43435,11 +43478,20 @@
     "organisation": "Sandhurst Catholic Early Childhood Education and Care",
     "category": "Education, Academia & Research",
     "sources": [
-      "https://www.linkedin.com/posts/catholic-education-sandhurst_as-we-wrap-up-the-year-we-acknowledge-and-activity-7405079230197325824-DBK2"
+      "https://www.linkedin.com/posts/catholic-education-sandhurst_as-we-wrap-up-the-year-we-acknowledge-and-activity-7405079230197325824-DBK2",
+      "https://acncpubfilesprodstorage.blob.core.windows.net/public/085addfd-0f02-eb11-a813-000d3ad1f497-4aad1cf2-cf98-4275-ba96-3c4bf5950321-Financial%20Report-65e564e7-ef70-f111-ab0d-7ced8d33fdea-SCECEC_Ltd_Annual_Report_Year_Ended_31st_December_2025_(signed).pdf",
+      "https://acncpubfilesprodstorage.blob.core.windows.net/public/085addfd-0f02-eb11-a813-000d3ad1f497-4aad1cf2-cf98-4275-ba96-3c4bf5950321-Financial%20Report-2322e4b0-d934-ef11-8e4e-000d3acb3640-Sandhurst_Catholic_Early_Childhood_Education__Care-Annual_Financial_Statement-31122023-2023.pdf"
     ],
     "role_evidence": {
       "url": "https://www.linkedin.com/posts/catholic-education-sandhurst_as-we-wrap-up-the-year-we-acknowledge-and-activity-7405079230197325824-DBK2",
       "quote": "Damian Drum MP (Sandhurst Catholic Early Childhood Education & Care Ltd Board) for your leadership and service to Catholic education and early childhood in Sandhurst."
+    },
+    "start_date": "2024-01-01",
+    "end_date": "2025-11-26",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the company's own annual reports, lodged with the ACNC. The directors' report for the year ended 31 December 2025 lists 'Mr Damian Drum (resigned 26/11/2025)' as a director of Sandhurst Catholic Early Childhood Education & Care Ltd, and the 2023 report lists 'Mr Damian Drum (commenced 01/01/2024)'. Both reports carry a director biography that identifies him as the former MP: '20 years in both State (Victoria) and Federal Governments' and 'senior coach of the Freemantle [sic] Football Club in Australian Football League from 1999 to 2001'. The cited LinkedIn post from Catholic Education Sandhurst (December 2025, dated from its activity ID) supports this, thanking 'Damian Drum MP (Sandhurst Catholic Early Childhood Education & Care Ltd Board)' as one of four retiring directors and committee members. He started after leaving parliament in April 2022. Start and end dates are taken from the annual reports."
     }
   },
   {
@@ -44907,15 +44959,31 @@
     "role": "Member",
     "organisation": "National Capital Authority",
     "category": "Government, Public Administration & Civil Service",
-    "sources": ["https://gawlerhistory.com/index.php/Andrew_AO_John_Neil"],
-    "pollie_slug": "neil-andrew"
+    "sources": [
+      "https://gawlerhistory.com/index.php/Andrew_AO_John_Neil",
+      "https://web.archive.org/web/20080721123223/http://www.nationalcapital.gov.au/corporate/publications/annual_reports/2006-2007/01/06.asp"
+    ],
+    "pollie_slug": "neil-andrew",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the National Capital Authority's own Annual Report 2006-07 (archived), chapter 1, Authority membership: \"The Hon Neil Andrew was appointed as a part-time member for three years commencing 1 January 2007. Elected to the House of Representatives for the South Australian seat of Wakefield in 1983, Mr Andrew served as a member of the Federal Parliament until 2004.\" It also names him as former Speaker and Crawford Fund chairman, so identity is certain. The cited Gawler History page agrees (\"appointed to the National Capital Authority\") but gives no dates. The gig has no dates recorded: the start was 1 January 2007, and the three-year term implies an end around 31 December 2009, though no source confirming the actual end was found."
+    }
   },
   {
     "role": "Commissioner",
     "organisation": "Australian Centre for International Agricultural Research",
     "category": "Agriculture, Forestry & Fisheries",
-    "sources": ["https://gawlerhistory.com/index.php/Andrew_AO_John_Neil"],
-    "pollie_slug": "neil-andrew"
+    "sources": [
+      "https://gawlerhistory.com/index.php/Andrew_AO_John_Neil",
+      "https://www.aciar.gov.au/sites/default/files/legacy/node/8925/Full%20mazagine.pdf"
+    ],
+    "pollie_slug": "neil-andrew",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by ACIAR's own Partners magazine, March-June 2008. It says the Commission, which replaced the ACIAR Board of Management under 2007 governance changes, has a membership that \"includes The Hon. Neil Andrew, Mr Barry Buffier, Mr Peter Core, Mr David Crombie, Mr Bruce Davis and Dr John Williams\". Another caption in the issue reads \"ACIAR Commissioner the Hon. Neil Andrew\". The magazine does not mention his parliamentary career, but the \"Hon.\" style fits, and the cited Gawler History biography of the former Speaker says he was appointed \"as a Commissioner on the Australian Centre for International Agricultural Research\". Exact term dates were not found. Namesake warning: Professor Neil Andrew (University of Wollongong), appointed to the same Commission in October 2026, is a different person, so sources about that appointment must not be attached to this gig."
+    }
   },
   {
     "role": "Psychologist",
@@ -49650,7 +49718,12 @@
     },
     "start_date": "2018-01-01",
     "end_date": "2021-12-31",
-    "pollie_slug": "bruce-billson"
+    "pollie_slug": "bruce-billson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by one source, the CEO Institute's official profile of Billson, its chair. It lists 'Endeavour Group advisory council (2018-2021)' and, on the same page, 'Federal Member for Dunkley (7 terms) 1996 - 2016', so identity is certain. The bio is probably self-supplied, and I found no independent corroboration. Searches for Billson with Endeavour Group, Endeavour Drinks and Woolworths, including one aimed at endeavourgroup.com.au, drinks trade press and the AFR, found no other mention. Crikey's Feb 2021 article and a Franchise Executives article on his BDC Partners appointment list other roles but not this one. His LinkedIn profile could not be accessed. The source gives years only, so the day and month are placeholders. He became Small Business Ombudsman on 11 March 2021, so the role may have ended well before the recorded 2021-12-31. No source gives an exact end date, so the dates are unchanged."
+    }
   },
   {
     "role": "Contributor",
@@ -49663,7 +49736,12 @@
     },
     "start_date": "2018-01-01",
     "end_date": "2018-12-31",
-    "pollie_slug": "bruce-billson"
+    "pollie_slug": "bruce-billson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by one source, the CEO Institute's official profile of Billson, its chair. It lists 'Sky News contributor, Australian News Channel (2018)' and, on the same page, 'Federal Member for Dunkley (7 terms) 1996 - 2016', so identity is certain. Australian News Channel is the company that operates Sky News Australia. The bio is probably self-supplied, and I found no independent corroboration. Searches for Billson as a Sky News contributor or commentator in 2018 found only his 2013-2015 interviews as minister and an IMDb listing for a 2020 episode of 'Sky News Across Australia', neither of which establishes a contributor role. His LinkedIn profile could not be accessed. The source gives the year only, so the recorded day and month are placeholders."
+    }
   },
   {
     "role": "Non-Executive Director",
@@ -50754,7 +50832,9 @@
     "role": "Member",
     "organisation": "CSIRO Energy and Transport Sector Advisory Council",
     "category": "Energy (Renewables & Traditional)",
-    "sources": ["http://jeanesholland.com.au/profiles.html"],
+    "sources": [
+      "https://web.archive.org/web/20150228031916/http://jeanesholland.com.au/profiles.html"
+    ],
     "pollie_slug": "susan-jeanes"
   },
   {
@@ -53401,7 +53481,11 @@
     "role": "Director",
     "organisation": "Ensemble Theatre",
     "category": "Arts, Culture & Sport",
-    "sources": ["https://www.ensemble.com.au/about/"],
+    "sources": [
+      "https://www.ensemble.com.au/about/",
+      "https://www.ensemble.com.au/wp-content/uploads/2026/10/ET-ANNUAL-REPORT-2025-web-Final.pdf",
+      "https://acncpubfilesprodstorage.blob.core.windows.net/public/5512b7df-39af-e811-a963-000d3ad24077-24fac54b-cc57-4932-a965-357659203dda-Financial%20Report-5ad39a3a-4f74-f111-ab0f-002248111f49-2025_Financial_Statement_31_December_2025_Signed.pdf"
+    ],
     "pollie_slug": "trent-zimmerman"
   },
   {
@@ -53483,8 +53567,18 @@
     "role": "National Patron",
     "organisation": "Lifeline Australia",
     "category": "Nonprofit, NGO and Charity",
-    "sources": ["https://www.polioaustralia.org.au/john-tierney/"],
-    "pollie_slug": "john-tierney"
+    "sources": [
+      "https://www.polioaustralia.org.au/john-tierney/",
+      "https://www.polioaustralia.org.au/our-activities/polio-awareness-month-october/were-still-here-campaign-heroes/john-tierney-were-still-here-campaign-hero/"
+    ],
+    "pollie_slug": "john-tierney",
+    "start_date": "2005",
+    "end_date": "2011",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the cited Polio Australia bio (https://www.polioaustralia.org.au/john-tierney/), the official site of an organisation he led as National President: 'John has undertaken pro bono government advisory work for Lifeline Australia, National Patron (2005-11) & Polio Australia, National Patron since 2010 and National President (2012-17)'. Identity is clear: the bio covers his time as a Federal Senator 1991-2005, his University of Newcastle lectureship and his OAM/AM. The added second Polio Australia page (2012) calls him a former Senator for NSW and mentions pro bono government relations advisory work for Lifeline Australia, but not the patron title. Lifeline's 2011-12 annual report names John Brogden as National Patron, which fits Tierney having finished by 2011. Caveat: the patron title rests on the one bio, which is probably self-supplied. No Lifeline document naming him was found: the annual reports on Lifeline's site start at 2011-12, his Wikipedia article doesn't mention Lifeline, and the honours database pages returned no usable text. The web search limit was reached before the last searches (2019 AM media notes, Hansard/aph.gov.au, Newcastle/Hunter coverage) could run. The record had no dates, so 2005 and 2011 are added from the bio. It gives years only, so a start after he left the Senate on 2005-04-14 is plausible but not confirmed to the month."
+    }
   },
   {
     "role": "Non-Executive Director",
@@ -53989,9 +54083,16 @@
     "category": "Energy (Renewables & Traditional)",
     "sources": [
       "https://euaa.com.au/wp-content/uploads/2017/05/MR-2015-09-21-EUAA-Welcomes-new-Turnbull-Ministry.pdf",
-      "https://ministers.finance.gov.au/assistant/media-release/2019/04/10/board-appointments-national-housing-finance-and-investment-corporation"
+      "https://ministers.finance.gov.au/assistant/media-release/2019/04/10/board-appointments-national-housing-finance-and-investment-corporation",
+      "https://reneweconomy.com.au/shorten-slams-coalition-flat-earthers-as-incumbents-bite-back-96312/",
+      "https://www.housingaustralia.gov.au/sites/default/files/2022-10/nhfic-annual-report-2019-20.pdf"
     ],
-    "pollie_slug": "phillip-barresi"
+    "pollie_slug": "phillip-barresi",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "RenewEconomy (24 July 2015) confirms both person and role: after introducing the Energy Users Association, it quotes 'EUA CEO Phil Barresi, who was a Federal Liberal Party MP for 11 years'. The cited EUAA media release of 21 September 2015 names 'EUAA CEO Phil Barresi' but does not mention parliament. The NHFIC Annual Report 2019-20 (p. 49) corroborates identity: Phillip Barresi 'held former appointments as CEO for both a leading energy industry association and an electricity generator industry group' and, prior to this, 'served as a member of the Australian Parliament for nearly 12 years'; it does not name the EUAA. EUAA posts and RenewEconomy place him in the role from at least February 2014 to December 2015, after he left parliament in 2007; the EUAA announced Andrew Richards as its new CEO on 1 August 2016. Exact start and end dates were not found, so none are proposed. The cited finance.gov.au release returned HTTP 403 to automated fetching, so its content was not checked; it is retained because a 403 does not show the page is dead. Web search was unavailable (budget used up), so sources were found through direct page fetches and the sites' own search."
+    }
   },
   {
     "role": "Founder",
@@ -55700,6 +55801,298 @@
       "decision": "verified",
       "by": "claude",
       "note": "Pat Conroy MP's condolence speech for the Hon Peter Frederick Morris OAM (patconroy.com.au) says: \"He was secretary of the mighty Charlestown branch of the party up until 2015.\" It places this 17 years after he left parliament in 1998, so the role is post-parliamentary. The speech is about the former Shortland MP himself, so there is no namesake problem. It gives no start date, so none was added."
+    }
+  },
+  {
+    "role": "Regular Panellist",
+    "organisation": "Sky News Australia",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "https://ministers.pmc.gov.au/gorman/2024/television-interview-sky-news-agenda-0",
+      "https://ministers.pmc.gov.au/gorman/2022/television-interview-sky-news-newsday-4",
+      "https://www.patrickgormanmp.com/latest-news/2026/7/21/transcript-sky-news-monday-20-july-2026"
+    ],
+    "role_evidence": {
+      "url": "https://ministers.pmc.gov.au/gorman/2024/television-interview-sky-news-agenda-0",
+      "quote": "Our regular panel, the Assistant Minister to the Prime Minister, Patrick Gorman, and former Liberal MP and New South Wales party president, former there as well, Jason Falinski."
+    },
+    "pollie_slug": "jason-falinski",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the official Sky News transcripts on ministers.pmc.gov.au. In the 2024 Sky News Agenda transcript, host Tom Connell introduces 'Our regular panel, the Assistant Minister to the Prime Minister, Patrick Gorman, and former Liberal MP and New South Wales party president, former there as well, Jason Falinski.' The 2022 Newsday transcript identifies him as 'the former member for Mackellar' and the 'other half of this panel', with Connell saying 'we're going to be going every fortnight again. Falinski-Gorman is back.' That interview took place after the change of government, so the role is post-parliamentary, although the segment with Gorman began while he was still an MP. The July 2026 transcript on patrickgormanmp.com again has him on 'our political panel' and refers to his appearance the previous week. All three cited sources are live and name him. No further searches were needed."
+    }
+  },
+  {
+    "role": "Non-Executive Director",
+    "organisation": "Helloworld Travel",
+    "category": "Retail, Hospitality & Tourism",
+    "sources": [
+      "https://travelweekly.com.au/former-treasurer-peter-costello-appointed-to-helloworld-board/",
+      "https://www.helloworldlimited.com.au/board-profiles/",
+      "https://announcements.asx.com.au/asxpdf/20260922/pdf/074c3n30vjhyvv.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://travelweekly.com.au/former-treasurer-peter-costello-appointed-to-helloworld-board/",
+      "quote": "Helloworld Travel Limited has appointed former Federal Treasurer Peter Costello AC as an independent director, effective 1 June 2026, according to an ASX listing released this morning."
+    },
+    "start_date": "2026-06-01",
+    "pollie_slug": "peter-costello",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Helloworld's own board page: 'Hon. Peter Costello AC was appointed to the Board on 1 June 2026', identifying him as Treasurer for over 11 years. The company's 2026 AGM notice (ASX) lists him for election with 'TERM: Non-Executive Director since 1 June 2026'. Travel Weekly also reports the appointment."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Queensland Commission of Audit",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://queenslandeconomywatch.com/wp-content/uploads/2016/10/qld-coa-executive-summary-report.pdf",
+      "https://www.itnews.com.au/news/qld-to-move-to-ict-as-a-service-341798"
+    ],
+    "role_evidence": {
+      "url": "https://queenslandeconomywatch.com/wp-content/uploads/2016/10/qld-coa-executive-summary-report.pdf",
+      "quote": "The Independent Commission of Audit consists of three independent Commissioners appointed by the Premier and the Treasurer as follows: The Honourable Peter Costello AC (Chairman), Dr Doug McTaggart and Professor Sandra Harding."
+    },
+    "start_date": "2012-03",
+    "end_date": "2013-02",
+    "pollie_slug": "peter-costello",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Commission's final report executive summary names the commissioners as 'The Honourable Peter Costello AC (Chairman), Dr Doug McTaggart and Professor Sandra Harding', and is dated 28 February 2013, which supports the end date. iTnews (2 May 2013) says the 'former national Treasurer Peter Costello was tasked with leading the Commission of Audit' in March of the previous year, which supports the start date."
+    }
+  },
+  {
+    "role": "Trustee",
+    "organisation": "Melbourne Cricket Ground Trust",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://web.archive.org/web/20201027182056id_/https://www.mcg.org.au/_/media/files/mcg/about-us/mcc0547-mcg-trust_annual-report-201819_web.pdf?la=en"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20201027182056id_/https://www.mcg.org.au/_/media/files/mcg/about-us/mcc0547-mcg-trust_annual-report-201819_web.pdf?la=en",
+      "quote": "Hon Peter Costello AC has also left us as he came to the end of his term in late May. Peter was first appointed to the Trust in 2013 and brought a wealth of experience and knowledge to our table."
+    },
+    "start_date": "2013",
+    "end_date": "2019-05",
+    "pollie_slug": "peter-costello",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The MCG Trust Annual Report 2018/19 (archived copy loads) lists 'Hon. Peter Costello AC' among the Trustees. It says he 'came to the end of his term in late May' and 'was first appointed to the Trust in 2013'. Both recorded dates match."
+    }
+  },
+  {
+    "role": "Member, External Advisory Panel",
+    "organisation": "Australian Securities and Investments Commission",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://download.asic.gov.au/media/3437945/asic-annual-report-2014-15-full.pdf",
+      "https://www.insurancenews.com.au/regulatory-government/asic-adds-laker-to-advisory-group",
+      "https://www.moneymanagement.com.au/claire-mackay-joins-asic-advisory-panel"
+    ],
+    "role_evidence": {
+      "url": "https://www.insurancenews.com.au/regulatory-government/asic-adds-laker-to-advisory-group",
+      "quote": "Former Howard government treasurer Peter Costello is also to join the panel."
+    },
+    "start_date": "2014-08",
+    "pollie_slug": "peter-costello",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ASIC's Annual Report 2014-15, section 5.3.4 External Advisory Panel, lists among members the 'Chair of the Future Fund Board of Guardians (currently Peter Costello AC, ... former Australian Federal Treasurer)'. Insurance News (25 August 2014) reports he is to join the panel, and Money Management (October 2014) names him as a member. A Neos Kosmos report, seen only as a search extract because the page returned 403, describes a four-year appointment. No source confirming when he left was found, so no end date is added."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "ECG Financial",
+    "category": "Professional Services & Management Consulting",
+    "sources": [
+      "https://download.asic.gov.au/media/3437945/asic-annual-report-2014-15-full.pdf",
+      "https://www.businessnews.com.au/Person/Peter-Costello",
+      "https://web.archive.org/web/20170215145318/http://ecgfinancial.com.au/team/",
+      "https://web.archive.org/web/20150218031844/http://www.petercostello.com.au/about"
+    ],
+    "role_evidence": {
+      "url": "https://download.asic.gov.au/media/3437945/asic-annual-report-2014-15-full.pdf",
+      "quote": "Chair of the Future Fund Board of Guardians (currently Peter Costello AC, and also Chairman, ECG Financial Pty Ltd, Director, Nine Entertainment Corporation Holdings, and former Australian Federal Treasurer)."
+    },
+    "pollie_slug": "peter-costello",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ASIC's Annual Report 2014-15 describes Peter Costello AC, former Federal Treasurer, as 'Chairman, ECG Financial Pty Ltd'. ECG Financial's own team page (archived February 2017) lists 'Peter Costello (Chairman)' and identifies him as Treasurer 1996-2007. His personal website (archived February 2015) says he 'is Chairman of ECG Financial Pty Ltd, a boutique corporate advisory firm'. No firm start or end date was found. The ECG Financial domain now shows only a placeholder page."
+    }
+  },
+  {
+    "role": "Co-Chair",
+    "organisation": "Australia-China High Level Dialogue",
+    "category": "Diplomacy & International Relations",
+    "sources": [
+      "https://petercostello.com.au/",
+      "https://www.thenewdaily.com.au/opinion/2026/12/04/australia-china-dialogue-2",
+      "https://web.archive.org/web/20220207212142/http://www.cpifa.org/en/article/1420",
+      "https://english.www.gov.cn/state_council/state_councilors/2016/11/23/content_281475498330313.htm"
+    ],
+    "role_evidence": {
+      "url": "https://petercostello.com.au/",
+      "quote": "He was Co-Chair of the Australia- China High Level dialogue."
+    },
+    "pollie_slug": "peter-costello",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Current Australian co-chair Craig Emerson writes in The New Daily (4 December 2026): 'Previous Australian co-chairs include John Howard and Peter Costello.' Costello's own site says he 'was Co-Chair of the Australia-China High Level dialogue'. The Chinese People's Institute of Foreign Affairs (CPIFA), which co-sponsored the event, reports that he and Li Zhaoxing headed the delegations at the 3rd meeting in Beijing in November 2016, and the Chinese government site says he led the Australian delegation. A search extract of another CPIFA page says he co-chaired the inaugural meeting on 3-5 December 2014, but that page could not be opened, so no start date is set. The role has ended, as Howard and then Emerson later co-chaired, but the exact end date was not established."
+    }
+  },
+  {
+    "role": "Columnist",
+    "organisation": "News Corp Australia",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "https://theconversation.com/who-thinks-adults-dont-fight-over-tax-money-40164",
+      "https://www.boaoforum.org/ljnh/ac2013/cgyjjb/6842.html",
+      "https://www.thenewdaily.com.au/news/national/2016/02/25/politicians-chair-media-companies"
+    ],
+    "role_evidence": {
+      "url": "https://theconversation.com/who-thinks-adults-dont-fight-over-tax-money-40164",
+      "quote": "It’s no secret that Peter Costello doesn’t give a high mark to the Abbott government, and every now and then he uses his column in News Corp papers to call it out."
+    },
+    "pollie_slug": "peter-costello",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The New Daily (Stephen Mayne, 25 February 2016) says of the former Treasurer: 'one of his main gigs is penning a fortnightly column for News Corp's Herald Sun in Melbourne and The Daily Telegraph in Sydney'. This shows a regular column, not one-off op-eds. The Conversation (April 2015) refers to 'his column in News Corp papers', and his Boao Forum bio (2013) says he 'has been a columnist for Australia's Fairfax and News Limited papers'. No start or end date was found, and no evidence that the column is current."
+    }
+  },
+  {
+    "role": "Chief Executive Officer",
+    "organisation": "Aushorse Marketing",
+    "category": "Gambling, Gaming and Racing",
+    "sources": [
+      "https://thoroughbredexpress.com.au/news-archives/mcgauran-resigns-from-tba-and-aushorse-marketing-2",
+      "https://www.thoroughbrednews.com.au/news/story/aushorse-ceo-steps-down-53796?section=industry"
+    ],
+    "role_evidence": {
+      "url": "https://thoroughbredexpress.com.au/news-archives/mcgauran-resigns-from-tba-and-aushorse-marketing-2",
+      "quote": "Thoroughbred Breeders Australia and Aushorse Marketing CEO Peter McGauran has resigned."
+    },
+    "start_date": "2008-05",
+    "end_date": "2011",
+    "pollie_slug": "peter-mcgauran",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Thoroughbred Express (20 June 2011): \"Thoroughbred Breeders Australia and Aushorse Marketing CEO Peter McGauran has resigned\"; he joined both organisations in May 2008 \"after a 25 year career in Federal Parliament\". The ThoroughbredNews article, credited to Aushorse, confirms the boards of TBA and Aushorse Marketing accepted \"the resignation of joint CEO Peter McGauran\", a former steward and amateur jockey in Gippsland. That page returns 403 to WebFetch but loads in full with a browser user agent, so keep it. He was to stay on for several weeks from June 2011 while a successor was sought, consistent with the recorded 2011 end date."
+    }
+  },
+  {
+    "role": "Governor",
+    "organisation": "Heart Research Institute",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.hri.org.au/assets/general-downloads/HRI_2021_Annual_Review.pdf",
+      "https://hri.org.au/news/hri-welcomes-new-chair-the-hon-peter-mcgauran"
+    ],
+    "role_evidence": {
+      "url": "https://www.hri.org.au/assets/general-downloads/HRI_2021_Annual_Review.pdf",
+      "quote": "Joining the Board in 2021 were Mr Merrick Howes, Emeritus Prof Merilyn Sleigh, Dr Kate McBride, and The Hon Peter McGauran AM."
+    },
+    "start_date": "2021-12",
+    "end_date": "2022-05",
+    "pollie_slug": "peter-mcgauran",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The HRI 2021 Annual Review lists \"The Hon Peter McGauran BA, LLB, Joined December 2021\" on its \"Board of Governors\" page, and the Chair's report names him among those joining the Board in 2021 and thanks \"HRI Board Governors\". HRI's news post of 13 May 2022 confirms identity (elected in 1983 to Federal Parliament for the seat of Gippsland, 25 years in Parliament) and announces his appointment as Chair. The 2022-05 end date marks his move from ordinary Governor to Chair; he did not leave the board then, and HRI's current board page says the Board of Governors \"is chaired by The Hon Peter McGauran\"."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "DRUG ARM",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.drugarm.com.au/about-us/who-we-are/our-team/",
+      "https://www.drugarm.com.au/wp-content/uploads/2025/12/Drug-ARM-Impact-Report-2024-2025.pdf",
+      "https://www.drugarm.com.au/wp-content/uploads/2024/10/Drug-ARM-Annual-Report.pdf",
+      "https://web.archive.org/web/20070830184931/http://www.drugarm.org.au/content/standard.asp?name=Governance_Board"
+    ],
+    "role_evidence": {
+      "url": "https://www.drugarm.com.au/about-us/who-we-are/our-team/",
+      "quote": "Ms Leonie Short Director"
+    },
+    "pollie_slug": "leonie-short",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Drug ARM's current team page lists 'Ms Leonie Short, Director', and its 2024-25 Impact Report names her under 'Meet our board'. Neither page has a bio, so identity rests on Drug ARM's archived board page (captured 30 August 2007), now added: 'Leonie Short - Director ... In 2001 she was the Federal Member for Ryan in the House of Representatives of the Parliament of Australia.' The cited 2024 annual report mentions her only in a photo caption among 'former and current staff', so it does not establish the directorship. No start date was found; she was a director by August 2007, and I did not establish whether her service has been continuous."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "Public Records Review Committee (Queensland)",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://web.archive.org/web/20240525225607/https://tjryanfoundation.org.au/about/researchers/entry/256/?gvid=395&pagenum=5",
+      "https://www.publications.qld.gov.au/dataset/b6ed8930-fb63-48e7-8ef8-9b14d18cdfaf/resource/cd07f14c-c38e-476c-9b45-2228edcceef2/download/annualreport2002-03.pdf",
+      "https://www.publications.qld.gov.au/dataset/b6ed8930-fb63-48e7-8ef8-9b14d18cdfaf/resource/71a5e001-ed0d-456a-9dfb-375ce1397fb8/download/annualreport2011-12.pdf",
+      "https://www.publications.qld.gov.au/dataset/b6ed8930-fb63-48e7-8ef8-9b14d18cdfaf/resource/6c9e49a5-4645-4f1e-ae57-7ceebdc8bcd6/download/annualreport2012-13.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20240525225607/https://tjryanfoundation.org.au/about/researchers/entry/256/?gvid=395&pagenum=5",
+      "quote": "Leonie has held several board positions in the not-for-profit sector including membership of the Public Records Review Committee in Queensland."
+    },
+    "start_date": "2003",
+    "end_date": "2012",
+    "pollie_slug": "leonie-short",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The archived TJ Ryan Foundation bio identifies her as the MP who won the 2001 Ryan by-election and states her 'membership of the Public Records Review Committee in Queensland'. Queensland State Archives annual reports corroborate this: 2002-03 lists 'Ms Leonie Short, Senior Lecturer ... Griffith University' under committee membership, and 2011-12 lists 'Ms Leonie Short - Associate Professor in Oral Health ... CQ University' as a member. Dates are supported: the 2012-13 report says the committee was established in March 2003 and that 'All memberships expired in December 2012'. That report does not name her and supports the dates only."
+    }
+  },
+  {
+    "role": "Adjunct Associate Professor",
+    "organisation": "Charles Sturt University",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://ageingaustralia.asn.au/event/oral-health-care-for-seniors-masterclass/",
+      "https://loop.frontiersin.org/people/1752822/bio",
+      "https://www.e-deneducation.com/courses/dental-education-contributors/leonie-short/",
+      "https://doi.org/10.1071/AH25207"
+    ],
+    "role_evidence": {
+      "url": "https://ageingaustralia.asn.au/event/oral-health-care-for-seniors-masterclass/",
+      "quote": "Currently an Adjunct Associate Professor at Charles Sturt University, she has secured over $4m million in research grants and published widely."
+    },
+    "pollie_slug": "leonie-short",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Ageing Australia masterclass page says 'Currently an Adjunct Associate Professor at Charles Sturt University'. Its career details (registered dental therapist, helped establish Griffith University's dental school, 'first new dental school in 57 years') match the former MP's bio. The added eDen Education bio gives the same career and says she was 'the 56th woman to be elected to the House of Representatives ... in 2001'. Her September 2025 Australian Health Review article, also added, gives her affiliation as the Centre for Rural Dentistry and Oral Health, Charles Sturt University. The Loop profile confirms the affiliation and her full name, Leonie Marjorie Short, but gives the title as 'Adjunct Professor'. No start date was found."
+    }
+  },
+  {
+    "role": "Chief Investigator, Happy Teeth Project",
+    "organisation": "Western Sydney University",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.westernsydney.edu.au/schools/sonm/happy-teeth-project/team",
+      "https://ageingaustralia.asn.au/event/oral-health-care-for-seniors-masterclass/",
+      "https://www.e-deneducation.com/courses/dental-education-contributors/leonie-short/"
+    ],
+    "role_evidence": {
+      "url": "https://www.westernsydney.edu.au/schools/sonm/happy-teeth-project/team",
+      "quote": "Associate Professor Leonie Short — Seniors Dental Care Australia Chief Investigator, Dental Therapist"
+    },
+    "pollie_slug": "leonie-short",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Western Sydney University's project team page lists, under 'Primary research team', 'Associate Professor Leonie Short - Seniors Dental Care Australia - Chief Investigator, Dental Therapist'. Identity: the Ageing Australia page ties Seniors Dental Care Australia to the dental therapist who helped establish Griffith's dental school, and the eDen Education bio identifies that person as the MP elected in 2001. Caveat: she is one of several chief investigators on a project led by the university (the lead is Professor Nathan Wilson), and her listed affiliation is Seniors Dental Care Australia, so this is a project role and not evidence of employment by the university. No start date was found."
     }
   }
 ]
