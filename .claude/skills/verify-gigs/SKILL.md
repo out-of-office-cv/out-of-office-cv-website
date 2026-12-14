@@ -5,7 +5,6 @@ description: >
   them via web research, and improves source quality. Use for periodic
   verification sweeps.
 disable-model-invocation: true
-model: sonnet
 allowed-tools: Read, Grep, Glob, Bash, WebSearch, WebFetch, Task
 ---
 
@@ -28,7 +27,7 @@ Build the eligible set:
   `{ last_examined_at: <string>, attempts: 1 }`; read it that way.
 - A gig is _eligible_ only if ALL of these hold:
   - it has no `verification` field (verified and rejected gigs are done); AND
-  - its key has fewer than 3 recorded `attempts`. After three passes that failed
+  - its key has fewer than 4 recorded `attempts`. After four passes that failed
     to confirm it, a gig is _exhausted_: stop spending runs on it. It stays
     visibly unverified on the site and becomes the human-review backlog; AND
   - its key is absent from `verify-state.json`, OR its `last_examined_at` is
@@ -42,7 +41,8 @@ Print the selection (pollie slug + count) before dispatching.
 
 ## Step 2: dispatch one subagent per pollie in parallel
 
-Dispatch one sonnet subagent per pollie, concurrently.
+Dispatch one subagent per pollie, concurrently. Do not set a model on them: they
+inherit this run's, which the caller chooses.
 
 Each subagent prompt must include:
 
@@ -185,7 +185,7 @@ prior attempt. Preserve all other entries.
 Gigs that a `verified` or `rejected` decision resolved this run no longer matter
 for throttling (they now carry a `verification` field), but recording their
 attempt is harmless. Gigs left `unverified` that this write pushes to
-`attempts: 3` are now exhausted and won't be re-selected --- they are the ones
+`attempts: 4` are now exhausted and won't be re-selected --- they are the ones
 worth a human's eyes.
 
 Write the file with `JSON.stringify(state, null, 2) + "\n"`.
@@ -205,7 +205,7 @@ Per pollie:
 - Source/date edits on still-unverified gigs: N
 - Untouched (still unverified, no edits): N
 
-Then a totals line, and a count of gigs that reached `attempts: 3` this run and
+Then a totals line, and a count of gigs that reached `attempts: 4` this run and
 are now exhausted (the human-review backlog).
 
 ## Boundaries
