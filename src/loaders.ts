@@ -32,6 +32,7 @@ export function loadPollies(dataDir: string): Pollie[] {
       state: row[3] || "",
       party: row[4] || "",
       ceasedDate,
+      deathDate: row[7] || "",
       house: (row[6] as House) || "reps",
       photoUrl: buildPhotoUrl(phid),
     });

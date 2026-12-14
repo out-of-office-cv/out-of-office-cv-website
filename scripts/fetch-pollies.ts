@@ -16,6 +16,7 @@ interface ApiParliamentarian {
   State: string;
   MPorSenator: string[];
   ServiceHistory_End: string;
+  DateOfDeath: string;
   InCurrentParliament: string;
 }
 
@@ -33,39 +34,27 @@ interface CsvPollie {
   party: string;
   ceased_date: string;
   house: "reps" | "senate";
+  death_date: string;
 }
 
 const API_BASE = "https://handbookapi.aph.gov.au/api/individuals";
 const PAGE_SIZE = 100;
 
-function buildApiUrl(since: number, skip: number): string {
-  const select = [
-    "PHID",
-    "GivenName",
-    "FamilyName",
-    "PreferredName",
-    "PartyAbbrev",
-    "Electorate",
-    "SenateState",
-    "State",
-    "MPorSenator",
-    "ServiceHistory_End",
-    "InCurrentParliament",
-  ].join(",");
-
-  const filter = [`InCurrentParliament eq 'False'`, `ServiceHistory_End ge '${since}-01-01'`].join(
-    " and ",
-  );
-
+// Only paging and ordering go in the query. The API's gateway answers 403 to
+// `$select` and to any `$filter` containing `and`, so the whole list is fetched
+// and filtered here.
+function buildApiUrl(skip: number): string {
   const params = new URLSearchParams({
-    $select: select,
-    $filter: filter,
     $top: String(PAGE_SIZE),
     $skip: String(skip),
     $orderby: "ServiceHistory_End desc",
   });
 
   return `${API_BASE}?${params}`;
+}
+
+function leftSince(p: ApiParliamentarian, since: number): boolean {
+  return p.InCurrentParliament === "False" && p.ServiceHistory_End >= `${since}-01-01`;
 }
 
 function toTitleCase(str: string): string {
@@ -103,7 +92,7 @@ function abbreviateState(state: string): string {
   return stateAbbreviations[state] || state;
 }
 
-function formatCeasedDate(dateStr: string): string {
+function formatApiDate(dateStr: string): string {
   if (!dateStr) return "";
   const date = new Date(dateStr);
   if (isNaN(date.getTime())) return "";
@@ -119,8 +108,9 @@ function transformParliamentarian(p: ApiParliamentarian): CsvPollie {
     division: house === "reps" ? p.Electorate || "" : "",
     state: abbreviateState(rawState),
     party: p.PartyAbbrev || "",
-    ceased_date: formatCeasedDate(p.ServiceHistory_End),
+    ceased_date: formatApiDate(p.ServiceHistory_End),
     house,
+    death_date: formatApiDate(p.DateOfDeath),
   };
 }
 
@@ -140,12 +130,10 @@ export async function fetchAllPollies(since: number): Promise<CsvPollie[]> {
   console.log(`Fetching former parliamentarians from ${since} onwards...`);
 
   while (hasMore) {
-    const url = buildApiUrl(since, skip);
+    const url = buildApiUrl(skip);
     const data = await fetchPage(url);
 
-    for (const p of data.value) {
-      pollies.push(transformParliamentarian(p));
-    }
+    pollies.push(...data.value.filter((p) => leftSince(p, since)).map(transformParliamentarian));
 
     console.log(`  Fetched ${pollies.length} records...`);
 
@@ -167,13 +155,13 @@ function escapeCSV(value: string): string {
 }
 
 function toCsvRow(p: CsvPollie): string {
-  return [p.phid, p.name, p.division, p.state, p.party, p.ceased_date, p.house]
+  return [p.phid, p.name, p.division, p.state, p.party, p.ceased_date, p.house, p.death_date]
     .map(escapeCSV)
     .join(",");
 }
 
 export function writeCsv(pollies: CsvPollie[], outputPath: string): void {
-  const header = "phid,name,division,state,party,ceased_date,house";
+  const header = "phid,name,division,state,party,ceased_date,house,death_date";
   const rows = pollies.map(toCsvRow);
   const content = [header, ...rows].join("\n") + "\n";
   writeFileSync(outputPath, content, "utf-8");

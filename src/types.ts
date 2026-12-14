@@ -8,6 +8,7 @@ export interface Pollie {
   state: string;
   party: string;
   ceasedDate: string;
+  deathDate: string;
   house: House;
   photoUrl: string;
 }
