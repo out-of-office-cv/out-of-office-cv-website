@@ -1165,7 +1165,12 @@
       "https://www.themonthly.com.au/december-2025-january-2026/nation-reviewed/rorting-life",
       "https://www.agr.org.au/_files/ugd/f3b93a_82cab88832524c57959a9e41452dda52.pdf"
     ],
-    "pollie_slug": "zoe-daniel"
+    "pollie_slug": "zoe-daniel",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Monthly (Dec 2025 – Jan 2026 issue, 'This rorting life', written by Zoe Daniel) has an author bio that identifies her and states the role: 'Zoe Daniel is a former foreign correspondent and federal independent Member for Goldstein. She is an advocate for the Alliance for Gambling Reform.' The Alliance's own Annual Report 2026 (the cited agr.org.au PDF, fetched by curl because it is too large for WebFetch) supports this. It credits input from 'former independent MP Zoe Daniel' to its new Parents for Gambling Reform subgroup and to Voices program content, and a photo caption on p. 42 names 'Gambling Reform Advocate Zoe Daniel' alongside AGR Chief Advocate Tim Costello. Both sources postdate her loss of Goldstein in May 2025. Her own site (zoedaniel.com.au/about) says she now works through 'public speaking, consulting, advocacy and community engagement', which fits the consultant part of the title. The LinkedIn source returned HTTP 999 (it blocks automated fetches, so this is not a dead link), so the exact 'Consultant' wording could not be read directly. The advocate role at AGR is firmly established."
+    }
   },
   {
     "role": "Minister for Health, Mental Health and Wellbeing, Minister for Ageing, Minister for Aboriginal Affairs",
@@ -5113,9 +5118,16 @@
     "category": "Education, Academia & Research",
     "sources": [
       "https://rocketreach.co/susan-lamb-email_241570920",
-      "https://au.linkedin.com/in/mssusanlamb"
+      "https://au.linkedin.com/in/mssusanlamb",
+      "https://www.aph.gov.au/DocumentStore.ashx?id=fa4c31cd-a75f-4b4a-9bb7-c65f95929d6c&subId=679273",
+      "https://www.qut.edu.au/engage/alumni/news-and-stories?id=163270"
     ],
-    "pollie_slug": "susan-lamb"
+    "pollie_slug": "susan-lamb",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Both cited sources blocked automated fetches (RocketReach 403, LinkedIn 999). LinkedIn's search snippet reads 'Vice Chancellor's Fellow at QUT, former ALP member for Longman'. QUT's own submission (No. 39) to the House Standing Committee on Employment, Education and Training inquiry into Education in Remote and Complex Environments, published on aph.gov.au, names 'Ms Susan Lamb, Vice-Chancellor's Fellow, Queensland University of Technology, susan.lamb@qut.edu.au' as the submission contact. The PDF was created in March 2020, after she left parliament in May 2019. The submission deals with tertiary participation barriers in Moreton Bay North, the area of her former Longman electorate. QUT's alumni story 'Increasing opportunity and aspiration for all' describes the former federal Labor MP as QUT's newest Fellow, who met Vice-Chancellor Margaret Sheil while an MP and works on aspiration and participation in post-secondary education. That story is behind Cloudflare, so its text was read from search snippets only. Together these sources establish that she held the role and that this is the same person. No start or end dates are recorded, and none of the sources gives exact dates."
+    }
   },
   {
     "role": "Director",
@@ -6021,7 +6033,12 @@
     "organisation": "Roads and Maritime Services (NSW)",
     "category": "Government, Public Administration & Civil Service",
     "sources": ["https://www.linkedin.com/in/sharon-grierson-1b604786/"],
-    "pollie_slug": "sharon-grierson"
+    "pollie_slug": "sharon-grierson",
+    "verification": {
+      "decision": "rejected",
+      "by": "claude",
+      "note": "This record belongs to a different person with the same name. The only cited source is a LinkedIn profile (linkedin.com/in/sharon-grierson-1b604786). It returns HTTP 999 to automated fetches. Search snippets of it describe a Sharon Grierson at Transport for NSW, the agency that absorbed Roads and Maritime Services. That person is located in Forbes and works as 'Senior Manager Community & Place Partner, Regional and Outer Metropolitan NSW'. The profile has 62 connections and its snippets never mention parliament. The Transport for NSW 'Senior Managers' contact list and the TARP 2022-23 and 2023-24 grant guidelines list her as the East region contact based in Parkes, with the email sharon.m.grierson@transport.nsw.gov.au. These come from search snippets because transport.nsw.gov.au returned 403 to direct fetches. The former MP is Sharon Joy Grierson, born 4 May 1951 in Newcastle, a former teacher and school principal (Wikipedia). She retired in 2013 citing family and personal health. The middle initial M does not match 'Joy'. The Central West location does not match her Newcastle base. She would have been about 71 at the time of the 2022 listing. No source links the former member for Newcastle to Roads and Maritime Services or Transport for NSW. Searches run: name plus 'Roads and Maritime Services', name plus 'Transport for NSW', name plus 'Community & Place', the work email address, and her post-2013 activities."
+    }
   },
   {
     "role": "Founding Partner",
@@ -17289,7 +17306,9 @@
     "organisation": "Northern Territory Rugby Union",
     "category": "Arts, Culture & Sport",
     "sources": [
-      "https://neoskosmos.com/en/2024/11/21/news/community/nick-dondas-remembered-as-pioneer-and-true-territory-icon-at-state-memorial-service/"
+      "https://neoskosmos.com/en/2024/11/21/news/community/nick-dondas-remembered-as-pioneer-and-true-territory-icon-at-state-memorial-service/",
+      "https://www.abc.net.au/news/2024-11-18/nick-dondas-former-nt-politician-remembered-at-state-funeral/104613438",
+      "https://nt.rugby/news/the-founding-fathers-of-nt-rugby-builders-dreamers-and-doorknockers-2025916"
     ],
     "pollie_slug": "nick-dondas",
     "start_date": "2001-01-01"
@@ -31220,7 +31239,10 @@
     "role": "Director",
     "organisation": "Pristine Foods",
     "category": "Agriculture, Forestry & Fisheries",
-    "sources": ["https://www.facebook.com/Sean.Edwards.Clare"],
+    "sources": [
+      "https://www.facebook.com/Sean.Edwards.Clare",
+      "https://www.dnb.com/business-directory/company-profiles.pristine_foods_pty_ltd.dae24c697007760554f6e1dc6dbe3510.html"
+    ],
     "pollie_slug": "sean-edwards",
     "start_date": "2025-05-26"
   },
@@ -50835,7 +50857,12 @@
     "sources": [
       "https://web.archive.org/web/20150228031916/http://jeanesholland.com.au/profiles.html"
     ],
-    "pollie_slug": "susan-jeanes"
+    "pollie_slug": "susan-jeanes",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The cited archived Jeanes Holland and Associates profile (Wayback snapshot of 28 February 2015, fetched directly) is her own consultancy's 'about' page. It identifies her as the former Member for Kingston and states 'She has previously served as a member of the CSIRO's Energy and Transport Sector Advisory Council'. This is self-published but not a contentious claim about herself. A Business News (WA) company listing for CSIRO, seen only in a search-engine snippet because the page is paywalled, independently records 'Susan Jeanes | Member, Energy & Transport Advisory Council | 2007 | 2013'. The membership lists for the Energy and Transport Sector Advisory Council in CSIRO's annual reports for 2002-03, 2003-04 and 2004-05 do not include her. From 2005-06 the reports no longer print members and point to www.csiro.au/SAC, which is not archived. That fits service from about 2007, well after she left parliament in 1998. Also checked: ARENA annual report 2018-19 board profile and SA Premier's Climate Change Council bio (neither mentions CSIRO), and CSIRO and Wayback searches for the archived SAC membership pages (none found). The Business News URL was not added because its content could not be read directly, and dates were left unset for the same reason. The cited Wayback source is live and kept; the original jeanesholland.com.au domain no longer resolves."
+    }
   },
   {
     "role": "Director",
@@ -53486,7 +53513,12 @@
       "https://www.ensemble.com.au/wp-content/uploads/2026/10/ET-ANNUAL-REPORT-2025-web-Final.pdf",
       "https://acncpubfilesprodstorage.blob.core.windows.net/public/5512b7df-39af-e811-a963-000d3ad24077-24fac54b-cc57-4932-a965-357659203dda-Financial%20Report-5ad39a3a-4f74-f111-ab0f-002248111f49-2025_Financial_Statement_31_December_2025_Signed.pdf"
     ],
-    "pollie_slug": "trent-zimmerman"
+    "pollie_slug": "trent-zimmerman",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "All three cited sources name Trent Zimmerman as a director of Ensemble Limited, the company that runs Ensemble Theatre in Kirribilli. The signed ACNC financial statement for the year to 31 December 2025 (Responsible persons' report, 'Information on Directors') lists 'Trent Zimmerman' among 'persons [who] were directors of the entity during the whole of the financial year and up to the date of this report'. The Ensemble 2025 Annual Report lists him under 'ENSEMBLE LIMITED BOARD' (Chair Graham Bradley ... and Trent Zimmerman), and ensemble.com.au/about lists him on the 'Ensemble Limited Board'. None of these sources describes him as the former MP, so the identity link is circumstantial but strong: the name is distinctive, Kirribilli is in his former North Sydney electorate, he marked the theatre's 60th anniversary in a speech as local member (trentzimmerman.com.au), Ensemble's supporters page lists him as a donor, and he declared a 2020 gift of Ensemble tickets on his register of interests. That register lists no directorships ('Not applicable', 2019), so the board role post-dates his time in parliament. I found no appointment announcement, so the start date is unknown and no dates were set. Searches of news, LinkedIn and ensemble.com.au turned up no source that names him as the former MP in this role."
+    }
   },
   {
     "role": "Director",
