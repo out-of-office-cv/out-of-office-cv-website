@@ -56572,5 +56572,582 @@
       "quote": "Director, Australian Corporate Connections"
     },
     "pollie_slug": "santo-santoro"
+  },
+  {
+    "role": "Implementation Committee Member",
+    "organisation": "Goulburn Broken Catchment Management Authority",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "https://www.gg.gov.au/sites/default/files/2023-06/20230612%20-%20Media%20notes%20-%20AM%20M-Z%20-%20The%20King's%20Birthday%202023%20Honours%20List.pdf",
+      "https://www.seymourtelegraph.com.au/news/avenel-man-recognised-for-a-lifetime-of-service/"
+    ],
+    "role_evidence": {
+      "url": "https://www.gg.gov.au/sites/default/files/2023-06/20230612%20-%20Media%20notes%20-%20AM%20M-Z%20-%20The%20King's%20Birthday%202023%20Honours%20List.pdf",
+      "quote": "Member, Implementation Committee, 2008-2010."
+    },
+    "start_date": "2008",
+    "end_date": "2010",
+    "pollie_slug": "alexander-mackenzie"
+  },
+  {
+    "role": "Committee of Management Member",
+    "organisation": "Victorian Landcare Council",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "https://www.landcarevic.org.au/assets/Uploads/GroupResourcePage/d761c3fc-c16d-413d-a3c8-916f1aa529d7lvi-members-council---confirmed-20180524.pdf",
+      "https://www.landcarevic.org.au/assets/Uploads/GroupResourcePage/48bbf8cc-77d4-45d1-9fc6-e0e04dac3969lvi-members-council---confirmed-20210217.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.landcarevic.org.au/assets/Uploads/GroupResourcePage/d761c3fc-c16d-413d-a3c8-916f1aa529d7lvi-members-council---confirmed-20180524.pdf",
+      "quote": "CoM Vic Landcare Council"
+    },
+    "pollie_slug": "alexander-mackenzie"
+  },
+  {
+    "role": "Columnist",
+    "organisation": "Hear The Boat Sing",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "https://heartheboatsing.com/2025/12/04/william-ochee-to-write-offical-history-of-oubc/",
+      "https://heartheboatsing.com/2017/10/18/welcome-to-htbs-william/"
+    ],
+    "role_evidence": {
+      "url": "https://heartheboatsing.com/2025/12/04/william-ochee-to-write-offical-history-of-oubc/",
+      "quote": "At the OUBC AGM last month, it was announced that HTBS columnist, William O’Chee, has been named to write the first such official history."
+    },
+    "start_date": "2017-10",
+    "pollie_slug": "bill-ochee"
+  },
+  {
+    "role": "Official Historian",
+    "organisation": "Brasenose College Boat Club",
+    "category": "Arts, Culture & Sport",
+    "sources": ["https://heartheboatsing.com/2017/10/18/welcome-to-htbs-william/"],
+    "role_evidence": {
+      "url": "https://heartheboatsing.com/2017/10/18/welcome-to-htbs-william/",
+      "quote": "He is now the official historian of the Brasenose College Boat Club."
+    },
+    "pollie_slug": "bill-ochee"
+  },
+  {
+    "role": "Author of Official History",
+    "organisation": "Oxford University Boat Club",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://heartheboatsing.com/2025/12/04/william-ochee-to-write-offical-history-of-oubc/",
+      "https://heartheboatsing.com/2017/10/18/welcome-to-htbs-william/"
+    ],
+    "role_evidence": {
+      "url": "https://heartheboatsing.com/2025/12/04/william-ochee-to-write-offical-history-of-oubc/",
+      "quote": "Good news comes from Oxford that HTBS’s William O’Chee has been named the author of Oxford University Boat Club’s official history."
+    },
+    "start_date": "2025-11",
+    "pollie_slug": "bill-ochee"
+  },
+  {
+    "role": "Army Officer",
+    "organisation": "Australian Army",
+    "category": "Defence & Military and Security",
+    "sources": [
+      "https://www.spectator.com.au/2018/02/richard-di-natale-turns-pestersome-popinjay/",
+      "https://heartheboatsing.com/2017/10/18/welcome-to-htbs-william/"
+    ],
+    "role_evidence": {
+      "url": "https://www.spectator.com.au/2018/02/richard-di-natale-turns-pestersome-popinjay/",
+      "quote": "Bill O’Chee is a former Australian Senator and former Australian army officer."
+    },
+    "pollie_slug": "bill-ochee"
+  },
+  {
+    "role": "Campaign Manager",
+    "organisation": "Liberal National Party of Queensland",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": ["https://biography.senate.gov.au/ochee-william-george/"],
+    "role_evidence": {
+      "url": "https://biography.senate.gov.au/ochee-william-george/",
+      "quote": "After this, he remained in the background as a member of various Liberal Party campaign teams, including as manager for the unsuccessful Liberal National Party candidate for the seat of Ashgrove at the 2009 Queensland election."
+    },
+    "start_date": "2009",
+    "end_date": "2009",
+    "pollie_slug": "bill-ochee"
+  },
+  {
+    "role": "President, Bradfield Federal Electorate Council",
+    "organisation": "Australian Labor Party",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.abc.net.au/news/federal-election-2013/guide/brfd/",
+      "https://www.abc.net.au/news/elections/federal/2019/guide/brfd/"
+    ],
+    "role_evidence": {
+      "url": "https://www.abc.net.au/news/federal-election-2013/guide/brfd/",
+      "quote": "He is also a cricket umpire in the Sydney grade competition, a member of the ALP for 33 years and currently President of the Labor Party's Bradfield Federal Electorate Council."
+    },
+    "pollie_slug": "christopher-haviland"
+  },
+  {
+    "role": "Cricket Umpire",
+    "organisation": "Sydney Grade Cricket",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://www.abc.net.au/news/federal-election-2013/guide/brfd/",
+      "https://independentaustralia.net/profile-on/chris-haviland,941"
+    ],
+    "role_evidence": {
+      "url": "https://www.abc.net.au/news/federal-election-2013/guide/brfd/",
+      "quote": "He is also a cricket umpire in the Sydney grade competition, a member of the ALP for 33 years and currently President of the Labor Party's Bradfield Federal Electorate Council."
+    },
+    "pollie_slug": "christopher-haviland"
+  },
+  {
+    "role": "Research Fellow, Graduate School of Management",
+    "organisation": "University of Western Australia",
+    "category": "Education, Academia & Research",
+    "sources": ["https://biography.senate.gov.au/chaney-frederick-michael/"],
+    "role_evidence": {
+      "url": "https://biography.senate.gov.au/chaney-frederick-michael/",
+      "quote": "On leaving Parliament Chaney undertook a two-year research fellowship in the Graduate School of Management at the University of Western Australia, looking at the administration of Aboriginal Affairs policy."
+    },
+    "start_date": "1993",
+    "pollie_slug": "frederick-chaney"
+  },
+  {
+    "role": "Director",
+    "organisation": "Reconciliation WA",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": ["https://www.recwa.org.au/wp-content/uploads/2023/12/Annual-Report-2021_22.pdf"],
+    "role_evidence": {
+      "url": "https://www.recwa.org.au/wp-content/uploads/2023/12/Annual-Report-2021_22.pdf",
+      "quote": "An inaugural Board member of Reconciliation WA, Fred served on the Board from its incorporation in 2015, providing wise and experienced counsel."
+    },
+    "start_date": "2015",
+    "end_date": "2021",
+    "pollie_slug": "frederick-chaney"
+  },
+  {
+    "role": "Chair",
+    "organisation": "National Centre for Student Equity in Higher Education",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.curtin.edu.au/news/media-release/the-hon-fred-chaney-ao-to-chair-national-centre-for-student-equity-board/",
+      "https://www.acses.edu.au/hon-fred-chaney-ao-chair-national-centre-student-equity-board-2/"
+    ],
+    "role_evidence": {
+      "url": "https://www.curtin.edu.au/news/media-release/the-hon-fred-chaney-ao-to-chair-national-centre-for-student-equity-board/",
+      "quote": "The Centre’s Board is chaired by the Hon. Fred Chaney AO."
+    },
+    "start_date": "2013-07",
+    "pollie_slug": "frederick-chaney"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Consultation Committee for a Proposed WA Human Rights Act",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.wa.gov.au/government/media-statements/Carpenter%20Labor%20Government/Human-rights-on-the-agenda-for-WA-20070503"
+    ],
+    "role_evidence": {
+      "url": "https://www.wa.gov.au/government/media-statements/Carpenter%20Labor%20Government/Human-rights-on-the-agenda-for-WA-20070503",
+      "quote": "Former Fraser Government Minister Fred Chaney, a director of Reconciliation Australia and former deputy president of the National Native Title Tribunal, will chair the group."
+    },
+    "start_date": "2007-05-03",
+    "end_date": "2007",
+    "pollie_slug": "frederick-chaney"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Australia-Taiwan Business Council",
+    "category": "Diplomacy & International Relations",
+    "sources": [
+      "https://atbc.asn.au/?p=73",
+      "https://atbc.asn.au/?p=738",
+      "https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/members-details?memberId=1887"
+    ],
+    "role_evidence": {
+      "url": "https://atbc.asn.au/?p=738",
+      "quote": "Three former ATBC Chairmen, Mr Ken Court AM, Mr Jack Cowin and the Rt Hon Ian Sinclair AC, attended"
+    },
+    "start_date": "2000",
+    "end_date": "2007",
+    "pollie_slug": "ian-sinclair"
+  },
+  {
+    "role": "Co-Chair",
+    "organisation": "NSW Health Care Advisory Council",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2005-06/Appendices.pdf",
+      "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2005-06/Organisation.pdf",
+      "https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/members-details?memberId=1887"
+    ],
+    "role_evidence": {
+      "url": "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2005-06/Appendices.pdf",
+      "quote": "It is chaired by the Rt Hon Ian Sinclair AC and Professor Judith Whitworth AC."
+    },
+    "start_date": "2005-03",
+    "pollie_slug": "ian-sinclair"
+  },
+  {
+    "role": "Chair",
+    "organisation": "NSW Health Futures Planning Strategic Advisory Committee",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2005-06/Appendices.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2005-06/Appendices.pdf",
+      "quote": "Rt Hon Ian Sinclair AC (Chair)"
+    },
+    "pollie_slug": "ian-sinclair"
+  },
+  {
+    "role": "Adjunct Professor of Social Sciences",
+    "organisation": "University of New England",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/members-details?memberId=1887"
+    ],
+    "role_evidence": {
+      "url": "https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/members-details?memberId=1887",
+      "quote": "Adjunct Professor for Social Sciences University of New England 2000 - ;"
+    },
+    "start_date": "2000",
+    "pollie_slug": "ian-sinclair"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Native Vegetation Reform Implementation Group",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "https://cec.org.au/cec.org.au/newsletter_2004summer_catchment.htm",
+      "https://nswdpe.intersearch.com.au/nswdpejspui/handle/1/10935?mode=full"
+    ],
+    "role_evidence": {
+      "url": "https://cec.org.au/cec.org.au/newsletter_2004summer_catchment.htm",
+      "quote": "following the recommendations of the Native Vegetation Reform Implementation Group, which had been chaired by ex-Nationals leader Ian Sinclair."
+    },
+    "start_date": "2003",
+    "end_date": "2003",
+    "pollie_slug": "ian-sinclair"
+  },
+  {
+    "role": "Executive Director",
+    "organisation": "Parry Corporation",
+    "category": "Natural Resources (Mining, Oil & Gas)",
+    "sources": ["https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf"],
+    "role_evidence": {
+      "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
+      "quote": "I left the bar, which would have been about ’85, or ’86, and joined Parry Corp[oration] as an executive director."
+    },
+    "pollie_slug": "ian-viner"
+  },
+  {
+    "role": "Director",
+    "organisation": "Western United",
+    "category": "Financial Services and Banking",
+    "sources": ["https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf"],
+    "role_evidence": {
+      "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
+      "quote": "I was an executive director; at Western United and Duke I was only a director."
+    },
+    "pollie_slug": "ian-viner"
+  },
+  {
+    "role": "Director",
+    "organisation": "Duke Group",
+    "category": "Financial Services and Banking",
+    "sources": ["https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf"],
+    "role_evidence": {
+      "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
+      "quote": "I was an executive director; at Western United and Duke I was only a director."
+    },
+    "pollie_slug": "ian-viner"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Tanjung Resources Limited",
+    "category": "Natural Resources (Mining, Oil & Gas)",
+    "sources": ["https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf"],
+    "role_evidence": {
+      "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
+      "quote": "Tanjung Resources, I was Chairman of Directors"
+    },
+    "pollie_slug": "ian-viner"
+  },
+  {
+    "role": "Director",
+    "organisation": "Pelsart Oil",
+    "category": "Natural Resources (Mining, Oil & Gas)",
+    "sources": ["https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf"],
+    "role_evidence": {
+      "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
+      "quote": "I became a director of Pelsart Oil, so I was introduced to the oil industry."
+    },
+    "pollie_slug": "ian-viner"
+  },
+  {
+    "role": "Director",
+    "organisation": "Anzoil NL",
+    "category": "Natural Resources (Mining, Oil & Gas)",
+    "sources": [
+      "https://takeovers.gov.au/reasons-decisions/2002-atp-19",
+      "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://takeovers.gov.au/reasons-decisions/2002-atp-19",
+      "quote": "Its directors are The Hon. Ian Viner AO QC and Messrs Andrew Dodman and Rodney Bresnehan."
+    },
+    "pollie_slug": "ian-viner"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Anzoil NL",
+    "category": "Natural Resources (Mining, Oil & Gas)",
+    "sources": [
+      "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
+      "https://takeovers.gov.au/reasons-decisions/2002-atp-19"
+    ],
+    "role_evidence": {
+      "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
+      "quote": "Years later I came back, strangely to Anzoil, again invited by Jaap Poll but I finished up chairman of Anzoil and Poll left"
+    },
+    "pollie_slug": "ian-viner"
+  },
+  {
+    "role": "Chair",
+    "organisation": "St Mary's Anglican Girls' School",
+    "category": "Education, Academia & Research",
+    "sources": ["https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf"],
+    "role_evidence": {
+      "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
+      "quote": "I was more than glad to do that, and I stayed on, became deputy chair under Les, then became chair following him."
+    },
+    "pollie_slug": "ian-viner"
+  },
+  {
+    "role": "Member",
+    "organisation": "St Mary's Foundation",
+    "category": "Education, Academia & Research",
+    "sources": ["https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf"],
+    "role_evidence": {
+      "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
+      "quote": "I stayed on the foundation after I finished on the school board until I think it was 2018."
+    },
+    "end_date": "2018",
+    "pollie_slug": "ian-viner"
+  },
+  {
+    "role": "Chair, Western Australian Chapter",
+    "organisation": "Australia Indonesia Business Council",
+    "category": "Diplomacy & International Relations",
+    "sources": ["https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf"],
+    "role_evidence": {
+      "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
+      "quote": "I was for quite a number of years the chair of the WA chapter of the Australia Indonesia Business Council"
+    },
+    "pollie_slug": "ian-viner"
+  },
+  {
+    "role": "Treasurer",
+    "organisation": "Liberal Party of Western Australia",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": ["https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf"],
+    "role_evidence": {
+      "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
+      "quote": "But I was, first of all, treasurer of the party for a while under Peter Jones"
+    },
+    "pollie_slug": "ian-viner"
+  },
+  {
+    "role": "Vice-President",
+    "organisation": "Western Australian Hockey Association",
+    "category": "Arts, Culture & Sport",
+    "sources": ["https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf"],
+    "role_evidence": {
+      "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
+      "quote": "I was for a number of years after I left parliament Vice-President of the Hockey Association"
+    },
+    "pollie_slug": "ian-viner"
+  },
+  {
+    "role": "Non-Executive Director",
+    "organisation": "Silver Mines Limited",
+    "category": "Natural Resources (Mining, Oil & Gas)",
+    "sources": [
+      "https://bulletin.webull.com/qbd/announcement/20260827/499502478/8be3e8c95b38dbe6320c6c81c9c88d55.pdf",
+      "https://news.metal.com/newscontent/104084598-silver-mines-appoints-two-independent-directors-as-bowdens-silver-zinc-lead-project-advances",
+      "https://announcements.asx.com.au/asxpdf/20261026/pdf/075rmyhgt2l9hx.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://news.metal.com/newscontent/104084598-silver-mines-appoints-two-independent-directors-as-bowdens-silver-zinc-lead-project-advances",
+      "quote": "Silver Mines has appointed Nicole Brook and Joel Fitzgibbon as independent non-executive directors, effective September 17."
+    },
+    "start_date": "2026-09-17",
+    "pollie_slug": "joel-fitzgibbon"
+  },
+  {
+    "role": "Member",
+    "organisation": "Sydney Olympics 2000 Bid Committee",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://web.archive.org/web/20171115195255/http://www.celebrityspeakers.com.au/political-speakers/john-brown-ao/"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20171115195255/http://www.celebrityspeakers.com.au/political-speakers/john-brown-ao/",
+      "quote": "A member of the Sydney Olympics 2000 Bid Committee, John was also a founding Director of the Sydney Olympic Games Organising Committee (SOCOG)."
+    },
+    "pollie_slug": "john-brown"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Toowoomba and Surat Basin Enterprise",
+    "category": "Professional Services & Management Consulting",
+    "sources": [
+      "https://southburnett.com.au/news2/2021/08/19/former-mp-to-chair-tsbe/",
+      "https://www.unisq.edu.au/news/2024/08/chancellor-announcement",
+      "https://regionalaustralia.org.au/Conference2024/Speakers/Professor_The_Hon_John_McVeigh.aspx"
+    ],
+    "role_evidence": {
+      "url": "https://www.unisq.edu.au/news/2024/08/chancellor-announcement",
+      "quote": "He is currently Chair of the Toowoomba and Surat Basin Enterprise (TSBE) and a board member of the Royal Agricultural Society of Queensland and Toowoomba Catholic Schools Council."
+    },
+    "start_date": "2021",
+    "pollie_slug": "john-mcveigh"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Rural Economies Centre of Excellence",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://regionalaustralia.org.au/Conference2024/Speakers/Professor_The_Hon_John_McVeigh.aspx",
+      "https://www.unisq.edu.au/about-unisq/governance-leadership/governance/chancellor"
+    ],
+    "role_evidence": {
+      "url": "https://regionalaustralia.org.au/Conference2024/Speakers/Professor_The_Hon_John_McVeigh.aspx",
+      "quote": "Chair of the Regional Economies Centre of Excellence (RECoE), a research collaboration between USQ, UQ, JCU and CQU"
+    },
+    "pollie_slug": "john-mcveigh"
+  },
+  {
+    "role": "Executive Committee Member",
+    "organisation": "Australian Olympic Committee",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://www.anocolympic.org/?p=38798",
+      "https://olympics.com.au/news/mark-arbib-elected-to-the-aoc-executive",
+      "https://commonwealthgames.com.au/commonwealth-games-australia-welcomes-mark-arbib-to-aoc/"
+    ],
+    "role_evidence": {
+      "url": "https://www.anocolympic.org/?p=38798",
+      "quote": "Arbib has served on the AOC Executive Committee since 2016 and chairs the Brisbane 2032 Legacy and Impact Committee."
+    },
+    "start_date": "2016-10",
+    "pollie_slug": "mark-arbib"
+  },
+  {
+    "role": "Chair, Brisbane 2032 Legacy and Impact Committee",
+    "organisation": "Australian Olympic Committee",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://www.anocolympic.org/?p=38798",
+      "https://commonwealthgames.com.au/commonwealth-games-australia-welcomes-mark-arbib-to-aoc/"
+    ],
+    "role_evidence": {
+      "url": "https://www.anocolympic.org/?p=38798",
+      "quote": "Arbib has served on the AOC Executive Committee since 2016 and chairs the Brisbane 2032 Legacy and Impact Committee."
+    },
+    "pollie_slug": "mark-arbib"
+  },
+  {
+    "role": "Ambassador",
+    "organisation": "Australian Indigenous Education Foundation",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.aief.com.au/about/our-people/ambassadors/",
+      "https://web.archive.org/web/20140204022342/http://aief.com.au/about/our-people/ambassadors/"
+    ],
+    "role_evidence": {
+      "url": "https://www.aief.com.au/about/our-people/ambassadors/",
+      "quote": "AIEF AMBASSADORS Janet Albrechtsen Columnist at The Australian Nigel Allfrey Principal of Caana Group Pete Andrew Group Vice President - Australia and New Zealand at ServiceNow Mark Arbib CEO of the Australian Olympic Committee"
+    },
+    "pollie_slug": "mark-arbib"
+  },
+  {
+    "role": "Director",
+    "organisation": "National Indigenous Culinary Institute",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://web.archive.org/web/20140204022342/http://aief.com.au/about/our-people/ambassadors/"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20140204022342/http://aief.com.au/about/our-people/ambassadors/",
+      "quote": "Director of the National Indigenous Culinary Institute."
+    },
+    "pollie_slug": "mark-arbib"
+  },
+  {
+    "role": "Advisory Board Member",
+    "organisation": "University of New South Wales School of Risk and Actuarial Studies",
+    "category": "Education, Academia & Research",
+    "sources": ["https://www.businessnews.com.au/Person/Nick-Sherry"],
+    "role_evidence": {
+      "url": "https://www.businessnews.com.au/Person/Nick-Sherry",
+      "quote": "Mr Sherry is a member of the UNSW Risk - Actuarial Studies Advisory Board"
+    },
+    "pollie_slug": "nick-sherry"
+  },
+  {
+    "role": "Governor",
+    "organisation": "Pensions Policy Institute",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://householdcapital.com.au/about-us/why-household-capital/our-story/nick-sherry/"
+    ],
+    "role_evidence": {
+      "url": "https://householdcapital.com.au/about-us/why-household-capital/our-story/nick-sherry/",
+      "quote": "He is a Governor of the Pension Policy Institute (UK), a Fellow of the Australian Institute of Superannuation Trustees and a Graduate of the Australian Institute of Company Directors."
+    },
+    "pollie_slug": "nick-sherry"
+  },
+  {
+    "role": "Member, Steering Group on Social Security",
+    "organisation": "World Economic Forum",
+    "category": "Diplomacy & International Relations",
+    "sources": [
+      "https://householdcapital.com.au/about-us/why-household-capital/our-story/nick-sherry/",
+      "https://www.businessnews.com.au/Person/Nick-Sherry"
+    ],
+    "role_evidence": {
+      "url": "https://householdcapital.com.au/about-us/why-household-capital/our-story/nick-sherry/",
+      "quote": "He was a member of the OECD Irish Pension Study Group, the Steering Group on Social Security at the World Economic Forum, independent director of Spotless (ASX:SPO ), Chair of FNZ (APAC ) and a Chair, founding trustee and secretary of 3 superannuation funds."
+    },
+    "pollie_slug": "nick-sherry"
+  },
+  {
+    "role": "Member",
+    "organisation": "Standing Committee of the General Synod, Anglican Church of Australia",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://anglican.org.au/wp-content/uploads/2019/05/Book-2-Standing-Committee-Reports-v090817-MASTER.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://anglican.org.au/wp-content/uploads/2019/05/Book-2-Standing-Committee-Reports-v090817-MASTER.pdf",
+      "quote": "Ms Suzanne (Sue) West was elected in November 2016 to fill the vacancy created by the resignation of Ms Leigh Haywood in September 2016."
+    },
+    "start_date": "2016-11",
+    "pollie_slug": "sue-west"
+  },
+  {
+    "role": "Member",
+    "organisation": "Bishop-in-Council, Anglican Diocese of Bathurst",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.bathurstanglican.org.au/wp-content/uploads/2023/09/Book-1-Business-paper.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.bathurstanglican.org.au/wp-content/uploads/2023/09/Book-1-Business-paper.pdf",
+      "quote": "Ms Sue West Elected Lay Member"
+    },
+    "pollie_slug": "sue-west"
   }
 ]
