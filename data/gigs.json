@@ -56579,15 +56579,22 @@
     "category": "Environment, Climate & Sustainability",
     "sources": [
       "https://www.gg.gov.au/sites/default/files/2023-06/20230612%20-%20Media%20notes%20-%20AM%20M-Z%20-%20The%20King's%20Birthday%202023%20Honours%20List.pdf",
-      "https://www.seymourtelegraph.com.au/news/avenel-man-recognised-for-a-lifetime-of-service/"
+      "https://www.seymourtelegraph.com.au/news/avenel-man-recognised-for-a-lifetime-of-service/",
+      "https://www.gbcma.vic.gov.au/downloads/AnnualReports0910/GBCMA_Annual_Report_2009-2010_(LR).pdf",
+      "https://www.gbcma.vic.gov.au/downloads/Annual_Report_2010-2011/GBCMA_Annual_Report_2010-11.pdf"
     ],
     "role_evidence": {
       "url": "https://www.gg.gov.au/sites/default/files/2023-06/20230612%20-%20Media%20notes%20-%20AM%20M-Z%20-%20The%20King's%20Birthday%202023%20Honours%20List.pdf",
       "quote": "Member, Implementation Committee, 2008-2010."
     },
-    "start_date": "2008",
-    "end_date": "2010",
-    "pollie_slug": "alexander-mackenzie"
+    "start_date": "2010-05",
+    "end_date": "2011",
+    "pollie_slug": "alexander-mackenzie",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the Governor-General's King's Birthday 2023 AM media notes. The entry for 'Mr Alexander (Sandy) John MacKENZIE, Avenel VIC' lists 'Member for Calare, Parliament of Australia, 1975-1983' and, under 'Goulburn Broken Catchment Management Authority', 'Member, Implementation Committee, 2008-2010.' The role_evidence quote is accurate. The Seymour Telegraph article also names him as Federal Member for Calare 1975-1983 and lists the same role and dates. The authority's own annual reports independently confirm the role but contradict the dates. The 2009-10 report (p. 20, Broken Goulburn Implementation Committee) lists 'Sandy MacKenzie (from May 2010; Avenel)', apparently filling the vacancy left by Neil Devanny, who served until March 2010. The 2008-09 report says this committee first met in December 2008 and its full member list does not include him. The 2010-11 report still lists him as a member. The 2011-12 report says the authority moved away from its two implementation committees that year, with a November event marking the end of the model, and that he joined the Board on 1 October 2011. The contemporaneous reports are preferred to the honours summary, so the start is corrected to May 2010 and the end to 2011. The end year is inferred from those reports; no exact cessation date was found. The 2011-12 report's director profile links the Avenel MacKenzie to the former MP: it calls him the Burnt Creek Landcare coordinator and Founding Principal of Orange Agricultural College, both of which are in the AM entry."
+    }
   },
   {
     "role": "Committee of Management Member",
@@ -56595,13 +56602,19 @@
     "category": "Environment, Climate & Sustainability",
     "sources": [
       "https://www.landcarevic.org.au/assets/Uploads/GroupResourcePage/d761c3fc-c16d-413d-a3c8-916f1aa529d7lvi-members-council---confirmed-20180524.pdf",
-      "https://www.landcarevic.org.au/assets/Uploads/GroupResourcePage/48bbf8cc-77d4-45d1-9fc6-e0e04dac3969lvi-members-council---confirmed-20210217.pdf"
+      "https://www.landcarevic.org.au/assets/Uploads/GroupResourcePage/48bbf8cc-77d4-45d1-9fc6-e0e04dac3969lvi-members-council---confirmed-20210217.pdf",
+      "https://weconnect.gbcma.vic.gov.au/downloads/ANNUAL_REPORT_2011_-_2012/GBCMA_Annual_Report_2011-2012.pdf"
     ],
     "role_evidence": {
       "url": "https://www.landcarevic.org.au/assets/Uploads/GroupResourcePage/d761c3fc-c16d-413d-a3c8-916f1aa529d7lvi-members-council---confirmed-20180524.pdf",
       "quote": "CoM Vic Landcare Council"
     },
-    "pollie_slug": "alexander-mackenzie"
+    "pollie_slug": "alexander-mackenzie",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the Landcare Victoria Inc. Members Council documents of 2018 and 2021, published by the successor body to the Victorian Landcare Council (VLC). Sandy MacKenzie's profile lists 'Federal Member for Calare Central West NSW 1975-1983' and, in the same profile, 'CoM Vic Landcare Council', followed by 'Chaired final meeting re merger of FTLA & VLC'. The role_evidence quote is accurate. 'CoM' is read as Committee of Management: Landcare Victoria uses that name for its own governing committee, and its 2018 committee document describes another person as a 'Committee of Management member for the former Victorian Landcare Council'. The profile appears to be self-supplied candidate information. Partial independent support comes from the Goulburn Broken CMA annual reports for 2011-12 and 2012-13, whose director profiles say 'Sandy holds positions with the Victorian Landcare Council and Australian Landcare International' and identify him as Founding Principal of Orange Agricultural College, matching the former MP. Those reports do not name the committee position. The role is after he left parliament: he was holding VLC positions in 2011-13. Searches for a VLC committee list or a Senate inquiry document naming him found nothing, and no source gives start or end dates for the committee role, so none are added."
+    }
   },
   {
     "role": "Columnist",
@@ -56616,18 +56629,32 @@
       "quote": "At the OUBC AGM last month, it was announced that HTBS columnist, William O’Chee, has been named to write the first such official history."
     },
     "start_date": "2017-10",
-    "pollie_slug": "bill-ochee"
+    "pollie_slug": "bill-ochee",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Both cited pages load and are published by the organisation itself. The editor's post of 18 Oct 2017 says William O'Chee 'has accepted the offer to become a regular contributor to HTBS'; the 4 Dec 2025 post calls him 'HTBS columnist, William O'Chee'. The 2017 bio identifies him as Australia's youngest federal senator at 24, with over nine years in Parliament, a Brasenose graduate and a skeleton competitor, which matches the Senate biography. The 2017-10 start fits his becoming a regular contributor, although HTBS had published individual articles by him earlier in 2017."
+    }
   },
   {
     "role": "Official Historian",
     "organisation": "Brasenose College Boat Club",
     "category": "Arts, Culture & Sport",
-    "sources": ["https://heartheboatsing.com/2017/10/18/welcome-to-htbs-william/"],
+    "sources": [
+      "https://heartheboatsing.com/2017/10/18/welcome-to-htbs-william/",
+      "https://www.the1815.org/bncbc-history---order-page.html",
+      "https://www.the1815.org/pinnacle-of-fame---launch.html"
+    ],
     "role_evidence": {
       "url": "https://heartheboatsing.com/2017/10/18/welcome-to-htbs-william/",
       "quote": "He is now the official historian of the Brasenose College Boat Club."
     },
-    "pollie_slug": "bill-ochee"
+    "pollie_slug": "bill-ochee",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The HTBS post of 18 Oct 2017 says 'He is now the official historian of the Brasenose College Boat Club', and identifies him as the former senator. The exact title 'official historian' was found only on HTBS, in wording that appears to come from his own contributor bio. The work is independently confirmed by The 1815 Club, the BNCBC alumni site: its order page describes the history of the club's first 200 years as 'written by former Australian Senator, rowing historian and BNCBC cox William O'Chee', and its launch page says he prepared the manuscript over five years to July 2019. No start date added: he wrote on HTBS in 2020 that he volunteered to write the history in 2014, but no source dates the title."
+    }
   },
   {
     "role": "Author of Official History",
@@ -56642,7 +56669,12 @@
       "quote": "Good news comes from Oxford that HTBS’s William O’Chee has been named the author of Oxford University Boat Club’s official history."
     },
     "start_date": "2025-11",
-    "pollie_slug": "bill-ochee"
+    "pollie_slug": "bill-ochee",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The HTBS post of 4 Dec 2025 says O'Chee 'has been named the author of Oxford University Boat Club's official history', announced 'at the OUBC AGM last month', and quotes him directly about the project. That supports the 2025-11 start. The book is planned for Christmas 2028, so the role is ongoing. The cited 2017 HTBS post predates the appointment and supports identity only. A search for an OUBC page or other independent report of the appointment found none, so this rests on HTBS, for which he writes."
+    }
   },
   {
     "role": "Army Officer",
@@ -56650,13 +56682,19 @@
     "category": "Defence & Military and Security",
     "sources": [
       "https://www.spectator.com.au/2018/02/richard-di-natale-turns-pestersome-popinjay/",
-      "https://heartheboatsing.com/2017/10/18/welcome-to-htbs-william/"
+      "https://heartheboatsing.com/2017/10/18/welcome-to-htbs-william/",
+      "https://www.spectator.com.au/2018/07/australian-troops-fear-afghan-lawsuits/"
     ],
     "role_evidence": {
       "url": "https://www.spectator.com.au/2018/02/richard-di-natale-turns-pestersome-popinjay/",
       "quote": "Bill O’Chee is a former Australian Senator and former Australian army officer."
     },
-    "pollie_slug": "bill-ochee"
+    "pollie_slug": "bill-ochee",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Service was after parliament. The HTBS bio (18 Oct 2017) says: 'His time in the Australian Senate was followed by a stint serving in the Australian Army.' Officer status comes from his Spectator Australia bylines: 'former Australian Senator and former Australian army officer' (Feb 2018) and 'a former senator and a former officer in the Australian Army' (two July 2018 articles). His APH profile lists only 'Investment banker' as his occupation before entering Parliament, which is consistent with later service. These are contributor bios, probably self-supplied. The Senate biography does not mention army service, and searches for news, RSL or Defence records found no rank, unit or dates, so start and end dates remain blank."
+    }
   },
   {
     "role": "Campaign Manager",
@@ -56669,7 +56707,12 @@
     },
     "start_date": "2009",
     "end_date": "2009",
-    "pollie_slug": "bill-ochee"
+    "pollie_slug": "bill-ochee",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Biographical Dictionary of the Australian Senate entry for O'Chee says he was 'a member of various Liberal Party campaign teams, including as manager for the unsuccessful Liberal National Party candidate for the seat of Ashgrove at the 2009 Queensland election'. This is a strong parliamentary source, specific to him, and supports the 2009 dates. The role was managing one candidate's campaign in Ashgrove, not the party's statewide campaign. A search for separate news coverage of the role found none."
+    }
   },
   {
     "role": "President, Bradfield Federal Electorate Council",
@@ -56683,7 +56726,12 @@
       "url": "https://www.abc.net.au/news/federal-election-2013/guide/brfd/",
       "quote": "He is also a cricket umpire in the Sydney grade competition, a member of the ALP for 33 years and currently President of the Labor Party's Bradfield Federal Electorate Council."
     },
-    "pollie_slug": "christopher-haviland"
+    "pollie_slug": "christopher-haviland",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the ABC's 2013 federal election guide for Bradfield (Antony Green), which is live and redirects to /news/elections/federal/2013/guide/brfd. The candidate profile identifies him as 'Labor MP for the south-west Sydney seat of Macarthur from 1993 to 1996' and says he is 'currently President of the Labor Party's Bradfield Federal Electorate Council'. The role_evidence quote matches the page. 'Currently' in 2013 places the role well after he left parliament in 1996. The ABC's 2019 guide repeats the sentence and adds that he was the Labor candidate in 2013, but its text is largely carried over from 2013, so it is weak evidence that he still held the presidency in 2019. No start or end date was found."
+    }
   },
   {
     "role": "Cricket Umpire",
@@ -56697,32 +56745,54 @@
       "url": "https://www.abc.net.au/news/federal-election-2013/guide/brfd/",
       "quote": "He is also a cricket umpire in the Sydney grade competition, a member of the ALP for 33 years and currently President of the Labor Party's Bradfield Federal Electorate Council."
     },
-    "pollie_slug": "christopher-haviland"
+    "pollie_slug": "christopher-haviland",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the ABC's 2013 federal election guide for Bradfield (Antony Green), which identifies him as Labor MP for Macarthur from 1993 to 1996 and says 'He is also a cricket umpire in the Sydney grade competition'. The role_evidence quote matches the page. The present tense in 2013 places the role after parliament. The Independent Australia profile, also live, separately identifies him as the former member for Macarthur and says he 'is a former district cricketer in both Sydney and Perth, and is a district cricket umpire'. One web search for an umpiring-body listing found none naming him. 'Sydney Grade Cricket' describes the competition and is not the name of an appointing body. No start or end date was found."
+    }
   },
   {
     "role": "Research Fellow, Graduate School of Management",
     "organisation": "University of Western Australia",
     "category": "Education, Academia & Research",
-    "sources": ["https://biography.senate.gov.au/chaney-frederick-michael/"],
+    "sources": [
+      "https://biography.senate.gov.au/chaney-frederick-michael/",
+      "https://www.acses.edu.au/hon-fred-chaney-ao-chair-national-centre-student-equity-board-2/"
+    ],
     "role_evidence": {
       "url": "https://biography.senate.gov.au/chaney-frederick-michael/",
       "quote": "On leaving Parliament Chaney undertook a two-year research fellowship in the Graduate School of Management at the University of Western Australia, looking at the administration of Aboriginal Affairs policy."
     },
     "start_date": "1993",
-    "pollie_slug": "frederick-chaney"
+    "pollie_slug": "frederick-chaney",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Biographical Dictionary of the Senate entry for Frederick Michael Chaney (the son, b. 1941) says: 'On leaving Parliament Chaney undertook a two-year research fellowship in the Graduate School of Management at the University of Western Australia, looking at the administration of Aboriginal Affairs policy.' The recorded quote matches the live page. The ACSES (formerly NCSEHE) profile corroborates the role: he 'left Parliament in 1993 and undertook research into Aboriginal Affairs policy and administration as a Research Fellow at The University of Western Australia'. The record had no end date, which implies an ongoing role and conflicts with 'two-year'. The added end date of 1995 is derived, not stated: two years from leaving Parliament in February 1993, consistent with the same entry saying he became a full-time member of the National Native Title Tribunal in 1995."
+    },
+    "end_date": "1995"
   },
   {
     "role": "Director",
     "organisation": "Reconciliation WA",
     "category": "Nonprofit, NGO and Charity",
-    "sources": ["https://www.recwa.org.au/wp-content/uploads/2023/12/Annual-Report-2021_22.pdf"],
+    "sources": [
+      "https://www.recwa.org.au/wp-content/uploads/2023/12/Annual-Report-2021_22.pdf",
+      "https://www.recwa.org.au/wp-content/uploads/2023/12/Annual-Report-2018_19.pdf"
+    ],
     "role_evidence": {
       "url": "https://www.recwa.org.au/wp-content/uploads/2023/12/Annual-Report-2021_22.pdf",
       "quote": "An inaugural Board member of Reconciliation WA, Fred served on the Board from its incorporation in 2015, providing wise and experienced counsel."
     },
     "start_date": "2015",
     "end_date": "2021",
-    "pollie_slug": "frederick-chaney"
+    "pollie_slug": "frederick-chaney",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Reconciliation WA's 2021-22 annual report has a 'Farewell to Fred Chaney' section: 'At the 2021 Annual General Meeting, we said farewell to Fred Chaney AO, as he retired from the Reconciliation WA Board', and 'An inaugural Board member of Reconciliation WA, Fred served on the Board from its incorporation in 2015'. The section identifies him as the former Federal Minister for Aboriginal Affairs (1978-80), so it is the son. The recorded quote matches the PDF. The sources call him 'Board Member' rather than 'Director', which is the same governing-board role. The start date of 2015 holds: the 2017-18 annual report timeline places incorporation in 2015, and ABN Lookup shows Reconciliation Western Australia Inc active from 11 December 2015. The 2016-17 annual report instead says 'our incorporation in only July 2016', which is outweighed by those records. The end date of 2021 is confirmed by the AGM statement. The added 2018-19 annual report lists him as 'Board Member (Inaugural)'."
+    }
   },
   {
     "role": "Chair",
@@ -56730,21 +56800,29 @@
     "category": "Education, Academia & Research",
     "sources": [
       "https://www.curtin.edu.au/news/media-release/the-hon-fred-chaney-ao-to-chair-national-centre-for-student-equity-board/",
-      "https://www.acses.edu.au/hon-fred-chaney-ao-chair-national-centre-student-equity-board-2/"
+      "https://www.acses.edu.au/hon-fred-chaney-ao-chair-national-centre-student-equity-board-2/",
+      "https://www.curtin.edu.au/news/media-release/entrepreneur-chair-national-centre-student-equity-board/"
     ],
     "role_evidence": {
       "url": "https://www.curtin.edu.au/news/media-release/the-hon-fred-chaney-ao-to-chair-national-centre-for-student-equity-board/",
       "quote": "The Centre’s Board is chaired by the Hon. Fred Chaney AO."
     },
     "start_date": "2013-07",
-    "pollie_slug": "frederick-chaney"
+    "pollie_slug": "frederick-chaney",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Curtin University's media release of 18 July 2013 says the centre held its first board meeting at Curtin on 11 July 2013 and that 'The Centre's Board is chaired by the Hon. Fred Chaney AO'. The recorded quote matches. The ACSES copy of the release identifies him as the Fraser government Aboriginal Affairs minister who left Parliament in 1993. The start date of 2013-07 is supported by the first board meeting. The record had no end date, but a later Curtin release (7 November 2016, announcing Erin Watson-Lynn as chair) says the centre 'was formerly chaired by the Honourable Fred Chaney, who relinquished his role in 2014' when named Senior Australian of the Year, with Dr Carmen Lawrence acting as chair since then. That release is added as a source and the end date set to 2014."
+    },
+    "end_date": "2014"
   },
   {
     "role": "Chair",
     "organisation": "Consultation Committee for a Proposed WA Human Rights Act",
     "category": "Government, Public Administration & Civil Service",
     "sources": [
-      "https://www.wa.gov.au/government/media-statements/Carpenter%20Labor%20Government/Human-rights-on-the-agenda-for-WA-20070503"
+      "https://www.wa.gov.au/government/media-statements/Carpenter%20Labor%20Government/Human-rights-on-the-agenda-for-WA-20070503",
+      "https://www.wa.gov.au/government/media-statements/Carpenter%20Labor%20Government/Human-Rights-report-completed-20071220"
     ],
     "role_evidence": {
       "url": "https://www.wa.gov.au/government/media-statements/Carpenter%20Labor%20Government/Human-rights-on-the-agenda-for-WA-20070503",
@@ -56752,7 +56830,12 @@
     },
     "start_date": "2007-05-03",
     "end_date": "2007",
-    "pollie_slug": "frederick-chaney"
+    "pollie_slug": "frederick-chaney",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The WA Government media statement of 3 May 2007 says: 'Former Fraser Government Minister Fred Chaney, a director of Reconciliation Australia and former deputy president of the National Native Title Tribunal, will chair the group.' The recorded quote matches and the description identifies the son. Because that statement is prospective, the WA Government statement of 20 December 2007, 'Human Rights report completed', is added. It confirms he served: 'Former Federal Minister Fred Chaney AO, a director of Reconciliation Australia, chaired the committee.' The ACSES profile also says 'In 2007 he chaired the Consultation Committee on a Human Rights Act for Western Australia'. The start date matches the announcement, and the end date of 2007 is consistent with the final report, which APO dates 16 November 2007."
+    }
   },
   {
     "role": "Chair",
@@ -56769,7 +56852,12 @@
     },
     "start_date": "2000",
     "end_date": "2007",
-    "pollie_slug": "ian-sinclair"
+    "pollie_slug": "ian-sinclair",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the council's own site. https://atbc.asn.au/?p=73 lists under 'Former Chairs': 'The Rt Hon Ian Sinclair AC (2000 -2007)', followed by Ross Maddock (2008 -2017). https://atbc.asn.au/?p=738 contains the recorded quote 'Three former ATBC Chairmen, Mr Ken Court AM, Mr Jack Cowin and the Rt Hon Ian Sinclair AC, attended'. The 'Rt Hon' and AC match the former MP, and the NSW Parliament profile of Ian McCahon Sinclair also lists the council. That profile, seen only as search-index text because the page returns 403 to automated fetches, gives '2001 -'. The council's own 2000-2007 list is the better source for dates, so the recorded dates stand."
+    }
   },
   {
     "role": "Co-Chair",
@@ -56778,27 +56866,39 @@
     "sources": [
       "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2005-06/Appendices.pdf",
       "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2005-06/Organisation.pdf",
-      "https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/members-details?memberId=1887"
+      "https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/members-details?memberId=1887",
+      "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2009-10/05-Administration.pdf"
     ],
     "role_evidence": {
       "url": "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2005-06/Appendices.pdf",
       "quote": "It is chaired by the Rt Hon Ian Sinclair AC and Professor Judith Whitworth AC."
     },
     "start_date": "2005-03",
-    "pollie_slug": "ian-sinclair"
+    "pollie_slug": "ian-sinclair",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the NSW Department of Health Annual Report 2005/06. Appendices.pdf says the council, 'established in March 2005', 'is chaired by the Rt Hon Ian Sinclair AC and Professor Judith Whitworth AC', and its committee list has 'Rt Hon Ian Sinclair (Co-Chair)'. Organisation.pdf repeats the chairing statement. The NSW Parliament profile of the former MP lists 'Co-chairman of Health Care Advisory Council; 2005 -' (read as search-index text, since the page returns 403 to automated fetches). The 2005-03 start is the council's establishment month, and no source was found giving a separate appointment date. The 2006/07 and 2007/08 annual reports still name him as co-chair, and the 2009-10 report says 'It is co-chaired by Rt Hon Ian Sinclair, AC and Professor Judith Whitworth, AC'. No end date was found, so none is added."
+    }
   },
   {
     "role": "Chair",
     "organisation": "NSW Health Futures Planning Strategic Advisory Committee",
     "category": "Health, Medical & Aged Care",
     "sources": [
-      "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2005-06/Appendices.pdf"
+      "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2005-06/Appendices.pdf",
+      "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2006-07/Annual-Report-2006-07.pdf"
     ],
     "role_evidence": {
       "url": "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2005-06/Appendices.pdf",
       "quote": "Rt Hon Ian Sinclair AC (Chair)"
     },
-    "pollie_slug": "ian-sinclair"
+    "pollie_slug": "ian-sinclair",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the NSW Department of Health Annual Report 2005/06, Appendices.pdf: 'Futures Planning Strategic Advisory Committee / Rt Hon Ian Sinclair AC (Chair) / Function - Reporting to the NSW Health Care Advisory Council, is responsible for overseeing the NSW Health Futures Planning Project'. The 2006/07 annual report repeats the listing with him as Chair. Identity is secure: the committee reported to the council he co-chaired, and the title and AC match the former MP. The reports give no appointment or end dates, so none are added."
+    }
   },
   {
     "role": "Adjunct Professor of Social Sciences",
@@ -56812,7 +56912,12 @@
       "quote": "Adjunct Professor for Social Sciences University of New England 2000 - ;"
     },
     "start_date": "2000",
-    "pollie_slug": "ian-sinclair"
+    "pollie_slug": "ian-sinclair",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the NSW Parliament's official profile of Ian McCahon Sinclair (MLC 1961-63, then federal member for New England), which lists 'Adjunct Professor for Social Sciences University of New England 2000 -'. The cited page returned 403 (Cloudflare challenge) to curl and WebFetch, so this text was read through search-index results for the page and not from the page itself. Two separate searches returned the same wording, and it matches the recorded quote. A second NSW Parliament profile page (/members/Pages/profiles/sinclair_ian-mccahon.aspx) carries the same entry. The 403 is bot blocking, not a dead link, so the source is kept. This rests on NSW Parliament alone: searches for UNE pages, adjunct lists and other biographies found no independent mention of the adjunct post, only his separate 1996 UNE honorary doctorate. The 2000 start matches the profile, and no end date was found."
+    }
   },
   {
     "role": "Chair",
@@ -56820,7 +56925,8 @@
     "category": "Environment, Climate & Sustainability",
     "sources": [
       "https://cec.org.au/cec.org.au/newsletter_2004summer_catchment.htm",
-      "https://nswdpe.intersearch.com.au/nswdpejspui/handle/1/10935?mode=full"
+      "https://nswdpe.intersearch.com.au/nswdpejspui/handle/1/10935?mode=full",
+      "https://nswdpe.intersearch.com.au/nswdpejspui/bitstream/1/10935/1/native-vegetation-reform-implementation-group-final-report-2003.pdf"
     ],
     "role_evidence": {
       "url": "https://cec.org.au/cec.org.au/newsletter_2004summer_catchment.htm",
@@ -56828,7 +56934,12 @@
     },
     "start_date": "2003",
     "end_date": "2003",
-    "pollie_slug": "ian-sinclair"
+    "pollie_slug": "ian-sinclair",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the group's own final report (NSW Department of Infrastructure, Planning and Natural Resources, 'Published October 2003'), which lists 'The Rt Hon Ian Sinclair AC, Chair' among its members and says the 'Implementation Group was established in April 2003'. The cited Clarence Environment Centre newsletter contains the recorded quote and identifies him as 'ex-Nationals leader Ian Sinclair', which settles identity. The cited library catalogue page confirms the report and its 2003 date but does not name him, so the report PDF it links to is added. The 2003 start is confirmed. The 2003 end is inferred from the October 2003 final report, as no source gives a formal end date; nothing found contradicts it."
+    }
   },
   {
     "role": "Executive Director",
@@ -56839,7 +56950,12 @@
       "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
       "quote": "I left the bar, which would have been about ’85, or ’86, and joined Parry Corp[oration] as an executive director."
     },
-    "pollie_slug": "ian-viner"
+    "pollie_slug": "ian-viner",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the State Library of WA oral history OH4783 (interviews 2023-24). The speaker is Viner, identified as Liberal MHR for Stirling 1972-83. Asked about becoming an executive director of Parry Corporation, he says Kevin Parry rang to ask him to join 'as an executive director' and that he left the bar 'about '85, or '86, and joined Parry Corp[oration] as an executive director'. He repeats the title later. The introduction to the transcript separately says that after his 1983 defeat he 'became active in business, notably with the Parry Corporation'. Searches found no contemporaneous company or news source giving the title. The first-person account is specific, dated after parliament and held by an authoritative institution."
+    }
   },
   {
     "role": "Director",
@@ -56850,7 +56966,12 @@
       "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
       "quote": "I was an executive director; at Western United and Duke I was only a director."
     },
-    "pollie_slug": "ian-viner"
+    "pollie_slug": "ian-viner",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by Viner's own account in the SLWA oral history. Western United was 'a merchant banker' in which Parry took an interest; 'Kevin put me on the board' and, after Parry Corp. went broke, 'I stayed on the board of Western United'. He later says 'at Western United and Duke I was only a director'. He joined Parry in about 1985-86, so this is after parliament. Wikipedia's article on Pilmer v Duke Group confirms that Western United Limited existed, had moved into financial services and was the subject of a 1987 Kia Ora takeover bid, but does not name Viner. Searches found no independent source naming him as a director; the AustLII judgment page I tried was blocked, so the court judgments were not checked."
+    }
   },
   {
     "role": "Director",
@@ -56861,7 +56982,12 @@
       "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
       "quote": "I was an executive director; at Western United and Duke I was only a director."
     },
-    "pollie_slug": "ian-viner"
+    "pollie_slug": "ian-viner",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by Viner's own account in the SLWA oral history: 'at Western United and Duke I was only a director. I went to Duke Group because a Sydney Queen's Counsel was also a director', followed by his description of its collapse and the litigation that reached the High Court. Wikipedia's article on Pilmer v Duke Group says Kia Ora became The Duke Group Limited in July 1988 and went into liquidation in July 1989, so the role is after parliament. His recollection of the corporate history is loose: he says Western United 'converted into' Duke, whereas Kia Ora bid for Western United and was then renamed Duke Group. That does not affect the directorship. No independent source naming him was found, and the AustLII judgment page I tried was blocked."
+    }
   },
   {
     "role": "Chair",
@@ -56872,7 +56998,12 @@
       "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
       "quote": "Tanjung Resources, I was Chairman of Directors"
     },
-    "pollie_slug": "ian-viner"
+    "pollie_slug": "ian-viner",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by Viner's own account in the SLWA oral history: 'I floated another company called Tanjung Resources Limited on the Perth Stock Exchange', with a lead, zinc and silver deposit in Kalimantan, and 'Tanjung Resources, I was Chairman of Directors'. He places it within his business work in Indonesia, which followed his joining Parry Corporation in about 1985-86, so it is after parliament. He gives no exact years. Three targeted searches found no independent record of the company or his chairmanship, so this rests on the transcript alone."
+    }
   },
   {
     "role": "Director",
@@ -56883,7 +57014,12 @@
       "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
       "quote": "I became a director of Pelsart Oil, so I was introduced to the oil industry."
     },
-    "pollie_slug": "ian-viner"
+    "pollie_slug": "ian-viner",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by Viner's own account in the SLWA oral history: Kevin Parry took over Ranger Oil, 'Ranger became Pelsart Oil, and I became a director of Pelsart Oil, so I was introduced to the oil industry'. Elsewhere he describes Pelsart Oil as Parry's vehicle for oil off the Montebello Islands. He joined Parry in about 1985-86, so this is after parliament. Searches for Pelsart Oil, Pelsart Resources and Ranger Oil with Viner found no independent confirmation, so this rests on the transcript alone."
+    }
   },
   {
     "role": "Director",
@@ -56891,13 +57027,19 @@
     "category": "Natural Resources (Mining, Oil & Gas)",
     "sources": [
       "https://takeovers.gov.au/reasons-decisions/2002-atp-19",
-      "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf"
+      "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
+      "https://www.energynewsbulletin.net/gas/news/1051151/anzoil-change-address"
     ],
     "role_evidence": {
       "url": "https://takeovers.gov.au/reasons-decisions/2002-atp-19",
       "quote": "Its directors are The Hon. Ian Viner AO QC and Messrs Andrew Dodman and Rodney Bresnehan."
     },
-    "pollie_slug": "ian-viner"
+    "pollie_slug": "ian-viner",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the Takeovers Panel's reasons in Anzoil NL [2002] ATP 19: 'Its directors are The Hon. Ian Viner AO QC and Messrs Andrew Dodman and Rodney Bresnehan.' The honorific, AO and QC identify the former minister. Energy News Bulletin (14 February 2002) also lists Ian Viner as a current director, and is added as a source. In the SLWA oral history Viner says 'I became a director of Anzoil'."
+    }
   },
   {
     "role": "Chair",
@@ -56911,7 +57053,12 @@
       "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
       "quote": "Years later I came back, strangely to Anzoil, again invited by Jaap Poll but I finished up chairman of Anzoil and Poll left"
     },
-    "pollie_slug": "ian-viner"
+    "pollie_slug": "ian-viner",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The chair role is confirmed by Viner's own account in the SLWA oral history: 'Years later I came back, strangely to Anzoil, again invited by Jaap Poll but I finished up chairman of Anzoil and Poll left', followed by his going to the Takeovers Panel over Poll's attempted takeover. The Panel's reasons [2002] ATP 19 independently support the setting: Viner was on the board during the 2002 control dispute involving Dr Poll and dealt with the other parties. The Panel lists him only as a director and does not call him chairman. Searches for an Anzoil annual report or ASX notice giving the title found none."
+    }
   },
   {
     "role": "Chair",
@@ -56922,7 +57069,12 @@
       "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
       "quote": "I was more than glad to do that, and I stayed on, became deputy chair under Les, then became chair following him."
     },
-    "pollie_slug": "ian-viner"
+    "pollie_slug": "ian-viner",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by Viner's own account in the SLWA oral history. Asked about St Mary's school (Karrinyup), he says chairman Les Hearn invited him to join the board after his daughters had finished there, around 1985-86 and 'after I'd finished in parliament'. He 'became deputy chair under Les, then became chair following him. I was chair for five years I think'. Four daughters attended the school. A search result summary of the school's Fideliter magazine (Winter 2021) quoted a tribute naming Ian Viner among those Lindsay Palmer worked alongside at St Mary's, but the page text could not be retrieved, so it is not added as a source. School history pages, impact reports and site search did not list him as chair."
+    }
   },
   {
     "role": "Member",
@@ -56934,7 +57086,12 @@
       "quote": "I stayed on the foundation after I finished on the school board until I think it was 2018."
     },
     "end_date": "2018",
-    "pollie_slug": "ian-viner"
+    "pollie_slug": "ian-viner",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by Viner's own account in the SLWA oral history: 'I continued as a member of the St Mary's Foundation, Les Hearn and I set up the foundation', and 'I stayed on the foundation after I finished on the school board until I think it was 2018. (Ron and I were made life members of the foundation.)' The role is after parliament. The 2018 end date is his hedged recollection; nothing found contradicts it, so it is unchanged. A search result summary of a school obituary describes Ron Farris as the foundation's inaugural chair, serving 1987 to 2018, which fits Viner's account. Foundation pages and the 2019 and 2021-2025 impact reports checked do not name Viner."
+    }
   },
   {
     "role": "Chair, Western Australian Chapter",
@@ -56945,7 +57102,12 @@
       "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
       "quote": "I was for quite a number of years the chair of the WA chapter of the Australia Indonesia Business Council"
     },
-    "pollie_slug": "ian-viner"
+    "pollie_slug": "ian-viner",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by Viner's own account in the SLWA oral history (supplementary interview, March 2024): 'I was for quite a number of years the chair of the WA chapter of the Australia Indonesia Business Council'. He adds that he joined the chapter through Century Mines and Metals 'and then became its chair for a number of years', dating this to 'the late 1980s, early 1990s, I think'. The organisation is named exactly and the dates are after parliament. Searches found only later WA chairs, with no independent list covering that period, so this rests on the transcript alone. No dates added because his are approximate."
+    }
   },
   {
     "role": "Treasurer",
@@ -56956,7 +57118,12 @@
       "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
       "quote": "But I was, first of all, treasurer of the party for a while under Peter Jones"
     },
-    "pollie_slug": "ian-viner"
+    "pollie_slug": "ian-viner",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by Viner's own account in the SLWA oral history: 'I was, first of all, treasurer of the party for a while under Peter Jones', with an understanding that he would stand for president when Jones retired. The passage concerns the WA division. The WA Liberal Party's history page (https://www.waliberal.org.au/our-history/) lists Peter Jones as president 1989-91 and Ian Viner as president 1991-92, which fits that sequence and places the treasurership after parliament. That page does not mention the treasurership, so it is not added as a source, and searches found no independent record of it."
+    }
   },
   {
     "role": "Vice-President",
@@ -56967,7 +57134,12 @@
       "url": "https://purl.slwa.wa.gov.au/slwa_b7464063_6.pdf",
       "quote": "I was for a number of years after I left parliament Vice-President of the Hockey Association"
     },
-    "pollie_slug": "ian-viner"
+    "pollie_slug": "ian-viner",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by Viner's own account in the SLWA oral history (supplementary interview): 'I feel very satisfied of my contribution to WA hockey, both as a player and I was for a number of years after I left parliament Vice-President of the Hockey Association'. He says only 'the Hockey Association', so the full organisation name is an inference from context. It is a strong one: the sentence is about WA hockey, he uses the same phrase for the body developing the Perth hockey stadium, and he names the Australian Hockey Association separately. Wikipedia's Hockey WA article confirms that a Western Australian Hockey Association existed. Searches of Hockey WA and general sources found no list of vice-presidents naming him, so the role rests on the transcript alone."
+    }
   },
   {
     "role": "Non-Executive Director",
@@ -56976,27 +57148,40 @@
     "sources": [
       "https://bulletin.webull.com/qbd/announcement/20260827/499502478/8be3e8c95b38dbe6320c6c81c9c88d55.pdf",
       "https://news.metal.com/newscontent/104084598-silver-mines-appoints-two-independent-directors-as-bowdens-silver-zinc-lead-project-advances",
-      "https://announcements.asx.com.au/asxpdf/20261026/pdf/075rmyhgt2l9hx.pdf"
+      "https://announcements.asx.com.au/asxpdf/20261026/pdf/075rmyhgt2l9hx.pdf",
+      "https://www.silvermines.com.au/about-us/",
+      "https://announcements.asx.com.au/asxpdf/20260930/pdf/074q8yndbdh28c.pdf"
     ],
     "role_evidence": {
       "url": "https://news.metal.com/newscontent/104084598-silver-mines-appoints-two-independent-directors-as-bowdens-silver-zinc-lead-project-advances",
       "quote": "Silver Mines has appointed Nicole Brook and Joel Fitzgibbon as independent non-executive directors, effective September 17."
     },
     "start_date": "2026-09-17",
-    "pollie_slug": "joel-fitzgibbon"
+    "pollie_slug": "joel-fitzgibbon",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by Silver Mines' own ASX announcement of 27 August 2026 (the cited webull-hosted PDF): 'Both Ms Brook and Mr Fitzgibbon will join the Board on 17 September 2026' as 'independent Non-Executive Directors'. The same document identifies him as 'a former federal Member of Parliament in the House of Representatives, where he represented the Hunter electorate' and former Minister for Defence and for Agriculture, Fisheries and Forestry, so he is not a namesake. The cited notice of AGM (26 October 2026) confirms the appointment took effect: 'a Non-Executive Director who was appointed additionally by the Board as a director on 17 September 2026'. It repeats the Hunter biography. The 2026 annual report says he 'joined the Board on 17 September 2026', and the company's About Us page lists 'Mr Joel Fitzgibbon, Non-Executive Director' with the same biography; both added as sources. The role_evidence quote appears verbatim in the SMM (news.metal.com) article of 28 August 2026, but that article gives the date as 'September 17' without a year and does not identify him as the former MP; the company documents supply both. The start date of 2026-09-17 is correct and falls after he left parliament on 2022-04-11. All three cited sources are live. Chair succession: the August announcement said he would become independent Non-Executive Chair after the AGM on 26 November 2026. I found no AGM results or other document confirming that he did. The About Us page no longer lists outgoing chair Keith Perrett but still shows Fitzgibbon as Non-Executive Director. An ASX director's interest notice for a 3 December 2026 share change still names him as a director, so no end date applies. The role title may need updating to Chair once confirmed."
+    }
   },
   {
     "role": "Member",
     "organisation": "Sydney Olympics 2000 Bid Committee",
     "category": "Arts, Culture & Sport",
     "sources": [
-      "https://web.archive.org/web/20171115195255/http://www.celebrityspeakers.com.au/political-speakers/john-brown-ao/"
+      "https://web.archive.org/web/20171115195255/http://www.celebrityspeakers.com.au/political-speakers/john-brown-ao/",
+      "https://web.archive.org/web/20110114091825/http://www.la84foundation.org/6oic/OfficialReports/2000/2000v1.pdf"
     ],
     "role_evidence": {
       "url": "https://web.archive.org/web/20171115195255/http://www.celebrityspeakers.com.au/political-speakers/john-brown-ao/",
       "quote": "A member of the Sydney Olympics 2000 Bid Committee, John was also a founding Director of the Sydney Olympic Games Organising Committee (SOCOG)."
     },
-    "pollie_slug": "john-brown"
+    "pollie_slug": "john-brown",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the official report of the Sydney 2000 Games (SOCOG, Volume One, Chapter One 'Bidding for the Games', printed p. 14). It says the NSW Government 'quickly formed a bid committee of influential businessmen, politicians and sportspersons. Its initial membership was: ...', and the listed Members include 'Michael Easson, Nick Whitlam, John Alexander, John Brown, John Hewson, Sallyanne Atkinson and Bruce Baird'. The cited Celebrity Speakers page (archived 2017) loads, and the role_evidence quote matches its text: 'A member of the Sydney Olympics 2000 Bid Committee, John was also a founding Director of the Sydney Olympic Games Organising Committee (SOCOG).' That bio identifies him as the Member for Parramatta for 13 years from 1977 and a former federal minister. The official report gives only the bare name 'John Brown', so identity rests on linking sources. The bio makes the same bid committee claim about the former MP. The report also names 'Mr John Brown' as a Prime Minister's nominee on the first SOCOG board, and a Prime Minister's statement of 31 March 1996 (https://pmtranscripts.pmc.gov.au/node/20682) calls that outgoing director 'The Hon John Brown AO'. Dates are plausible: the report places the committee's formation after the bid became official in March 1991, and he left parliament on 19 February 1990. He is not on the report's 1993 list of directors of the bid company, Sydney Olympics Bid Limited, so 'Member' of the committee is the right description. No dates added, because no source gives his exact start or end."
+    }
   },
   {
     "role": "Chair",
@@ -57005,14 +57190,21 @@
     "sources": [
       "https://southburnett.com.au/news2/2021/08/19/former-mp-to-chair-tsbe/",
       "https://www.unisq.edu.au/news/2024/08/chancellor-announcement",
-      "https://regionalaustralia.org.au/Conference2024/Speakers/Professor_The_Hon_John_McVeigh.aspx"
+      "https://regionalaustralia.org.au/Conference2024/Speakers/Professor_The_Hon_John_McVeigh.aspx",
+      "https://tsbe.com.au/news-articles/article/tsbe-annual-general-meeting-celebrating-achievements-and-welcoming-new-leadership"
     ],
     "role_evidence": {
       "url": "https://www.unisq.edu.au/news/2024/08/chancellor-announcement",
       "quote": "He is currently Chair of the Toowoomba and Surat Basin Enterprise (TSBE) and a board member of the Royal Agricultural Society of Queensland and Toowoomba Catholic Schools Council."
     },
     "start_date": "2021",
-    "pollie_slug": "john-mcveigh"
+    "pollie_slug": "john-mcveigh",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "All three cited sources load, identify the former MP for Groom and support the role. UniSQ's 20 Aug 2024 Chancellor announcement says 'He is currently Chair of the Toowoomba and Surat Basin Enterprise (TSBE)' (the recorded quote is accurate). southburnett.com.au (19 Aug 2021) says 'Former State and Federal MP John McVeigh is taking over as chair of Toowoomba and Surat Basin Enterprise (TSBE)', with Shane Charles stepping down in October 2021, so the 2021 start stands. The Regional Australia Institute speaker bio also lists him as TSBE Chair. End date added: TSBE's own report of its 17 Oct 2024 AGM says April Cavanagh became Chairman 'effective 17 October 2024' and that Dr John McVeigh would become Executive Director from 28 October 2024. That page does not explicitly call him the outgoing chair; this is inferred from UniSQ describing him as Chair two months earlier. The Tom McVeigh who left the TSBE board at the same AGM is a different person. The later Executive Director role is separate from this record: UniSQ's Chancellor page describes him as 'currently Executive Director of Toowoomba Surat Basin Enterprise'."
+    },
+    "end_date": "2024-10-17"
   },
   {
     "role": "Chair",
@@ -57020,13 +57212,19 @@
     "category": "Education, Academia & Research",
     "sources": [
       "https://regionalaustralia.org.au/Conference2024/Speakers/Professor_The_Hon_John_McVeigh.aspx",
-      "https://www.unisq.edu.au/about-unisq/governance-leadership/governance/chancellor"
+      "https://www.unisq.edu.au/about-unisq/governance-leadership/governance/chancellor",
+      "https://www.unisq.edu.au/news/2024/08/chancellor-announcement"
     ],
     "role_evidence": {
       "url": "https://regionalaustralia.org.au/Conference2024/Speakers/Professor_The_Hon_John_McVeigh.aspx",
       "quote": "Chair of the Regional Economies Centre of Excellence (RECoE), a research collaboration between USQ, UQ, JCU and CQU"
     },
-    "pollie_slug": "john-mcveigh"
+    "pollie_slug": "john-mcveigh",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Title confirmed as Chair, not director. The Regional Australia Institute 2024 conference bio, which identifies him as former Federal Member for Groom, says 'Chair of the Regional Economies Centre of Excellence (RECoE), a research collaboration between USQ, UQ, JCU and CQU' (the recorded quote is accurate). UniSQ's Chancellor page, which covers his time as MP for Groom, says he 'was Chair of Queensland's Regional Economies Centre of Excellence', listed with the university roles he took up after leaving Parliament in 2020. UniSQ's 20 Aug 2024 announcement also calls him Chair of the centre. Name: the recorded organisation is correct. The centre's own website and its 2018-2022 impact report use 'Rural Economies Centre of Excellence' (RECoE), and the website lists the same four universities, so 'Regional' in the bios is a misnomer for the same body. The centre's Director is Ben Lyons; McVeigh's director titles were at the SQNNSW Drought Hub and the Institute for Resilient Regions. The impact report (https://www.ruraleconomies.org.au/media/1460/impact-report.pdf) names John Cole as 'Inaugural Chair 2018-2021', so McVeigh's term would have followed Cole's. No RECoE page found names McVeigh as chair, and searches found no source giving his start or end date, so dates are left blank. UniSQ used the past tense by August 2024."
+    }
   },
   {
     "role": "Executive Committee Member",
@@ -57035,14 +57233,20 @@
     "sources": [
       "https://www.anocolympic.org/?p=38798",
       "https://olympics.com.au/news/mark-arbib-elected-to-the-aoc-executive",
-      "https://commonwealthgames.com.au/commonwealth-games-australia-welcomes-mark-arbib-to-aoc/"
+      "https://commonwealthgames.com.au/commonwealth-games-australia-welcomes-mark-arbib-to-aoc/",
+      "https://content.olympics.com.au/public/2026-04/AOC%20Annual%20Report%202025.pdf"
     ],
     "role_evidence": {
       "url": "https://www.anocolympic.org/?p=38798",
       "quote": "Arbib has served on the AOC Executive Committee since 2016 and chairs the Brisbane 2032 Legacy and Impact Committee."
     },
     "start_date": "2016-10",
-    "pollie_slug": "mark-arbib"
+    "pollie_slug": "mark-arbib",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The AOC's own article, 'Mark Arbib elected to the AOC Executive' (published 2016-10-13), says 'The Hon Mark Arbib, a former Senator and Federal Minister for Sport and the current President of Athletics Australia, is joining the Executive of the Australian Olympic Committee'. That confirms identity, role and the recorded 2016-10 start. An AP report of 2016-10-13 says he filled the vacancy left by Peter Montgomery's retirement. The recorded ANOC quote matches the live page, which prefixes it with 'Mr.'. The AOC Annual Report 2025 lists him under 'Members of the Executive' as 'Member since 2016' and as CEO from May 2025, so no end date is warranted."
+    }
   },
   {
     "role": "Chair, Brisbane 2032 Legacy and Impact Committee",
@@ -57050,13 +57254,21 @@
     "category": "Arts, Culture & Sport",
     "sources": [
       "https://www.anocolympic.org/?p=38798",
-      "https://commonwealthgames.com.au/commonwealth-games-australia-welcomes-mark-arbib-to-aoc/"
+      "https://commonwealthgames.com.au/commonwealth-games-australia-welcomes-mark-arbib-to-aoc/",
+      "https://content.olympics.com.au/public/2026-04/AOC%20Annual%20Report%202025.pdf",
+      "https://content.olympics.com.au/public/2023-04/2022%20AOC%20Annual%20Report.pdf"
     ],
     "role_evidence": {
       "url": "https://www.anocolympic.org/?p=38798",
       "quote": "Arbib has served on the AOC Executive Committee since 2016 and chairs the Brisbane 2032 Legacy and Impact Committee."
     },
-    "pollie_slug": "mark-arbib"
+    "pollie_slug": "mark-arbib",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ANOC page (April 2025) identifies him as a former Federal Minister for Sport who 'chairs the Brisbane 2032 Legacy and Impact Committee', and Commonwealth Games Australia says the same. AOC annual reports call it the 'Legacy and Impact Committee'. The 2022 report describes it as newly created, 'chaired by Mark Arbib', advising on the Brisbane 2032 legacy. The role has ended: the AOC Annual Report 2025 lists 'Mark Arbib (Chair, ceased 5 May 2025)' and 'Kitty Chiller AM OLY (Chair, from 4 June 2025)'. I set end_date to 2025-05 because the record, with no end date, reads as current. The 2022 report gives the committee's membership, with Arbib as Chair, as 'from 19 May 2022', which supports a start of 2022-05. I left start_date unset because the rules allow correcting contradicted dates and this one is only blank."
+    },
+    "end_date": "2025-05"
   },
   {
     "role": "Ambassador",
@@ -57070,44 +57282,71 @@
       "url": "https://www.aief.com.au/about/our-people/ambassadors/",
       "quote": "AIEF AMBASSADORS Janet Albrechtsen Columnist at The Australian Nigel Allfrey Principal of Caana Group Pete Andrew Group Vice President - Australia and New Zealand at ServiceNow Mark Arbib CEO of the Australian Olympic Committee"
     },
-    "pollie_slug": "mark-arbib"
+    "pollie_slug": "mark-arbib",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "AIEF's current ambassadors page lists 'Mark Arbib CEO of the Australian Olympic Committee' under 'AIEF AMBASSADORS', matching the recorded quote. The archived February 2014 version of the same page lists him as an ambassador and confirms identity: 'Former Australian Labor Party Senator for NSW; Former Minister for Sport; Social Housing and Homelessness, Indigenous Employment and Economic Development'. Both cited sources load. He was an ambassador by February 2014 and is still listed. I found no appointment date, so dates stay unset."
+    }
   },
   {
     "role": "Director",
     "organisation": "National Indigenous Culinary Institute",
     "category": "Nonprofit, NGO and Charity",
     "sources": [
-      "https://web.archive.org/web/20140204022342/http://aief.com.au/about/our-people/ambassadors/"
+      "https://web.archive.org/web/20140204022342/http://aief.com.au/about/our-people/ambassadors/",
+      "https://web.archive.org/web/20160331085900/http://www.nici.org.au/wp-content/uploads/2013/10/nici.pdf",
+      "https://www.hospitalityhub.com.au/top-chefs-join-with-govt-and-corporates-to-mentor-indigenous-trainees/f/9765"
     ],
     "role_evidence": {
       "url": "https://web.archive.org/web/20140204022342/http://aief.com.au/about/our-people/ambassadors/",
       "quote": "Director of the National Indigenous Culinary Institute."
     },
-    "pollie_slug": "mark-arbib"
+    "pollie_slug": "mark-arbib",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The archived February 2014 AIEF ambassadors page describes Arbib as 'Director of the National Indigenous Culinary Institute' and, in the same entry, as 'Former Australian Labor Party Senator for NSW'. The recorded quote is accurate. NICI's own information booklet (PDF created November 2013) corroborates it: the contact page lists 'Board of Directors > Mark Arbib', and the chairman's message names him among the board members. Hospitality Hub (2012-06-22) also says NICI 'is led by Bill Wavish, David Baffsky, Barry McDonald, Ross Grant, Bill Sweeney and Mark Arbib', which is after he left the Senate. I found no exact appointment or cessation date. Web searches turned up none, and NICI's archived 2016 about page and 2019 team page do not name him, so dates stay unset. The sources show him as a director in 2013-14, not that he still is."
+    }
   },
   {
     "role": "Advisory Board Member",
     "organisation": "University of New South Wales School of Risk and Actuarial Studies",
     "category": "Education, Academia & Research",
-    "sources": ["https://www.businessnews.com.au/Person/Nick-Sherry"],
+    "sources": [
+      "https://www.businessnews.com.au/Person/Nick-Sherry",
+      "https://web.archive.org/web/20161031190138/http://www.spotless.com/about-us/board-of-directors"
+    ],
     "role_evidence": {
       "url": "https://www.businessnews.com.au/Person/Nick-Sherry",
       "quote": "Mr Sherry is a member of the UNSW Risk - Actuarial Studies Advisory Board"
     },
-    "pollie_slug": "nick-sherry"
+    "pollie_slug": "nick-sherry",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by Spotless Group's official board of directors page (archived 31 October 2016), where Sherry was a non-executive director: \"He is a member of the UNSW Risk - Actuarial Studies Advisory Board and the Business Advisory Panel of Insurance Ireland's Public Policy Council\". The same bio says he \"served as a Senator for Tasmania from 1990 to 2012\" and was Minister for Superannuation and Corporate Law, so identity is certain. The cited Business News profile carries near-identical wording, and its quote checks out. The role is stated in the present tense in 2016, after he left parliament in June 2012. Searches found no UNSW page listing the board's members, so the evidence is his director bio and not the university itself. Start and end dates were not found."
+    }
   },
   {
     "role": "Governor",
     "organisation": "Pensions Policy Institute",
     "category": "Education, Academia & Research",
     "sources": [
-      "https://householdcapital.com.au/about-us/why-household-capital/our-story/nick-sherry/"
+      "https://householdcapital.com.au/about-us/why-household-capital/our-story/nick-sherry/",
+      "https://www.pensionspolicyinstitute.org.uk/about-us/ppi-governors/",
+      "https://www.investordaily.com.au/twusuper-appoints-australia-s-first-super-minister-as-chair/"
     ],
     "role_evidence": {
       "url": "https://householdcapital.com.au/about-us/why-household-capital/our-story/nick-sherry/",
       "quote": "He is a Governor of the Pension Policy Institute (UK), a Fellow of the Australian Institute of Superannuation Trustees and a Graduate of the Australian Institute of Company Directors."
     },
-    "pollie_slug": "nick-sherry"
+    "pollie_slug": "nick-sherry",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the Pensions Policy Institute's own governors page, which lists \"The Honourable Nick Sherry BA, FAIST, GAICD\" among its current governors, described as \"the voting members of the Institute\". The cited Household Capital bio identifies him as the former Tasmanian senator and superannuation minister and says he is a Governor of the Pension Policy Institute (UK). Investor Daily (4 May 2022), reporting his appointment as TWUSUPER chair, also calls him \"Governor of the PPI (UK)\". He is absent from the PPI governors list archived on 20 January 2014, which indicates he was appointed after that date and so after leaving parliament. The exact appointment date was not found."
+    }
   },
   {
     "role": "Member, Steering Group on Social Security",
@@ -57115,39 +57354,62 @@
     "category": "Diplomacy & International Relations",
     "sources": [
       "https://householdcapital.com.au/about-us/why-household-capital/our-story/nick-sherry/",
-      "https://www.businessnews.com.au/Person/Nick-Sherry"
+      "https://www.businessnews.com.au/Person/Nick-Sherry",
+      "https://www3.weforum.org/docs/WEF_FS_RetirementIncome_Report_2013.pdf"
     ],
     "role_evidence": {
       "url": "https://householdcapital.com.au/about-us/why-household-capital/our-story/nick-sherry/",
       "quote": "He was a member of the OECD Irish Pension Study Group, the Steering Group on Social Security at the World Economic Forum, independent director of Spotless (ASX:SPO ), Chair of FNZ (APAC ) and a Chair, founding trustee and secretary of 3 superannuation funds."
     },
-    "pollie_slug": "nick-sherry"
+    "pollie_slug": "nick-sherry",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the World Economic Forum's own report 'Developing Future Social Protection Systems: Retirement Income' (2013; PDF created January 2013), whose contributors page lists \"Nick Sherry, former Australian Minister\" under \"Steering Committee Members\". The cited Household Capital bio describes the same role as membership of \"the Steering Group on Social Security at the World Economic Forum\" and identifies him as the former Tasmanian senator. Matching the bio's 'Steering Group on Social Security' to this report's steering committee is an inference from the shared subject and body. The report appeared about seven months after he left parliament in June 2012 and describes him as a former minister. His appointment date was not found, so a start shortly before he left the Senate cannot be excluded. The cited Business News profile says only that he works with the OECD and World Economic Forum on pension reform and does not mention the steering group; it is kept as supporting evidence."
+    }
   },
   {
     "role": "Member",
     "organisation": "Standing Committee of the General Synod, Anglican Church of Australia",
     "category": "Nonprofit, NGO and Charity",
     "sources": [
-      "https://anglican.org.au/wp-content/uploads/2019/05/Book-2-Standing-Committee-Reports-v090817-MASTER.pdf"
+      "https://anglican.org.au/wp-content/uploads/2019/05/Book-2-Standing-Committee-Reports-v090817-MASTER.pdf",
+      "https://anglican.org.au/wp-content/uploads/2019/05/Proceedings.pdf",
+      "https://biography.senate.gov.au/west-suzanne-margaret"
     ],
     "role_evidence": {
       "url": "https://anglican.org.au/wp-content/uploads/2019/05/Book-2-Standing-Committee-Reports-v090817-MASTER.pdf",
       "quote": "Ms Suzanne (Sue) West was elected in November 2016 to fill the vacancy created by the resignation of Ms Leigh Haywood in September 2016."
     },
     "start_date": "2016-11",
-    "pollie_slug": "sue-west"
+    "pollie_slug": "sue-west",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ROLE: the cited General Synod Book 2 (August 2017) was fetched and read. It lists 'Ms Suzanne West (Bathurst)' under House of Laity in the Standing Committee membership. It also states 'Ms Suzanne (Sue) West was elected in November 2016 to fill the vacancy created by the resignation of Ms Leigh Haywood in September 2016', so the role_evidence quote is accurate. The attendance table shows 'Ms S West', 2 meetings, 1 attended. IDENTITY: no Anglican document found calls her a former senator, so the match is by corroboration. The Senate's Biographical Dictionary entry for Suzanne Margaret (Sue) West says: 'Basing herself in Bathurst after leaving the Senate, West continued to work with various health and church bodies. She chaired Anglicare Western NSW from 2004, and was a member of the board of both Anglicare Canberra and Goulburn and the Provincial Standing Committee of the Anglican Church of Australia.' The full given name, Bathurst base and senior Anglican governance roles all match, and no sign of a namesake was found. The Provincial Standing Committee named there is a different body from this one, so that entry is added for identity only. DATES: the November 2016 start is confirmed. The end date comes from the Proceedings of the 17th General Synod (3-8 September 2017), which list Sue West (47 votes) as 'Not Elected' in the House of Laity ballot for the Standing Committee. She is also absent from the membership in the 2022 Standing Committee report."
+    },
+    "end_date": "2017-09"
   },
   {
     "role": "Member",
     "organisation": "Bishop-in-Council, Anglican Diocese of Bathurst",
     "category": "Nonprofit, NGO and Charity",
     "sources": [
-      "https://www.bathurstanglican.org.au/wp-content/uploads/2023/09/Book-1-Business-paper.pdf"
+      "https://www.bathurstanglican.org.au/wp-content/uploads/2023/09/Book-1-Business-paper.pdf",
+      "https://www.bathurstanglican.org.au/wp-content/uploads/2024/12/Book-1-Business-Papers-2024.pdf",
+      "https://www.bathurstanglican.org.au/wp-content/uploads/2025/09/Book-1-Business-Papers-2025.pdf",
+      "https://biography.senate.gov.au/west-suzanne-margaret"
     ],
     "role_evidence": {
       "url": "https://www.bathurstanglican.org.au/wp-content/uploads/2023/09/Book-1-Business-paper.pdf",
       "quote": "Ms Sue West Elected Lay Member"
     },
-    "pollie_slug": "sue-west"
+    "pollie_slug": "sue-west",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ROLE: the cited 2023 Bathurst synod Book 1 was fetched and read. Its Bishop-in-Council report, under 'Members and meeting attendance', lists 'Ms Sue West - Elected Lay Member', 6 meetings, 5 attended. The role_evidence quote matches that table row. The 2024 Book 1 lists her again as 'Elected Lay Member' (6 of 6 meetings), and the 2021 Synod Handbook lists her among members at 31 August 2021. IDENTITY: no diocesan document found calls her a former senator, so the match is by corroboration. The 2023 Book 1 shows this Sue West as a Bathurst parish representative and as a synod presenter 'of Anglicare'. The Senate's Biographical Dictionary says the former senator based herself in Bathurst after leaving the Senate, chaired Anglicare Western NSW from 2004 and sat on the Anglicare Canberra and Goulburn board. General Synod papers give the Bathurst lay representative's name as 'Suzanne (Sue) West', matching the senator's given name. No sign of a namesake was found. DATES: she was a member by 31 August 2021, but the original start date was not found, so start_date is left unset. The 2025 Book 1 omits her from the members and says elected and appointed members 'began their term at the conclusion of the First Ordinary Session of the 51st Synod on 21 September 2024', which supports an end date of September 2024. The diocese's current structure page does not list her either."
+    },
+    "end_date": "2024-09"
   }
 ]
