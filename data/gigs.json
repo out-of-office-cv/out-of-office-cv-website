@@ -58728,5 +58728,437 @@
     "start_date": "2018-11",
     "end_date": "2021",
     "pollie_slug": "paul-keating"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Boeing Australia Holdings",
+    "category": "Defence & Military and Security",
+    "sources": [
+      "https://www.defenceconnect.com.au/key-enablers/5445-boeing-welcomes-next-president-for-australia-new-zealand-and-south-pacific-operations",
+      "https://boeing.mediaroom.com/2022-12-04-Boeing-Announces-New-International-Leaders"
+    ],
+    "role_evidence": {
+      "url": "https://www.defenceconnect.com.au/key-enablers/5445-boeing-welcomes-next-president-for-australia-new-zealand-and-south-pacific-operations",
+      "quote": "Effective 11 February, Dr Nelson will become chairman of the board for Boeing Australia Holdings"
+    },
+    "pollie_slug": "brendan-nelson",
+    "start_date": "2020-02-11",
+    "end_date": "2022-12-20"
+  },
+  {
+    "role": "Director",
+    "organisation": "United States Studies Centre",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.ussc.edu.au/media-release-jane-allen-brendan-nelson-ao-and-ian-saines-join-united-states-studies-centre-board",
+      "https://ussc.edu.au/media-release-kim-beazley-and-leila-smith-join-united-states-studies-centre-board"
+    ],
+    "role_evidence": {
+      "url": "https://www.ussc.edu.au/media-release-jane-allen-brendan-nelson-ao-and-ian-saines-join-united-states-studies-centre-board",
+      "quote": "The United States Studies Centre at the University of Sydney (USSC) is very pleased to announce the appointment of Jane Allen, Brendan Nelson AO, and Ian Saines to its board."
+    },
+    "pollie_slug": "brendan-nelson",
+    "start_date": "2020-06-18",
+    "end_date": "2023-05"
+  },
+  {
+    "role": "Council Member",
+    "organisation": "Australian Strategic Policy Institute",
+    "category": "Defence & Military and Security",
+    "sources": [
+      "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-12/ASPI%20Annual%20Report%202021-2022.pdf?VersionId=ey5w_.c8_Ogr8fiLoakr3RCP1dYO1AIh",
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2020-11/ASPI%20Annual%20Report.%2019-20.pdf?o3dpkV1i4_Fh0z1vDt3m9PYebtvrc6MS=",
+      "https://www.innovationaus.com/new-aspi-boss-was-a-coalition-govt-captains-call/"
+    ],
+    "role_evidence": {
+      "url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-12/ASPI%20Annual%20Report%202021-2022.pdf?VersionId=ey5w_.c8_Ogr8fiLoakr3RCP1dYO1AIh",
+      "quote": "Dr Nelson was appointed to the ASPI Council in June 2020."
+    },
+    "pollie_slug": "brendan-nelson",
+    "start_date": "2020-06",
+    "end_date": "2022"
+  },
+  {
+    "role": "Patron",
+    "organisation": "Lifeline Canberra",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://region.com.au/lifeline-thanks-canberra-bosses-for-65000-in-bail-money/250857/",
+      "https://canberradaily.com.au/lifeline-canberra-announces-daniel-keighran-vc-as-new-patron/",
+      "https://www.unisa.edu.au/contentassets/4a84558c8e8141e4898c923add80c124/nelson-citation.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://region.com.au/lifeline-thanks-canberra-bosses-for-65000-in-bail-money/250857/",
+      "quote": "Lifeline patron Dr Nelson said he was involved with Lifeline Canberra because it was all about helping people."
+    },
+    "pollie_slug": "brendan-nelson"
+  },
+  {
+    "role": "Council Member",
+    "organisation": "National Library of Australia",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://region.com.au/the-water-cooler-comings-goings-hearings-and-consultations-10/799979/"
+    ],
+    "role_evidence": {
+      "url": "https://region.com.au/the-water-cooler-comings-goings-hearings-and-consultations-10/799979/",
+      "quote": "Dr Brett Mason has also been reappointed as a member of the council, where he has served since 2018,"
+    },
+    "pollie_slug": "brett-mason",
+    "start_date": "2024"
+  },
+  {
+    "role": "Senior Officer, Naval Intelligence Division (Victoria)",
+    "organisation": "Royal Australian Naval Reserve",
+    "category": "Defence & Military and Security",
+    "sources": ["https://navyleague.org.au/a-change-at-the-helm-of-the-navy-league/"],
+    "role_evidence": {
+      "url": "https://navyleague.org.au/a-change-at-the-helm-of-the-navy-league/",
+      "quote": "LCDR Harris was awarded the Reserve Force Decoration in 1985, was promoted to Commander in June 1985 and became Senior Officer NID Victoria in January 1986."
+    },
+    "pollie_slug": "graham-harris",
+    "start_date": "1986-01"
+  },
+  {
+    "role": "Consultant",
+    "organisation": "Jim Turnour Consulting",
+    "category": "Professional Services & Management Consulting",
+    "sources": ["https://theconversation.com/profiles/jim-turnour-100855"],
+    "role_evidence": {
+      "url": "https://theconversation.com/profiles/jim-turnour-100855",
+      "quote": "2019–2021 Self employed , Jim Turnour Consulting"
+    },
+    "pollie_slug": "jim-turnour",
+    "start_date": "2019",
+    "end_date": "2021"
+  },
+  {
+    "role": "Member of International Advisory Board",
+    "organisation": "Hakluyt",
+    "category": "Professional Services & Management Consulting",
+    "sources": [
+      "https://www.prnewswire.co.uk/news-releases/julia-gillard-joins-hakluyts-international-advisory-board-302912511.html",
+      "https://www.thailand-business-news.com/pr-news/julia-gillard-joins-hakluyts-international-advisory-board"
+    ],
+    "role_evidence": {
+      "url": "https://www.prnewswire.co.uk/news-releases/julia-gillard-joins-hakluyts-international-advisory-board-302912511.html",
+      "quote": "Hakluyt, the global strategic advisory firm for businesses and investors, is delighted to announce the appointment of The Honourable Julia Gillard AC, former prime minister of Australia and current chair of Wellcome, to its international advisory board."
+    },
+    "pollie_slug": "julia-gillard",
+    "start_date": "2026-10-19"
+  },
+  {
+    "role": "Chair of Judges, Women's Prize for Fiction",
+    "organisation": "Women's Prize Trust",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://www.booksandpublishing.com.au/articles/2025/10/09/316503/gillard-to-judge-womens-prize-for-fiction/",
+      "https://www.juliagillard.com.au/julia-gillard/current-work"
+    ],
+    "role_evidence": {
+      "url": "https://www.booksandpublishing.com.au/articles/2025/10/09/316503/gillard-to-judge-womens-prize-for-fiction/",
+      "quote": "In the UK, the Women’s Prize Trust has announced former prime minister of Australia Julia Gillard will chair the 2026 Women’s Prize for Fiction judging panel."
+    },
+    "pollie_slug": "julia-gillard",
+    "start_date": "2025-10",
+    "end_date": "2026-06"
+  },
+  {
+    "role": "Director",
+    "organisation": "Beyond Blue",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.indaily.com.au/news/2014/12/18/gillard-joins-beyondblue",
+      "https://www.sbs.com.au/news/article/former-pm-gillard-joins-beyondblue-board/su0c1csq6"
+    ],
+    "role_evidence": {
+      "url": "https://www.indaily.com.au/news/2014/12/18/gillard-joins-beyondblue",
+      "quote": "Former Prime Minister Julia Gillard has joined the board of beyondblue as a director."
+    },
+    "pollie_slug": "julia-gillard",
+    "start_date": "2014-12",
+    "end_date": "2017-07"
+  },
+  {
+    "role": "Commissioner",
+    "organisation": "International Commission on Financing Global Education Opportunity",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.juliagillard.com.au/julia-gillard/current-work",
+      "https://www.globalpartnership.org/news/global-partnership-education-welcomes-new-commission-financing-global-education"
+    ],
+    "role_evidence": {
+      "url": "https://www.juliagillard.com.au/julia-gillard/current-work",
+      "quote": "In July 2015 Ms Gillard was also appointed to the Commission on Financing for Global Education, a high level commission tasked with identifying more effective and better coordinated ways to deploy resources to ensure that children are in school and learning."
+    },
+    "pollie_slug": "julia-gillard",
+    "start_date": "2015-07"
+  },
+  {
+    "role": "Visiting Professor",
+    "organisation": "King's College London",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.kcl.ac.uk/archive/news/artshums/2016/former-australian-prime-minister-julia-gillard-appointed-as-visiting-professor"
+    ],
+    "role_evidence": {
+      "url": "https://www.kcl.ac.uk/archive/news/artshums/2016/former-australian-prime-minister-julia-gillard-appointed-as-visiting-professor",
+      "quote": "The Hon Julia Gillard, who served as Prime Minister of Australia from June 2010 to June 2013, has joined King’s College London as a Visiting Professor."
+    },
+    "pollie_slug": "julia-gillard",
+    "start_date": "2016"
+  },
+  {
+    "role": "Chancellor",
+    "organisation": "Dūcere",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.kcl.ac.uk/archive/news/artshums/2016/former-australian-prime-minister-julia-gillard-appointed-as-visiting-professor",
+      "https://canberra.edu.au/about-uc/media/media-releases/2015/october/honorary-doctorate"
+    ],
+    "role_evidence": {
+      "url": "https://www.kcl.ac.uk/archive/news/artshums/2016/former-australian-prime-minister-julia-gillard-appointed-as-visiting-professor",
+      "quote": "In February 2015, Ms Gillard was appointed Chancellor of Dūcere, an Australian-based online education provider offering courses in business and management."
+    },
+    "pollie_slug": "julia-gillard",
+    "start_date": "2015-02"
+  },
+  {
+    "role": "Member of Board of Governors",
+    "organisation": "Committee for Economic Development of Australia",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.kcl.ac.uk/archive/news/artshums/2016/former-australian-prime-minister-julia-gillard-appointed-as-visiting-professor"
+    ],
+    "role_evidence": {
+      "url": "https://www.kcl.ac.uk/archive/news/artshums/2016/former-australian-prime-minister-julia-gillard-appointed-as-visiting-professor",
+      "quote": "Ms Gillard serves on the Board of Governors of the Committee for the Economic Development of Australia."
+    },
+    "pollie_slug": "julia-gillard"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Global Institute for Women's Leadership, Australian National University",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://giwl.anu.edu.au/news/anu-and-kings-college-london-partner-advance-gender-equity",
+      "https://www.juliagillard.com.au/julia-gillard/current-work"
+    ],
+    "role_evidence": {
+      "url": "https://giwl.anu.edu.au/news/anu-and-kings-college-london-partner-advance-gender-equity",
+      "quote": "Ms Gillard will also chair the board of the Asia-Pacific satellite."
+    },
+    "pollie_slug": "julia-gillard"
+  },
+  {
+    "role": "Host, A Podcast of One's Own",
+    "organisation": "Global Institute for Women's Leadership",
+    "category": "Media, Communications & Public Relations",
+    "sources": ["https://www.kcl.ac.uk/giwl/podcast", "https://giwl.anu.edu.au/our-podcast"],
+    "role_evidence": {
+      "url": "https://www.kcl.ac.uk/giwl/podcast",
+      "quote": "The Global Institute for Women's Leadership podcast is hosted by our Chair, Julia Gillard."
+    },
+    "pollie_slug": "julia-gillard"
+  },
+  {
+    "role": "Patron, Leadership Academy",
+    "organisation": "General Sir John Monash Foundation",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.johnmonash.com/our-leadership-academy/patron-advisory-board",
+      "https://www.johnmonash.com/about/patrons"
+    ],
+    "role_evidence": {
+      "url": "https://www.johnmonash.com/our-leadership-academy/patron-advisory-board",
+      "quote": "The Honourable Julia Gillard AC Patron-in-Chief, Leadership Academy"
+    },
+    "pollie_slug": "julia-gillard"
+  },
+  {
+    "role": "Director",
+    "organisation": "Jackson Wells",
+    "category": "Media, Communications & Public Relations",
+    "sources": ["https://biography.senate.gov.au/sibraa-kerry-walter/"],
+    "role_evidence": {
+      "url": "https://biography.senate.gov.au/sibraa-kerry-walter/",
+      "quote": "From 2001 he was special counsel and a board member of the public relations firm, Jackson Wells."
+    },
+    "pollie_slug": "kerry-sibraa",
+    "start_date": "2001"
+  },
+  {
+    "role": "Federal Council Member",
+    "organisation": "National Party of Australia",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": ["https://biography.senate.gov.au/neal-laurence-william/"],
+    "role_evidence": {
+      "url": "https://biography.senate.gov.au/neal-laurence-william/",
+      "quote": "In 1982 he was elected to the Federal Council of the party and senior vice-president of the Victorian branch, of which he became president from 1986 until 1988."
+    },
+    "pollie_slug": "laurence-neal",
+    "start_date": "1982"
+  },
+  {
+    "role": "Anglican Deacon",
+    "organisation": "Anglican Diocese of Riverina",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": ["https://biography.senate.gov.au/neal-laurence-william/"],
+    "role_evidence": {
+      "url": "https://biography.senate.gov.au/neal-laurence-william/",
+      "quote": "In November 1987 Neal was ordained into the Anglican ministry, subsequently serving as deacon at various churches in the dioceses of Wangaratta and Riverina, including a term as locum minister at Corowa in 2007."
+    },
+    "pollie_slug": "laurence-neal"
+  },
+  {
+    "role": "Regular Panellist, The Verdict",
+    "organisation": "Nine Network",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "https://www.thenewdaily.com.au/entertainment/2015/10/08/verdict/",
+      "https://www.mediaweek.com.au/triple-m-launch-lathamland-the-mark-latham-podcast/"
+    ],
+    "role_evidence": {
+      "url": "https://www.thenewdaily.com.au/entertainment/2015/10/08/verdict/",
+      "quote": "Regular panel member, and former Federal Labor leader Mark Latham, appeared to be the designated controversial mouthpiece of the show."
+    },
+    "pollie_slug": "mark-latham",
+    "start_date": "2015-10"
+  },
+  {
+    "role": "Host of Mark Latham's Outsiders",
+    "organisation": "Rebel Media",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "https://www.crikey.com.au/2017/08/23/mark-latham-backer-rebel-media-in-chaos/",
+      "https://www.thenewdaily.com.au/news/national/2017/04/04/mark-latham-launches-outsiders"
+    ],
+    "role_evidence": {
+      "url": "https://www.crikey.com.au/2017/08/23/mark-latham-backer-rebel-media-in-chaos/",
+      "quote": "It bills Latham on his page as “Australia’s most rebellious man”, and his weekly online-only TV program is listed as a “premium show”."
+    },
+    "pollie_slug": "mark-latham",
+    "start_date": "2017"
+  },
+  {
+    "role": "Chair of the Education Committee (Portfolio Committee No. 3)",
+    "organisation": "Parliament of New South Wales",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://educationhq.com/news/nsw-education-committee-divided-over-incoherent-teacher-shortage-report-134789",
+      "https://educationhq.com/news/latham-calls-for-schools-to-face-more-scrutiny-75841/"
+    ],
+    "role_evidence": {
+      "url": "https://educationhq.com/news/nsw-education-committee-divided-over-incoherent-teacher-shortage-report-134789",
+      "quote": "The NSW Legislative Council’s education committee, chaired by One Nation MLC Mark Latham, turned in the final report of its inquiry into teacher shortages on Tuesday."
+    },
+    "pollie_slug": "mark-latham"
+  },
+  {
+    "role": "Member",
+    "organisation": "Land Tribunal (Queensland)",
+    "category": "Legal & Judicial",
+    "sources": ["https://biography.senate.gov.au/macklin-michael-john/"],
+    "role_evidence": {
+      "url": "https://biography.senate.gov.au/macklin-michael-john/",
+      "quote": "He also served a five-year term (1998–2003) on the (Aboriginal) Land Tribunal Queensland."
+    },
+    "pollie_slug": "michael-macklin",
+    "start_date": "1998",
+    "end_date": "2003"
+  },
+  {
+    "role": "President",
+    "organisation": "Coburg Football Club",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://coburgfc.com.au/club/history/hall-of-fame/",
+      "https://www.puntroadend.com/threads/dean-mighell-replaces-phil-cleary.4741/"
+    ],
+    "role_evidence": {
+      "url": "https://coburgfc.com.au/club/history/hall-of-fame/",
+      "quote": "He continued coaching until 1992, then became President in 1995 and again took on the job in conjunction with Dean Mighell in 2003."
+    },
+    "pollie_slug": "philip-cleary",
+    "start_date": "2003",
+    "end_date": "2004"
+  },
+  {
+    "role": "Policy and Advisory Consultant",
+    "organisation": "Self-employed",
+    "category": "Professional Services & Management Consulting",
+    "sources": [
+      "https://ministers.dewr.gov.au/watt/new-fair-work-commission-appointments",
+      "https://statements.qld.gov.au/statements/99384"
+    ],
+    "role_evidence": {
+      "url": "https://ministers.dewr.gov.au/watt/new-fair-work-commission-appointments",
+      "quote": "Before then, Ms Butler was the sole proprietor of a consulting business (2022–2023)."
+    },
+    "pollie_slug": "terri-butler",
+    "start_date": "2022",
+    "end_date": "2023"
+  },
+  {
+    "role": "Director",
+    "organisation": "Australian Institute of Superannuation Trustees",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://financialnewswire.com.au/superannuation/aist-board-federal-treasurer-australiansuper-exec/",
+      "https://www.moneymanagement.com.au/news/people-products/aist-appoints-former-treasurer-board"
+    ],
+    "role_evidence": {
+      "url": "https://financialnewswire.com.au/superannuation/aist-board-federal-treasurer-australiansuper-exec/",
+      "quote": "Swan, also the Chair of Cbus Super, and Adams joined the Board from 1 April, filling the vacancies left by the resignations of Sonya Beyers from BUSS(Q) and Louise du Pre-Alba from AustralianSuper."
+    },
+    "pollie_slug": "wayne-swan",
+    "start_date": "2022-04-01"
+  },
+  {
+    "role": "Non-Executive Director",
+    "organisation": "Diatreme Resources",
+    "category": "Natural Resources (Mining, Oil & Gas)",
+    "sources": [
+      "https://bulletin.webull.com/qbd/announcement/20260617/499502671/96a880e3bc1fa6b21f07e70e72eb5b95.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://bulletin.webull.com/qbd/announcement/20260617/499502671/96a880e3bc1fa6b21f07e70e72eb5b95.pdf",
+      "quote": "Mr. Wayne Swan the outgoing Chair will remain as a non-executive Director."
+    },
+    "pollie_slug": "wayne-swan",
+    "start_date": "2026-06-17"
+  },
+  {
+    "role": "Director",
+    "organisation": "Industry Super Australia",
+    "category": "Financial Services and Banking",
+    "sources": ["https://www.saxton.com.au/speakers/wayne-swan"],
+    "role_evidence": {
+      "url": "https://www.saxton.com.au/speakers/wayne-swan",
+      "quote": "Mr Swan is Chair of Cbus Super and Diatreme Resources, a Director of Stanwell Corporation, Industry Super Australia and Australian Institute of Superannuation Trustees and a Member of IFM Shareholder Advisory Board and Downer Defence Advisory Board."
+    },
+    "pollie_slug": "wayne-swan"
+  },
+  {
+    "role": "Shareholder Advisory Board Member",
+    "organisation": "IFM Investors",
+    "category": "Financial Services and Banking",
+    "sources": ["https://www.saxton.com.au/speakers/wayne-swan"],
+    "role_evidence": {
+      "url": "https://www.saxton.com.au/speakers/wayne-swan",
+      "quote": "Mr Swan is Chair of Cbus Super and Diatreme Resources, a Director of Stanwell Corporation, Industry Super Australia and Australian Institute of Superannuation Trustees and a Member of IFM Shareholder Advisory Board and Downer Defence Advisory Board."
+    },
+    "pollie_slug": "wayne-swan"
+  },
+  {
+    "role": "Defence Advisory Board Member",
+    "organisation": "Downer Group",
+    "category": "Defence & Military and Security",
+    "sources": ["https://www.saxton.com.au/speakers/wayne-swan"],
+    "role_evidence": {
+      "url": "https://www.saxton.com.au/speakers/wayne-swan",
+      "quote": "Mr Swan is Chair of Cbus Super and Diatreme Resources, a Director of Stanwell Corporation, Industry Super Australia and Australian Institute of Superannuation Trustees and a Member of IFM Shareholder Advisory Board and Downer Defence Advisory Board."
+    },
+    "pollie_slug": "wayne-swan"
   }
 ]
