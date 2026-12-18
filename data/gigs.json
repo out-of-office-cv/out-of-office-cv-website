@@ -57449,7 +57449,12 @@
       "url": "https://www.themarketreporter.co.uk/companies/news/31310/celamin-holdings-strengthens-board-with-chairman-appointment-37432.html",
       "quote": "Thomson’s previous roles include Assistant and Acting Executive Secretary of the Inspection Panel with World Bank, investigating developing world projects, and investment banker at Credit Suisse-First Boston, where he was focused on Japanese equities and fixed income funds and commodity-based derivatives."
     },
-    "pollie_slug": "andrew-thomson"
+    "pollie_slug": "andrew-thomson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The World Bank Inspection Panel Annual Report 2003-2004 (cited source, official) lists the Secretariat as including 'two Assistant Executive Secretaries, Andrew P. Thomson and a position being filled'. It also records 'Assistant Executive Secretary Andrew Thomson' at the World Social Forum in Mumbai in January 2004 and giving a talk at Georgetown University Law Center in February 2004. These dates are after he left parliament in October 2001. The identity matches: the former MP is Andrew Peter Thomson, educated at Georgetown Law. The cited 2012 Celamin article ascribes the 'Assistant and Acting Executive Secretary of the Inspection Panel with World Bank' role to a Tokyo-based Minter Ellison consultant, which matches the former MP's post-parliament career on Wikipedia (Minter Ellison, moved to Tokyo in 2011). Athena Resources' 2008 board announcement, seen only as a search-indexed copy on financialreports.eu because the page itself is behind an API wall, states: 'Before moving to Washington D.C. in 2001 Mr Thomson was a Member of Parliament in Australia, representing a district in Sydney ... Until 2005 Mr. Thomson lived in Washington D.C. where he served at the World Bank as an Assistant and Acting Executive Secretary of the Inspection Panel.' I did not add that URL because it could not be fetched."
+    }
   },
   {
     "role": "Columnist",
@@ -57463,15 +57468,19 @@
       "url": "https://www.australiangolfdigest.com.au/the-art-of-golf-exhibition-by-andrew-thomson-is-heading-for-melbourne/",
       "quote": "How often do art and golf intersect? Too seldom, says Andrew Thomson, Australian Golf Digest columnist and son of five-time Open champion, Peter Thomson."
     },
-    "pollie_slug": "andrew-thomson"
+    "pollie_slug": "andrew-thomson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Australian Golf Digest's own article of 23 August 2023 (cited source) describes 'Andrew Thomson, Australian Golf Digest columnist and son of five-time Open champion, Peter Thomson'. The former Wentworth MP is Peter Thomson's son (Wikipedia, citing the SMH). The cited Firm and Fast Golf podcast bio links the two identities: 'Andrew Thomson is a former Australian federal government minister, lawyer, Japanophile, hickory golf gaijin ... and the son of the 5 times Open Champion Peter Thomson.' The role dates from long after he left parliament in 2001."
+    }
   },
   {
     "role": "Vice Chair",
     "organisation": "International Peace Institute",
     "category": "Diplomacy & International Relations",
     "sources": [
-      "https://web.archive.org/web/20220321054328/https://www.ipinst.org/2018/05/former-australian-pm-kevin-rudd-elected-chair-of-ipi-board",
-      "https://www.ipinst.org/2018/05/former-australian-pm-kevin-rudd-elected-chair-of-ipi-board"
+      "https://web.archive.org/web/20220321054328/https://www.ipinst.org/2018/05/former-australian-pm-kevin-rudd-elected-chair-of-ipi-board"
     ],
     "role_evidence": {
       "url": "https://web.archive.org/web/20220321054328/https://www.ipinst.org/2018/05/former-australian-pm-kevin-rudd-elected-chair-of-ipi-board",
@@ -57479,7 +57488,12 @@
     },
     "start_date": "2014-06",
     "end_date": "2018-06-01",
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "IPI's own announcement of 30 May 2018 (archived copy) says Rudd was elected board chair effective 1 June 2018 and that 'Mr. Rudd was Vice Chair of IPI's board since June 2014.' The live ipinst.org URL returns 404, so it has been removed and the archived copy kept."
+    }
   },
   {
     "role": "Chair",
@@ -57487,7 +57501,6 @@
     "category": "Diplomacy & International Relations",
     "sources": [
       "https://web.archive.org/web/20220321054328/https://www.ipinst.org/2018/05/former-australian-pm-kevin-rudd-elected-chair-of-ipi-board",
-      "https://www.ipinst.org/2018/05/former-australian-pm-kevin-rudd-elected-chair-of-ipi-board",
       "https://web.archive.org/web/20240224004528/https://www.ipinst.org/2023/06/ipi-welcomes-jean-todt-as-chair-of-the-board-of-directors"
     ],
     "role_evidence": {
@@ -57496,7 +57509,12 @@
     },
     "start_date": "2018-06-01",
     "end_date": "2023-03",
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "IPI's archived announcement says Rudd was 'elected unanimously by IPI's board of directors as the board's next chair, effective June 01, 2018.' IPI's 22 June 2023 release (archived) says Jean Todt 'succeeds the Honorable Kevin Rudd who served as Chair since June 1, 2018' and that Todt had been interim Chair since 6 March 2023. This fits the 2023-03 end date. The live ipinst.org 2018 URL returns 404, so it has been removed."
+    }
   },
   {
     "role": "Chair",
@@ -57513,7 +57531,12 @@
     },
     "start_date": "2014-09",
     "end_date": "2016",
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "SBS News (24 September 2014) reports Rudd will lead the Independent Commission on Multilateralism with Norway's Borge Brende and Canada's John Baird, as a two-year IPI program reviewing the UN. Rudd's media release says he 'will chair the newly launched Independent Commission on Multilateralism (ICM).' The UN SDGs panellist bio describes him as 'chair of the Independent Commission on Multilateralism' in 2015-16. The final report was released in September 2016, which fits the 2016 end date."
+    }
   },
   {
     "role": "Chair",
@@ -57529,7 +57552,12 @@
       "quote": "Mr Rudd has been appointed chair of the global sanitation and water partnership Sanitation and Water for All (SWA), whose goal is to achieve universal access to sanitation and safe drinking water."
     },
     "start_date": "2015-11-05",
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Rudd's media release (6 November 2015) says he 'has been appointed chair of the global sanitation and water partnership Sanitation and Water for All (SWA)', succeeding John Kufuor. The UN SDGs panellist page (sdgs.un.org) describes him as 'Chair of Sanitation and Water for All.' The New Daily URL returned 403 to automated fetch and has been kept."
+    }
   },
   {
     "role": "Member, Global Leadership Council",
@@ -57538,14 +57566,20 @@
     "sources": [
       "https://devpolicy.org/author/kevin-rudd/",
       "https://www.thaipr.net/en/general_en/3031188",
-      "https://asiasociety.org/sites/default/files/2021-03/Kevin%20Rudd%20Bio.pdf"
+      "https://asiasociety.org/sites/default/files/2021-03/Kevin%20Rudd%20Bio.pdf",
+      "https://prnewswire.com/news-releases/sanitation-and-water-for-all-announces-new-global-leadership-council-301232025.html"
     ],
     "role_evidence": {
       "url": "https://devpolicy.org/author/kevin-rudd/",
       "quote": "Kevin Rudd is a former Prime Minister of Australia and is on the Global Leadership Council of the United Nations Partnership for Sanitation and Water for All."
     },
     "start_date": "2021-02",
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "SWA's press release on PR Newswire, 'Sanitation and Water for All Announces New Global Leadership Council' (22 February 2021), lists 'Kevin Rudd, former Australian Prime Minister and current President of the Asia Society' among the council's Global Leaders. The devpolicy.org author bio says he 'is on the Global Leadership Council of the United Nations Partnership for Sanitation and Water for All.' Both fit the 2021-02 start date. The PR Newswire release has been added."
+    }
   },
   {
     "role": "Founder and Co-Chair",
@@ -57561,7 +57595,12 @@
       "quote": "Kevin is founder and co-chair of the National Apology Foundation, which exists to advance the aims of the parliament’s Apology to Indigenous Australians and the Closing the Gap program."
     },
     "start_date": "2014",
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "SBS News (7 February 2014): 'Mr Rudd on Friday announced he would establish the National Apology Foundation, which he will chair', with Bruce Baird as deputy. That establishes him as founder. kevinrudd.com describes him as 'founder and co-chair of the National Apology Foundation', and his 2026 National Apology Breakfast speech page calls him 'co-Chair of the National Apology Foundation.'"
+    }
   },
   {
     "role": "Chair",
@@ -57577,7 +57616,13 @@
       "quote": "Australians for a Murdoch Royal Commission (AFMRC), chaired by former Prime Minister Kevin Rudd, wants to compile enough evidence of what is regards as bias, misinformation and distorted reporting to trigger a probe into Australia’s monopolistic media environment."
     },
     "end_date": "2023-03",
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "start_date": "2021-10",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Mumbrella (1 November 2021) describes Australians for a Murdoch Royal Commission as 'chaired by former Prime Minister Kevin Rudd.' Rudd's December 2021 media release quotes him as AFMRC chair. Reports from March 2023 (Epoch Times, 20 March 2023; The New Daily, 21 March 2023) say Malcolm Turnbull and Sharan Burrow succeeded Rudd as co-chairs when he left to become Ambassador to the US, which fits the 2023-03 end date. The group's official launch was 28 October 2021, per the AFMRC launch notice on the ANU LINK mailing list, so a 2021-10 start date has been added."
+    }
   },
   {
     "role": "Senior Advisor",
@@ -57592,7 +57637,12 @@
       "quote": "Eurasia Group welcomes the Honorable Kevin Rudd, Australia's 26th and 28th Prime Minister, as a Senior Advisor to the firm."
     },
     "start_date": "2014-12-17",
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Eurasia Group's own announcement (17 December 2014) says Kevin Rudd, Australia's former prime minister, is joining the firm as a Senior Advisor, and quotes president Ian Bremmer welcoming him. This fits the 2014-12-17 start date."
+    }
   },
   {
     "role": "Member, External Advisory Group",
@@ -57608,7 +57658,12 @@
       "quote": "The former Australian prime minister has joined an International Monetary Fund external advisory group to tackle issues including the coronavirus and its global economic impact."
     },
     "start_date": "2020-04-10",
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "IMF Press Release No. 20/147 (10 April 2020), in which Managing Director Kristalina Georgieva creates an External Advisory Group, lists under Membership 'Mr. Kevin Rudd, former Prime Minister of Australia.' This fits the 2020-04-10 start date. The New Daily URL returned 403 to automated fetch and has been kept."
+    }
   },
   {
     "role": "Leadership Council Member",
@@ -57622,21 +57677,32 @@
       "quote": "Concordia, a nonprofit, nonpartisan organization focused on promoting effective and sustainable public-private collaboration, is excited to announce the appointment of former Australian Prime Minister Kevin Rudd to the Concordia Leadership Council."
     },
     "start_date": "2014-05",
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Concordia's own press release announces 'the appointment of former Australian Prime Minister Kevin Rudd to the Concordia Leadership Council', and its co-founders say they are 'extremely honored to have Mr. Rudd joining.' The release is undated. It describes him as a Harvard Kennedy School Senior Fellow and does not mention Asia Society, which fits a 2014 appointment, but no source confirms the exact 2014-05 month."
+    }
   },
   {
     "role": "Member",
     "organisation": "International Working Group on Security Guarantees for Ukraine",
     "category": "Diplomacy & International Relations",
     "sources": [
-      "https://kevinrudd.com/media/international-working-group-on-security-guarantees-for-ukraine"
+      "https://kevinrudd.com/media/international-working-group-on-security-guarantees-for-ukraine",
+      "https://g-l-f.org/group-on-international-security-guarantees-for-ukraine/"
     ],
     "role_evidence": {
       "url": "https://kevinrudd.com/media/international-working-group-on-security-guarantees-for-ukraine",
       "quote": "Former Australian Prime Minister Kevin Rudd will join a new advisory group charged with recommending practical security mechanisms to deter future aggression against Ukraine."
     },
     "start_date": "2022-07",
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Rudd's media release (2 July 2022) says he will join the group co-chaired by Andriy Yermak and Anders Fogh Rasmussen as a part-time, unpaid member for about three months. A Global Leadership Foundation item dated 5 July 2022 confirms 'GLF Members Carl Bildt and Kevin Rudd have been invited to join the Group on International Security Guarantees for Ukraine.' The group first met on 1 July 2022 and published the Kyiv Security Compact on 13 September 2022. The GLF item has been added. The Ukrainian presidential site (president.gov.ua) and Ukrainska Pravda returned 403 and could not be checked directly."
+    }
   },
   {
     "role": "Member",
@@ -57648,7 +57714,12 @@
       "quote": "Kevin Rudd became a Member of the Global Leadership Foundation in 2016."
     },
     "start_date": "2016",
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Global Leadership Foundation's own member page states: 'Kevin Rudd became a Member of the Global Leadership Foundation in 2016.'"
+    }
   },
   {
     "role": "Member",
@@ -57663,7 +57734,12 @@
       "quote": "The Club de Madrid’s General Assembly, recently gathered in Florence, has elected five new Members; Yves Leterme, Prime Minister of Belgium (2009-2011); Oscar Ribas–Reig, Prime Minister of Andorra (1982-1984; 1990-1994); Sebastián Piñera, President of Chile (2010-2014); Kevin Rudd, Prime Minister of Australia (2007-2010, 2013) and John Tingley, Prime Minister of Bhutan (2008-2013)."
     },
     "start_date": "2014",
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Club de Madrid's own news item (4 December 2014) says its General Assembly 'has elected five new Members', including 'Kevin Rudd, Prime Minister of Australia (2007-2010, 2013).' This fits the 2014 start date."
+    }
   },
   {
     "role": "Co-Chair, China Council",
@@ -57678,7 +57754,12 @@
       "url": "https://nyt.swoogo.com/adf2017/speaker/6315/kevin-rudd",
       "quote": "He is proficient in Mandarin, serves as a visiting professor at Tsinghua University in Beijing, and co-chairs the World Economic Forum’s China Council."
     },
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Global Leadership Foundation's own bio says 'he co-chairs the World Economic Forum's China Council', and its membership list calls him 'Co-Chair of the China Global Affairs Council of the World Economic Forum.' The NYT Asia Dealbook Forum 2017 speaker bio says he 'co-chairs the World Economic Forum's China Council.' Two independent organisational bios agree on the role, though they name the council slightly differently. WEF's own profile page (weforum.org/people/kevin-rudd) returned 403. No start or end date was found."
+    }
   },
   {
     "role": "Honorary Professor",
@@ -57692,7 +57773,12 @@
       "url": "https://en.iiss.pku.edu.cn/info/1159/2022.htm",
       "quote": "He serves on the International Advisory Board of the Schwarzman Scholars program at Tsinghua University, and is an Honorary Professor at Peking University."
     },
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Peking University's own Institute for International and Strategic Studies page (dated 2021-03-19) states that Rudd 'is an Honorary Professor at Peking University.' No start date was found."
+    }
   },
   {
     "role": "Patron",
@@ -57706,7 +57792,12 @@
       "url": "https://www.moadoph.gov.au/about/our-prime-minister-patrons",
       "quote": "The Museum of Democracy at Old Parliament House is one such institution, and I am proud to be one of its patrons."
     },
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "MoAD's own 'Our Prime Minister Patrons' page (moadoph.gov.au) lists 'The Honourable Kevin Rudd AC' as one of its five patrons, with his statement: 'The Museum of Democracy at Old Parliament House is one such institution, and I am proud to be one of its patrons.' The Canberra Times URL returned 403 and has been kept."
+    }
   },
   {
     "role": "Trustee",
@@ -57720,7 +57811,12 @@
       "url": "https://www.belfercenter.org/person/kevin-rudd",
       "quote": "He is co-chair of the National Apology Foundation, an Australian charity focused on Indigenous reconciliation, and a trustee of the Cathedral of St. John the Divine in New York City."
     },
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Harvard Belfer Center profile states he is 'a trustee of the Cathedral of St. John the Divine in New York City.' Concordia's community bio says he is 'a trustee of the Cathedral of St John the Divine in New York City', and a Chatham House bio found in search says the same. The Cathedral's own leadership page and donor reports (stjohndivine.org) returned 403, so a Cathedral-published trustee list could not be checked. No dates were found."
+    }
   },
   {
     "role": "Convener",
@@ -57736,7 +57832,12 @@
       "quote": "Kevin Rudd is global president of the Asia Society and convener of the High-Level Policy Commission on Getting Asia to Net Zero."
     },
     "start_date": "2022-05",
-    "pollie_slug": "kevin-rudd"
+    "pollie_slug": "kevin-rudd",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Asia Society's own release (New York, 17 May 2022) says the Asia Society Policy Institute 'will convene a High-Level Policy Commission on Getting Asia to Net Zero. Led by the Asia Society's global president and former Australian prime minister, Kevin Rudd.' His Nikkei Asia piece (12 August 2022) bylines him as 'convener of the High-Level Policy Commission on Getting Asia to Net Zero.' This fits the 2022-05 start date."
+    }
   },
   {
     "role": "Director",
@@ -57750,7 +57851,12 @@
       "url": "https://www.ussc.edu.au/stephen-smith",
       "quote": "The Honourable Stephen Smith is a member of the United States Studies Centre's Board of Directors and Chair of the Perth USAsia Centre."
     },
-    "pollie_slug": "stephen-smith"
+    "pollie_slug": "stephen-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "USSC's own profile page (ussc.edu.au/stephen-smith) states that 'The Honourable Stephen Smith ... is a member of the United States Studies Centre's Board of Directors'. The USSC board-of-directors page lists 'The Honourable Stephen Smith, Chair of the Perth USAsia Centre' among current directors. The Perth USAsia Centre link and the ministerial background confirm he is the former MP for Perth."
+    }
   },
   {
     "role": "Senior Advisor",
@@ -57765,7 +57871,12 @@
       "quote": "is pleased to announce the expansion of its Australia capabilities by welcoming Minister Stephen Smith as a Senior Advisor."
     },
     "start_date": "2022-03-16",
-    "pollie_slug": "stephen-smith"
+    "pollie_slug": "stephen-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Asia Group's own press release, also carried on PR Newswire and dated 16 March 2022, announces it is 'welcoming Minister Stephen Smith as a Senior Advisor' for Australia. It identifies him as a former Member of Parliament and Minister for Defence, Foreign Affairs and Trade. The start date matches."
+    }
   },
   {
     "role": "Independent Lead, Defence Strategic Review",
@@ -57781,7 +57892,12 @@
     },
     "start_date": "2022-08",
     "end_date": "2023-02",
-    "pollie_slug": "stephen-smith"
+    "pollie_slug": "stephen-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The PM's media release of 3 August 2022 (pm.gov.au) names 'former Minister for Defence, Professor the Hon Stephen Smith' as one of two independent leads of the Defence Strategic Review with Sir Angus Houston, reporting in early 2023. The DSEI speaker page confirms the August 2022 to February 2023 period. The dates are consistent."
+    }
   },
   {
     "role": "Member, Government and Public Sector Advisory Board",
@@ -57790,7 +57906,8 @@
     "sources": [
       "https://www.wheelercentre.com/people/stephen-smith/",
       "https://www.accountantsdaily.com.au/business/7739-former-labor-minister-joins-ey",
-      "https://theconversation.com/profiles/stephen-smith-131952"
+      "https://theconversation.com/profiles/stephen-smith-131952",
+      "https://www.homeaffairs.gov.au/cyber-security-subsite/files/cyber-security-IAC-annual-report-2022.pdf"
     ],
     "role_evidence": {
       "url": "https://www.wheelercentre.com/people/stephen-smith/",
@@ -57798,7 +57915,12 @@
     },
     "start_date": "2014",
     "end_date": "2017",
-    "pollie_slug": "stephen-smith"
+    "pollie_slug": "stephen-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Accountants Daily (14 October 2014) reports that former federal minister Stephen Smith joined EY 'in an advisory capacity', advising predominantly in the government and public sector area. The Wheeler Centre bio names him as a member of the 'EY (Ernst and Young) Oceania Government and Public Sector Advisory Board (2014-2017)'. The Home Affairs Cyber Security Industry Advisory Committee Annual Report 2022 (.gov.au) bio, which identifies him as the former Member for Perth, says the same. That PDF returns 403 to WebFetch but downloads normally, so it has been added as an official source."
+    }
   },
   {
     "role": "Director",
@@ -57815,7 +57937,12 @@
     },
     "start_date": "2013-11",
     "end_date": "2016-11",
-    "pollie_slug": "stephen-smith"
+    "pollie_slug": "stephen-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Home Affairs Cyber Security IAC Annual Report 2022 (.gov.au) bio of Professor Stephen Smith, former Member for Perth and Minister for Defence, says that after retiring from Parliament in 2013 he became 'a member of the Board of Hockey Australia'. The Wheeler Centre bio gives 'the Board of Hockey Australia from November 2013 to November 2016', and The Conversation profile also says he is 'on the board of Hockey Australia'. A search of hockey.org.au turned up no board announcement, but the official bio is enough."
+    }
   },
   {
     "role": "Member, Resources 2030 Taskforce",
@@ -57832,7 +57959,12 @@
     },
     "start_date": "2018-05",
     "end_date": "2018-08",
-    "pollie_slug": "stephen-smith"
+    "pollie_slug": "stephen-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Resources 2030 Taskforce report (industry.gov.au) lists 'Professor Stephen Smith, Professor of International Law, University of Western Australia' as a taskforce member and pictures him with the taskforce. Energy Magazine (1 June 2018) reports Minister Canavan's appointment of him and identifies him as former Defence, Trade and Foreign Minister and Member for Perth."
+    }
   },
   {
     "role": "Member, Cyber Security Industry Advisory Committee",
@@ -57848,7 +57980,12 @@
       "quote": "He was a member of the Reference Group to the (Thodey) Independent Review of the Australian Public Service, the Resources 2030 Taskforce, and the Cyber Security Industry Advisory Committee."
     },
     "start_date": "2020-10-20",
-    "pollie_slug": "stephen-smith"
+    "pollie_slug": "stephen-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Home Affairs ministerial media release of 20 October 2020 lists 'Professor Stephen Smith, Chair of Advisory Board, University of Western Australia Public Policy Institute' among the Industry Advisory Committee members. The Committee's Annual Report 2022 (.gov.au) lists him again and carries his bio as the former Member for Perth and Minister for Defence. The archived Defence DSR page also says he was 'a member of ... the Cyber Security Industry Advisory Committee'. The start date matches the release."
+    }
   },
   {
     "role": "Member, Reference Group, Independent Review of the Australian Public Service",
@@ -57864,7 +58001,12 @@
       "quote": "He was a member of the Reference Group to the (Thodey) Independent Review of the Australian Public Service, the Resources 2030 Taskforce, and the Cyber Security Industry Advisory Committee."
     },
     "start_date": "2018-07",
-    "pollie_slug": "stephen-smith"
+    "pollie_slug": "stephen-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The PM&C report of the Independent Review of the APS, 'Our Public Service, Our Future', lists 'The Hon Stephen Smith, former Federal Government Cabinet minister' in the reference group membership. Its text also cites a conversation with 'S. Smith, member of the Independent Review of the APS reference group'. The Canberra Times (11 July 2018) names 'former Labor foreign affairs and defence minister Stephen Smith' as part of the group. The start date is consistent."
+    }
   },
   {
     "role": "Director",
@@ -57879,7 +58021,12 @@
       "quote": "is currently the Chairman of archTIS and a Member of the Board of LNG Marine Fuel Institute."
     },
     "start_date": "2017",
-    "pollie_slug": "stephen-smith"
+    "pollie_slug": "stephen-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Wheeler Centre bio of the former Member for Perth says he is 'a Member of the Board of LNG Marine Fuel Institute'. Energy News Bulletin (26 September 2017, 'MFI draws superpowers') names Stephen Smith among the institute's founding directors at its Perth launch in 2017. The start date of 2017 is consistent."
+    }
   },
   {
     "role": "Director",
@@ -57892,20 +58039,31 @@
       "url": "https://www.homeaffairs.gov.au/cyber-security-subsite/files/cyber-security-IAC-annual-report-2022.pdf",
       "quote": "He is currently the Chairman of Sapien Cyber, Chair of the Strategic Advisory Group for archTIS and a member of the Board of the Perth USAsia Centre and a Member of the Board of AROSE."
     },
-    "pollie_slug": "stephen-smith"
+    "pollie_slug": "stephen-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Home Affairs Cyber Security IAC Annual Report 2022 (.gov.au) bio of Professor Stephen Smith says he is 'a Member of the Board of AROSE'. The same bio identifies him as Federal Member for Perth 1993 to 2013 and former Minister for Defence, Foreign Affairs and Trade. Searches of AROSE-related news and the UWA repository found no second source, but this official government bio identifies him and states the role."
+    }
   },
   {
     "role": "Chair, Strategic Advisory Group",
     "organisation": "archTIS",
     "category": "Technology (Software, IT & Digital Services)",
     "sources": [
-      "https://www.homeaffairs.gov.au/cyber-security-subsite/files/cyber-security-IAC-annual-report-2022.pdf"
+      "https://www.homeaffairs.gov.au/cyber-security-subsite/files/cyber-security-IAC-annual-report-2022.pdf",
+      "https://ca.marketscreener.com/quote/stock/ARCHTIS-LIMITED-45205724/news/ArchTIS-Limited-Announces-Changes-to-Its-Board-of-Directors-and-the-Establishment-of-an-Advisory-Gro-33780283/"
     ],
     "role_evidence": {
       "url": "https://www.homeaffairs.gov.au/cyber-security-subsite/files/cyber-security-IAC-annual-report-2022.pdf",
       "quote": "He is currently the Chairman of Sapien Cyber, Chair of the Strategic Advisory Group for archTIS and a member of the Board of the Perth USAsia Centre and a Member of the Board of AROSE."
     },
-    "pollie_slug": "stephen-smith"
+    "pollie_slug": "stephen-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Home Affairs Cyber Security IAC Annual Report 2022 (.gov.au) bio of the former Member for Perth and Defence Minister says he is 'Chair of the Strategic Advisory Group for archTIS'. archTIS's July 2020 ASX announcement, carried on MarketScreener, set up an Advisory Group 'to be led by former Board Chair and non-executive director, Mr. Stephen Smith'. That puts the start around July 2020. No start date was added."
+    }
   },
   {
     "role": "Member, Advisory Board",
@@ -57918,7 +58076,12 @@
       "url": "https://www.homeaffairs.gov.au/cyber-security-subsite/files/cyber-security-IAC-annual-report-2022.pdf",
       "quote": "Following his retirement from the Australian Parliament in 2013, Professor Smith became a member of the EY (Ernst and Young) Oceania Government and Public Sector Advisory Board, Chair of the Asia Desk and a member of the Advisory Board of Perth Law firm Lavan, and a member of the Board of Hockey Australia."
     },
-    "pollie_slug": "stephen-smith"
+    "pollie_slug": "stephen-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Home Affairs Cyber Security IAC Annual Report 2022 (.gov.au) bio of the former Member for Perth says that after his 2013 retirement from Parliament he became 'Chair of the Asia Desk and a member of the Advisory Board of Perth Law firm Lavan'. The Conversation profile and the Wheeler Centre bio corroborate his Lavan connection (Chair of the Asia Desk, 2014 to 2017). A web search found no Lavan-hosted page."
+    }
   },
   {
     "role": "Patron",
@@ -57940,14 +58103,20 @@
     "category": "Telecommunications & Network Infrastructure",
     "sources": [
       "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
-      "https://rickeyre.com/blog/node/872"
+      "https://rickeyre.com/blog/node/872",
+      "https://announcements.asx.com.au/asxpdf/20110629/pdf/41zgsvxl18542m.pdf"
     ],
     "role_evidence": {
       "url": "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
       "quote": "Prior to taking up his London post he was a director of Hansen Technologies Ltd, UCMS Pty Ltd and Broadcasting Services Australia Ltd, of which he served as Chairman."
     },
     "start_date": "2004",
-    "pollie_slug": "richard-alston"
+    "pollie_slug": "richard-alston",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "TFS Corporation's own ASX announcement of 29 June 2011 (official company release; TimberBiz reproduces it) says of 'The Hon Richard Alston', former Senator for Victoria and Communications Minister: 'Prior to taking up his London post he was a director of Hansen Technologies Ltd, UCMS Pty Ltd and Broadcasting Services Australia Ltd, of which he served as Chairman.' The rickeyre.com blog post of 14 October 2004 says BSA had announced to the ASX that Alston was 'set to become chairman', which fits the 2004 start date. A radioinfo.com.au item ('Alston appointed BSA chairman') turned up in search but returned 403. Added the ASX announcement."
+    }
   },
   {
     "role": "Non-Executive Chair",
@@ -57955,103 +58124,179 @@
     "category": "Natural Resources (Mining, Oil & Gas)",
     "sources": [
       "https://www.businessnews.com.au/article/Alston-to-Amex",
-      "https://www.businessnews.com.au/Person/Richard-Alston"
+      "https://www.businessnews.com.au/Person/Richard-Alston",
+      "https://announcements.asx.com.au/asxpdf/20141027/pdf/42t6x0lkbgv0y0.pdf"
     ],
     "role_evidence": {
       "url": "https://www.businessnews.com.au/article/Alston-to-Amex",
       "quote": "Richard Alston has been appointed to the board of Amex Resources as non-executive chairman."
     },
-    "start_date": "2014-08",
-    "pollie_slug": "richard-alston"
+    "start_date": "2014-08-05",
+    "pollie_slug": "richard-alston",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Amex Resources Limited Annual Report 2014 (ASX, 27 October 2014): 'Hon Richard Alston – Non-Executive Chairman – Age 72 – appointed 5 August 2014'. The same report states that 'The Hon Richard Alston accepted a position as a non-executive Director and Chairman of the Board of the Company on 5 August 2014'. Its bio covers his time as High Commissioner to the UK and as Communications Minister from 1996 to 2003, which confirms identity. Business News ('Alston to Amex', 18/08/2014) agrees. Start date refined to 2014-08-05."
+    }
   },
   {
     "role": "Director",
     "organisation": "TFS Corporation",
     "category": "Agriculture, Forestry & Fisheries",
-    "sources": ["https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/"],
+    "sources": [
+      "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
+      "https://announcements.asx.com.au/asxpdf/20110629/pdf/41zgsvxl18542m.pdf",
+      "https://announcements.asx.com.au/asxpdf/20120229/pdf/424pr5vl3gd9ml.pdf"
+    ],
     "role_evidence": {
       "url": "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
       "quote": "Company director, lawyer, and former diplomat and politician, the Honourable Richard Alston and Australian cricketing great, Adam Gilchrist will be joining the TFS board."
     },
     "start_date": "2011-07-01",
-    "pollie_slug": "richard-alston"
+    "pollie_slug": "richard-alston",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "TFS Corporation ASX announcement of 29 June 2011: 'the Honourable Richard Alston and ... Adam Gilchrist will be joining the TFS board', effective 1 July, and 'Mr Alston has been appointed Chairman-elect of TFS'. The TFS Appendix 4D half-year report (ASX, 28 February 2012) lists 'Mr Richard Alston (Chairman)' among directors and is signed 'R.K.R Alston – Chairman of the Board'. Both ASX documents added. Business News later reported that former chairman Alston left 'last September'. It gives no year, so the end date is left unset."
+    }
   },
   {
     "role": "Director",
     "organisation": "Hansen Technologies",
     "category": "Technology (Software, IT & Digital Services)",
-    "sources": ["https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/"],
+    "sources": [
+      "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
+      "https://announcements.asx.com.au/asxpdf/20110629/pdf/41zgsvxl18542m.pdf"
+    ],
     "role_evidence": {
       "url": "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
       "quote": "Prior to taking up his London post he was a director of Hansen Technologies Ltd, UCMS Pty Ltd and Broadcasting Services Australia Ltd, of which he served as Chairman."
     },
-    "pollie_slug": "richard-alston"
+    "pollie_slug": "richard-alston",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "TFS Corporation ASX announcement of 29 June 2011 (official company release) on the former Senator and Communications Minister: 'Prior to taking up his London post he was a director of Hansen Technologies Ltd'. That places the role between leaving the Senate in 2004 and the London posting in 2005. Search results also show a Hansen ASX filing titled 'The Honourable Richard Alston appointed as Director of Hansen Technologies' (effective 29 July 2004), but the filing site (financialreports.eu) redirects to an API gate, so I could not read it and did not add it."
+    }
   },
   {
     "role": "Director",
     "organisation": "UCMS",
     "category": "Professional Services & Management Consulting",
-    "sources": ["https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/"],
+    "sources": [
+      "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
+      "https://announcements.asx.com.au/asxpdf/20110629/pdf/41zgsvxl18542m.pdf"
+    ],
     "role_evidence": {
       "url": "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
       "quote": "Prior to taking up his London post he was a director of Hansen Technologies Ltd, UCMS Pty Ltd and Broadcasting Services Australia Ltd, of which he served as Chairman."
     },
-    "pollie_slug": "richard-alston"
+    "pollie_slug": "richard-alston",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "TFS Corporation ASX announcement of 29 June 2011 (official company release) on the former Senator: 'Prior to taking up his London post he was a director of Hansen Technologies Ltd, UCMS Pty Ltd and Broadcasting Services Australia Ltd'. MarketScreener insider profiles for 'R. Kenneth Robert Alston' (his full initials, R.K.R.) also list a UCMS Group directorship. Those are aggregator pages and were not added."
+    }
   },
   {
     "role": "International Advisory Board Member",
     "organisation": "CQS",
     "category": "Financial Services and Banking",
-    "sources": ["https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/"],
+    "sources": [
+      "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
+      "https://announcements.asx.com.au/asxpdf/20110629/pdf/41zgsvxl18542m.pdf",
+      "https://announcements.asx.com.au/asxpdf/20141027/pdf/42t6x0lkbgv0y0.pdf"
+    ],
     "role_evidence": {
       "url": "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
       "quote": "He is also a member of the International Advisory Board of London based hedge fund CQS LLP and a member of the Asia-Pacific Regional Advisory Board of Alcatel-Lucent."
     },
-    "pollie_slug": "richard-alston"
+    "pollie_slug": "richard-alston",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "TFS Corporation ASX announcement of 29 June 2011: 'He is also a member of the International Advisory Board of London based hedge fund CQS LLP'. Amex Resources Annual Report 2014 (ASX): 'Hon Richard Alston is a member of the global advisory board of London based hedge fund CQS LLP'. Both bios identify him as the former Communications Minister."
+    }
   },
   {
     "role": "Director",
     "organisation": "CQS (Investment Management) Australia",
     "category": "Financial Services and Banking",
-    "sources": ["https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/"],
+    "sources": [
+      "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
+      "https://announcements.asx.com.au/asxpdf/20110629/pdf/41zgsvxl18542m.pdf",
+      "https://announcements.asx.com.au/asxpdf/20141027/pdf/42t6x0lkbgv0y0.pdf"
+    ],
     "role_evidence": {
       "url": "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
       "quote": "Richard Alston is a non-executive director of UK listed public company Chime PLC and a director of Australian based companies CQS (Investment Management) Australia Pty Ltd, Nanuk Asset Management Pty Ltd and Balmoral Gardens Pty Ltd."
     },
-    "pollie_slug": "richard-alston"
+    "pollie_slug": "richard-alston",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "TFS Corporation ASX announcement of 29 June 2011: Alston is 'a director of Australian based companies CQS (Investment Management) Australia Pty Ltd, Nanuk Asset Management Pty Ltd and Balmoral Gardens Pty Ltd'. Amex Resources Annual Report 2014 (ASX) repeats this: 'a director of CQS Investment Management (Australia) Pty Ltd'."
+    }
   },
   {
     "role": "Asia-Pacific Regional Advisory Board Member",
     "organisation": "Alcatel-Lucent",
     "category": "Telecommunications & Network Infrastructure",
-    "sources": ["https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/"],
+    "sources": [
+      "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
+      "https://announcements.asx.com.au/asxpdf/20110629/pdf/41zgsvxl18542m.pdf"
+    ],
     "role_evidence": {
       "url": "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
       "quote": "He is also a member of the International Advisory Board of London based hedge fund CQS LLP and a member of the Asia-Pacific Regional Advisory Board of Alcatel-Lucent."
     },
-    "pollie_slug": "richard-alston"
+    "pollie_slug": "richard-alston",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "TFS Corporation ASX announcement of 29 June 2011 (official company release) on the former Senator and Communications Minister: 'a member of the Asia-Pacific Regional Advisory Board of Alcatel-Lucent'. A search for an Alcatel-Lucent source found nothing; the ASX announcement is enough on its own."
+    }
   },
   {
     "role": "Director",
     "organisation": "Nanuk Asset Management",
     "category": "Financial Services and Banking",
-    "sources": ["https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/"],
+    "sources": [
+      "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
+      "https://announcements.asx.com.au/asxpdf/20110629/pdf/41zgsvxl18542m.pdf",
+      "https://announcements.asx.com.au/asxpdf/20141027/pdf/42t6x0lkbgv0y0.pdf"
+    ],
     "role_evidence": {
       "url": "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
       "quote": "Richard Alston is a non-executive director of UK listed public company Chime PLC and a director of Australian based companies CQS (Investment Management) Australia Pty Ltd, Nanuk Asset Management Pty Ltd and Balmoral Gardens Pty Ltd."
     },
-    "pollie_slug": "richard-alston"
+    "pollie_slug": "richard-alston",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "TFS Corporation ASX announcement of 29 June 2011: Alston is 'a director of Australian based companies ... Nanuk Asset Management Pty Ltd'. Amex Resources Annual Report 2014 (ASX) also lists him as 'a director of ... Nanuk Asset Management Pty Ltd'."
+    }
   },
   {
     "role": "Director",
     "organisation": "Balmoral Gardens",
     "category": "Health, Medical & Aged Care",
-    "sources": ["https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/"],
+    "sources": [
+      "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
+      "https://announcements.asx.com.au/asxpdf/20110629/pdf/41zgsvxl18542m.pdf",
+      "https://announcements.asx.com.au/asxpdf/20141027/pdf/42t6x0lkbgv0y0.pdf",
+      "https://nationalgallery.gov.au/media/dd/documents/annualreport_18-19.3a63ef8.pdf"
+    ],
     "role_evidence": {
       "url": "https://www.timberbiz.com.au/tfs-appoints-two-new-independent-directors/",
       "quote": "Richard Alston is a non-executive director of UK listed public company Chime PLC and a director of Australian based companies CQS (Investment Management) Australia Pty Ltd, Nanuk Asset Management Pty Ltd and Balmoral Gardens Pty Ltd."
     },
-    "pollie_slug": "richard-alston"
+    "pollie_slug": "richard-alston",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "TFS Corporation ASX announcement of 29 June 2011 and Amex Resources Annual Report 2014 (ASX) both list him as a director of Balmoral Gardens Pty Ltd. The National Gallery of Australia Annual Report 2018-19 entry for 'The Hon Richard Alston AO' lists 'Director, Balmoral Gardens Pty Ltd'."
+    }
   },
   {
     "role": "Director",
@@ -58059,13 +58304,20 @@
     "category": "Telecommunications & Network Infrastructure",
     "sources": [
       "https://www.spectator.com.au/2017/06/brown-study-208/",
-      "https://en.wikipedia.org/wiki/Richard_Alston_(politician)"
+      "https://en.wikipedia.org/wiki/Richard_Alston_(politician)",
+      "https://nationalgallery.gov.au/media/dd/documents/annualreport_18-19.3a63ef8.pdf",
+      "https://nationalgallery.gov.au/media/dd/documents/nga_ar_20-21.29b40e7.pdf"
     ],
     "role_evidence": {
       "url": "https://www.spectator.com.au/2017/06/brown-study-208/",
       "quote": "Now we find Richard Alson, a former minister for communications, is a director of China Telecom, a mining company and a finance company."
     },
-    "pollie_slug": "richard-alston"
+    "pollie_slug": "richard-alston",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "National Gallery of Australia annual reports (Commonwealth .gov.au) list Council member 'The Hon Richard Alston AO' (Melbourne and Monash law and MBA degrees) with 'Director, China Telecom (Australian) Pty Ltd' in both 2018-19 and 2020-21. The Spectator column of 17 June 2017 ('a former minister for communications, is a director of China Telecom') and Pearls and Irritations, citing the foreign influence transparency register ('Director China Telecom (Australia) Pty Ltd'), agree. Added both NGA reports."
+    }
   },
   {
     "role": "Patron",
@@ -58078,7 +58330,12 @@
       "url": "https://www.dfat.gov.au/sites/default/files/redr-australia-annual-review-2011-12.pdf",
       "quote": "Patrons The Hon. Richard Alston"
     },
-    "pollie_slug": "richard-alston"
+    "pollie_slug": "richard-alston",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "RedR Australia Annual Review 2011-12 (hosted on dfat.gov.au), Governance section: 'Patrons: The Hon. Richard Alston; M. A. (Tim) Besley AC; A. B. (Bruce) Sinclair AM'. The 'Hon.' title and Wikipedia's statement that he is an ambassador-at-large of RedR Australia confirm this is the former Senator. The PDF was downloaded and checked directly."
+    }
   },
   {
     "role": "President and Festival Director",
@@ -58087,14 +58344,20 @@
     "sources": [
       "https://www.mackayandwhitsundaylife.com/article/a-new-chapter-for-local-stories",
       "https://www.whitsundayswriters.com/?p=3849",
-      "https://www.mackayandwhitsundaylife.com/article/a-creative-region-without-a-cultural-plan"
+      "https://www.mackayandwhitsundaylife.com/article/a-creative-region-without-a-cultural-plan",
+      "https://web.archive.org/web/20251123214141/https://www.852press.com.au/about/"
     ],
     "role_evidence": {
       "url": "https://www.mackayandwhitsundaylife.com/article/a-new-chapter-for-local-stories",
       "quote": "Richard Evans, a Whitsunday author of nine political thrillers will serve as President and Festival Director."
     },
     "start_date": "2025-12",
-    "pollie_slug": "richard-evans"
+    "pollie_slug": "richard-evans",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The festival's own post (whitsundayswriters.com/?p=3849, 11 Dec 2025) and Mackay & Whitsunday Life (10 Dec 2025) both name 'Richard Evans, a Whitsundays author of nine political thrillers' as President and Festival Director. Neither page mentions his political career. The person is identified through other sources: the 852 Press about page says Richard Evans is the Airlie Beach political-thriller author who was the '852nd member of Australia's federal parliament', and the Mackay & Whitsunday Life profile ('I don't do waivers and favours') names the former Liberal MP for Cowan as a Whitsundays Writers Festival convenor. The start date of 2025-12 matches the announcement."
+    }
   },
   {
     "role": "Co-Convenor",
@@ -58109,7 +58372,12 @@
       "quote": "After much excitement and creative bonding, by April 2023, Richard and Julia Evans became the co-convenors of the Whitsundays Writers Festival and a committee comprising Karen, Melinda, Tom, Rachael and Patron Jessica Begun, was formed."
     },
     "start_date": "2023-04",
-    "pollie_slug": "richard-evans"
+    "pollie_slug": "richard-evans",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Mackay & Whitsunday Life profile identifies him as the former 'Federal Member of Parliament for Cowan (WA). Liberal Party'. It lists 'Whitsundays Writers Festival, pro-bono Festival Co-convenor' and says he is 'co-convening the Whitsundays Writers Festival'. The festival's own post (whitsundayswriters.com/?p=3141) says that 'by April 2023, Richard and Julia Evans became the co-convenors', which supports the 2023-04 start date."
+    }
   },
   {
     "role": "Co-Founder",
@@ -58124,7 +58392,12 @@
       "quote": "852 Press was established in 2020 by education specialist Dr Julia Evans and author Richard Evans"
     },
     "start_date": "2020",
-    "pollie_slug": "richard-evans"
+    "pollie_slug": "richard-evans",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The 852 Press about page (archived Nov 2025) says '852 Press was established in 2020 by education specialist Dr Julia Evans and author Richard Evans'. It says the press's name 'honours Richard Evans' service as the 852nd member of Australia's federal parliament', which confirms both the identity and the role. The start date of 2020 matches."
+    }
   },
   {
     "role": "Author",
@@ -58133,14 +58406,20 @@
     "sources": [
       "https://genrefiction.podbean.com/e/former-federal-politician-and-now-full-time-political-thriller-author-richard-evans",
       "https://unseenlibrary.com/tag/impact-press/",
-      "https://www.mackayandwhitsundaylife.com/article/thriller-author-sets-sights-on-airlie"
+      "https://www.mackayandwhitsundaylife.com/article/thriller-author-sets-sights-on-airlie",
+      "https://web.archive.org/web/20251123214141/https://www.852press.com.au/about/"
     ],
     "role_evidence": {
       "url": "https://genrefiction.podbean.com/e/former-federal-politician-and-now-full-time-political-thriller-author-richard-evans",
       "quote": "In this episode, we thought we’d share with you a one-on-one interview Jack Roney had with Former federal politician, and now full time author, Richard Evans."
     },
     "start_date": "2018",
-    "pollie_slug": "richard-evans"
+    "pollie_slug": "richard-evans",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Genre Fiction podcast (Jan 2024) describes him as a 'former federal politician, and now full time author'. It identifies him as the man 'elected into the marginal seat of Cowan in Western Australia in 1993'. Unseen Library says his debut novel Deceit was published on 18 June 2018 and that he 'served two terms as a federal member of parliament in the 1990s'. Mackay & Whitsunday Life (Aug 2023) says the former federal politician 'released his first book, Deceit, in 2018', which supports the 2018 start date. The 852 Press about page also describes the former MP as 'author Richard Evans' of political thrillers."
+    }
   },
   {
     "role": "Managing Partner",
@@ -58154,7 +58433,12 @@
       "url": "https://web.archive.org/web/20150204133959/http://www.malthousegroup.com/our-story/",
       "quote": "Richard is the managing partner of MALThouse and strategically advises clients on growth and prosperity in three vital competencies"
     },
-    "pollie_slug": "richard-evans"
+    "pollie_slug": "richard-evans",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The archived MALThouse 'Our Story' page (Feb 2015) reads: 'Richard D Evans – Richard is the managing partner of MALThouse' and 'Snapshot of Richard Evans, Managing Partner ... After a successful corporate and political career'. It also carries a testimonial from the former Franchise Council of Australia chair about restructuring the FCA with him. The former MP led the FCA from 2002 to 2007, so these details establish his identity. The Mackay & Whitsunday Life profile of the former Cowan MP also lists the 'Malthouse Group' role, though it calls it 'Mentor and Strategic Consultant'. The firm descends from a 1989 agency, but the MALThouse Group managing-partner role is evidenced only in 2015, long after he left parliament. No dates are recorded and none are added."
+    }
   },
   {
     "role": "Council Member",
@@ -58168,7 +58452,12 @@
       "url": "https://web.archive.org/web/20220522170443/https://www.aph.gov.au/~/media/wopapub/senate/joint/commttee/J11379_pdf.ashx",
       "quote": "I have served on the World Franchise Council and the Asia Pacific Franchise Confederation, which allowed me to study other methods in other countries."
     },
-    "pollie_slug": "richard-evans"
+    "pollie_slug": "richard-evans",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "This is the Official Committee Hansard of the Joint Committee on Corporations and Financial Services, 5 Nov 2008, with witness 'EVANS, Mr Richard David, Executive Director, Australian Retailers Association'. He says he is the former CEO of the franchise industry body (the FCA, which he led from 2002 to 2007 after leaving parliament) and that he chaired the 1996 fair trading inquiry, which identifies him as the former MP. He states: 'I have served on the World Franchise Council and the Asia Pacific Franchise Confederation'. The Mackay & Whitsunday Life profile of the former Cowan MP also lists 'World Franchise Council' under his board directorships. The timing fits his post-parliamentary FCA tenure. The live aph.gov.au copy of the PDF returned 403, so the archived copy is kept."
+    }
   },
   {
     "role": "Member, Business and Economics Board",
@@ -58185,7 +58474,12 @@
       "url": "http://web.archive.org/web/20221231230510/https://fbe.unimelb.edu.au/alumni/community/awards/2017-award-recipients",
       "quote": "He was co-Chair of the inaugural Business and Economics Alumni Council and a member of the first Business and Economics Board and Foundation."
     },
-    "pollie_slug": "jim-short"
+    "pollie_slug": "jim-short",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Two University of Melbourne sources confirm this role. The 2017 FBE alumni award page (archived) describes 'The Hon Jim Short (BA/BCom 1961)', a Senator from 1984-97 and a Howard Government minister, as 'a member of the first Business and Economics Board and Foundation'. The archived FBE Board page (Jan 2013) lists 'The Hon Jim Short' among the Board Members. The Governor-General's AD25 AM media notes for 'The Honourable James Robert Short' (Senator for Victoria, 1984-1997) list 'The University of Melbourne: Member, Faculty Board, 2014-2015'. The AMF announcement also names him as 'Board Member of the Faculty of Business and Economics at the University of Melbourne'. No dates were added. The GG's 2014-2015 conflicts with the archived board page, which already lists him in January 2013, so the start date is uncertain. The live fbe.unimelb.edu.au URL returns 403 to automated fetches (likely bot blocking), so it was kept."
+    }
   },
   {
     "role": "Co-Chair, Business and Economics Alumni Council",
@@ -58202,7 +58496,12 @@
       "url": "http://web.archive.org/web/20221231230510/https://fbe.unimelb.edu.au/alumni/community/awards/2017-award-recipients",
       "quote": "He was co-Chair of the inaugural Business and Economics Alumni Council and a member of the first Business and Economics Board and Foundation."
     },
-    "pollie_slug": "jim-short"
+    "pollie_slug": "jim-short",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The archived FBE Alumni Council page (June 2012) lists 'Members of the inaugural Alumni Council — Co-Chairs: Mr Chris Leptos AM ... The Honourable Jim Short (BCom/BA 1961)'. The 2017 FBE award page for the same person (Senator 1984-97) says he 'was co-Chair of the inaugural Business and Economics Alumni Council'. The GG AD25 AM notes for James Robert Short, Senator for Victoria 1984-1997, list 'Founding Co-Chair, Alumni Committee, Faculty of Business and Economics' under The University of Melbourne. The council was established in 2010, well after he left the Senate in 1997."
+    }
   },
   {
     "role": "Member, Business and Economics Faculty Advisory Board",
@@ -58217,7 +58516,12 @@
     },
     "start_date": "2006",
     "end_date": "2009",
-    "pollie_slug": "jim-short"
+    "pollie_slug": "jim-short",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's AD25 Order of Australia (AM) media notes for 'The Honourable James Robert Short', whose entry includes 'Senator for Victoria, 1984-1997' and 'Minister, Assistant Treasurer, 1996', list under Monash University: 'Member, Business and Economics Faculty Advisory Board 2006-2009.' This is an official gg.gov.au source. The dates are after he left parliament in 1997 and match the record."
+    }
   },
   {
     "role": "Honorary Fellow",
@@ -58232,7 +58536,12 @@
     },
     "start_date": "2007",
     "end_date": "2009",
-    "pollie_slug": "jim-short"
+    "pollie_slug": "jim-short",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's AD25 AM media notes for 'The Honourable James Robert Short' (Senator for Victoria, 1984-1997) list under Monash University: 'Honorary Fellow 2007-2009.' This is an official gg.gov.au source. The dates are after he left parliament and match the record."
+    }
   },
   {
     "role": "Chair, Advisory Board",
@@ -58241,13 +58550,19 @@
     "sources": [
       "http://web.archive.org/web/20190726125048/http://www.amf.net.au:80/entry/the-honourable-james-jim-short-joins-the-amf-board",
       "http://web.archive.org/web/20221231230510/https://fbe.unimelb.edu.au/alumni/community/awards/2017-award-recipients",
-      "https://fbe.unimelb.edu.au/alumni/community/awards/2017-award-recipients"
+      "https://fbe.unimelb.edu.au/alumni/community/awards/2017-award-recipients",
+      "https://www.gg.gov.au/sites/default/files/2025-01/AD25%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM.pdf"
     ],
     "role_evidence": {
       "url": "http://web.archive.org/web/20190726125048/http://www.amf.net.au:80/entry/the-honourable-james-jim-short-joins-the-amf-board",
       "quote": "On returning to Australia he undertook various roles including Australia’s Special Envoy for Cyprus; President and Executive Director of the Victorian Division of the Australia China Business Council; Chairman of the economic consultancy ACIL Tasman; Board Member of the Faculty of Business and Economics at the University of Melbourne and Co-Chair of its Alumni Council; and Council Member and Chairman of the Advisory Board of the Australian Institute of International Affairs (Vic)."
     },
-    "pollie_slug": "jim-short"
+    "pollie_slug": "jim-short",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The University of Melbourne FBE 2017 award page (.edu.au) for 'The Hon Jim Short', identified as Senator 1984-97 and a Howard Government minister, says that 'From 2000 Jim served as ... Council Member and Advisory Board Chair of the Australian Institute of International Affairs (Vic)'. The AMF board announcement for the Hon. James (Jim) Short, which describes his service as Assistant Treasurer and Deputy Leader of the Opposition in the Senate, says that after Parliament he was 'Council Member and Chairman of the Advisory Board of the Australian Institute of International Affairs (Vic)'. The GG AD25 AM notes corroborate his involvement with the organisation ('Council Member, Australian Institute of International Affairs, Victoria, 2008-2013') but do not mention the advisory board chair, so the GG notes were added as a supporting source. A web search of internationalaffairs.org.au and AIIA Victoria annual reports found no page from the AIIA itself listing the advisory board chair."
+    }
   },
   {
     "role": "Adjunct Professor of Practice",
@@ -58262,7 +58577,12 @@
       "quote": "The Honourable Ken Wyatt AM JP, who served as the Member for Hasluck in Federal Parliament from 2010 to 2022, has been appointed an Adjunct Professor of Practice at UWA PPI for three years."
     },
     "start_date": "2026",
-    "pollie_slug": "ken-wyatt"
+    "pollie_slug": "ken-wyatt",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "UWA news article (uwa.edu.au, 19 May 2026) names 'The Honourable Ken Wyatt AM JP, who served as the Member for Hasluck in Federal Parliament from 2010 to 2022' and says he 'has been appointed an Adjunct Professor of Practice at UWA PPI for three years.' This establishes both identity and role, and the date falls after he left parliament in 2022."
+    }
   },
   {
     "role": "Chair",
@@ -58271,14 +58591,20 @@
     "sources": [
       "https://nit.com.au/16-11-2026/27552/ken-wyatt-to-serve-as-first-indigenous-governor-of-western-australia",
       "https://nit.com.au/16-09-2025/20286/ken-wyatt-to-lead-gather-foundation-board",
-      "https://nit.com.au/22-09-2026/26597/indigenous-business-integrity-register-closes"
+      "https://nit.com.au/22-09-2026/26597/indigenous-business-integrity-register-closes",
+      "https://abr.business.gov.au/ABN/View?id=70639865795"
     ],
     "role_evidence": {
       "url": "https://nit.com.au/16-11-2026/27552/ken-wyatt-to-serve-as-first-indigenous-governor-of-western-australia",
       "quote": "He currently serves as chair of the International Advisory Board of the UWA Public Policy Institute as well as chair of the non-for-profit Emu Nest Foundation, and is on the board of directors of mental health charity Beyond Blue."
     },
     "start_date": "2025-09",
-    "pollie_slug": "ken-wyatt"
+    "pollie_slug": "ken-wyatt",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "National Indigenous Times (16 Nov 2026, on his appointment as WA Governor) says he 'currently serves as ... chair of the non-for-profit Emu Nest Foundation'. NIT (16 Sep 2025, 'Ken Wyatt to lead Gather Foundation board') says the former Minister for Indigenous Australians has joined the board of the restructured Gather Foundation and 'will lead a board', which supports the 2025-09 start. The Australian Business Register entry for Emu Nest Foundation Pty Ltd (ABN 70 639 865 795) lists 'Gather Foundation' as a name registered to the same entity, which links the two names in the record (the ABR page returned 403 to direct fetch, so this rests on a search-result summary of it). NIT (22 Sep 2026) also names Wyatt as a director of Emu Nest Foundation alongside Gather founder Gerry Matera."
+    }
   },
   {
     "role": "Member",
@@ -58294,7 +58620,12 @@
       "quote": "Mr Wyatt has been a member of the Referendum Working Group and started co-design process in the early stages of developing an Indigenous Voice to government in 2019."
     },
     "start_date": "2022-09-09",
-    "pollie_slug": "ken-wyatt"
+    "pollie_slug": "ken-wyatt",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The PM&C appointments and vacancies attachment (Oct 2022, pmc.gov.au) lists under Referendum Working Group: 'Ken Wyatt AM, Member, 09/09/2022 - 31/12/2024'. The Attorney-General's media release of 29 Sep 2022 (ministers.pmc.gov.au) lists 'The Hon Ken Wyatt AM, Former Minister for Indigenous Australians' as a Referendum Working Group member. These confirm identity and role, and the start date of 2022-09-09 matches the PM&C record. No end date is added: 31/12/2024 is the scheduled end of the term, and no source confirms when he actually left the group. The Canberra Times source returned 403 to automated fetch but is not dead, so it is kept."
+    }
   },
   {
     "role": "Member, Independent Panel on the Phase Out of Live Sheep Exports by Sea",
@@ -58339,7 +58670,12 @@
       "url": "https://independentaustralia.net/politics/politics-display/kerryn-phelps-why-independents-are-the-teal-deal,16277",
       "quote": "Professor Kerryn Phelps AM is an IA columnist, the former Member for Wentworth, advisory board member and conjoint professor at NICM Health Research Institute, a Climate 200 advisory panel member, a member of OzSAGE and a former Sydney Deputy Lord Mayor."
     },
-    "pollie_slug": "kerryn-phelps"
+    "pollie_slug": "kerryn-phelps",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The source is Independent Australia's own site, so it is the organisation's own record of the role. Phelps's author bio on 'Why Independents are the teal deal' (20 April 2022) reads: 'Professor Kerryn Phelps AM is an IA columnist, the former Member for Wentworth...'. The 24 May 2022 livestream article describes her as a 'general practitioner, IA columnist and former Member for Wentworth'. She has further bylined IA opinion pieces, e.g. 'Coalition threatened by Independent movement' (article 15799). Both sources name the former Wentworth MP, and the dates (2022) fall after she left parliament in May 2019."
+    }
   },
   {
     "role": "Adjunct Professor",
@@ -58352,7 +58688,12 @@
       "url": "https://www.scu.edu.au/media/scu-dep/research/research-centres/naturopathic-medicine/documents/National-Centre-for-Naturopathic-Medicine-Impact-Statement.pdf",
       "quote": "Professor Kerryn Phelps AM NCNM Adjunct Professor, past president of Australian Medical Association, past president Australasian Integrative Medicine Association"
     },
-    "pollie_slug": "kerryn-phelps"
+    "pollie_slug": "kerryn-phelps",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Southern Cross University's own National Centre for Naturopathic Medicine Impact Statement (an SCU PDF created September 2025) lists 'Professor Kerryn Phelps AM NCNM Adjunct Professor, past president of Australian Medical Association, past president Australasian Integrative Medicine Association'. The AMA presidency identifies her as the former Wentworth MP. The document is from 2025, so the appointment is current and post-parliamentary."
+    }
   },
   {
     "role": "Patron",
