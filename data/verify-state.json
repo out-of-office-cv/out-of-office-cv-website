@@ -7907,12 +7907,12 @@
     "attempts": 1
   },
   "daryl-melham|Campaign Director|Australian Labor Party Banks Federal Electorate Council|null": {
-    "last_examined_at": "2026-12-12T15:09:41.954Z",
-    "attempts": 2
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 3
   },
   "shayne-murphy|Chief Executive Officer|Enerbi|null": {
-    "last_examined_at": "2026-12-12T15:09:41.954Z",
-    "attempts": 2
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 3
   },
   "graham-perrett|Chair|Vision 2020 Australia|null": {
     "last_examined_at": "2026-12-06T15:12:16.139Z",
@@ -7959,8 +7959,8 @@
     "attempts": 1
   },
   "steven-dargavel|State Industrial Officer|Australian Manufacturing Workers' Union Victorian Branch|null": {
-    "last_examined_at": "2026-12-10T15:31:31.338Z",
-    "attempts": 1
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 2
   },
   "zed-seselja|Director|Group Colleges Australia|null": {
     "last_examined_at": "2026-12-10T15:31:31.338Z",
@@ -8508,6 +8508,166 @@
   },
   "kerryn-phelps|Adjunct Professor|National Centre for Naturopathic Medicine, Southern Cross University|null": {
     "last_examined_at": "2026-12-18T15:21:24.000Z",
+    "attempts": 1
+  },
+  "julia-gillard|Member of International Advisory Board|Hakluyt|2026-10-19": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "julia-gillard|Chair of Judges, Women's Prize for Fiction|Women's Prize Trust|2025-10": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "julia-gillard|Director|Beyond Blue|2014-12": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "julia-gillard|Commissioner|International Commission on Financing Global Education Opportunity|2015-07": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "julia-gillard|Visiting Professor|King's College London|2016": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "julia-gillard|Chancellor|Dūcere|2015-02": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "julia-gillard|Member of Board of Governors|Committee for Economic Development of Australia|null": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "julia-gillard|Chair|Global Institute for Women's Leadership, Australian National University|null": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "julia-gillard|Host, A Podcast of One's Own|Global Institute for Women's Leadership|null": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "julia-gillard|Host, A Podcast of One's Own|Global Institute for Women's Leadership|2019-06": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "julia-gillard|Patron, Leadership Academy|General Sir John Monash Foundation|null": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "wayne-swan|Director|Australian Institute of Superannuation Trustees|2022-04-01": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "wayne-swan|Non-Executive Director|Diatreme Resources|2026-06-17": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "wayne-swan|Director|Industry Super Australia|null": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "wayne-swan|Shareholder Advisory Board Member|IFM Investors|null": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "wayne-swan|Defence Advisory Board Member|Downer Group|null": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "brendan-nelson|Chair|Boeing Australia Holdings|2020-02-11": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "brendan-nelson|Director|United States Studies Centre|2020-06-18": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "brendan-nelson|Council Member|Australian Strategic Policy Institute|2020-06": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "brendan-nelson|Patron|Lifeline Canberra|null": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "mark-latham|Regular Panellist, The Verdict|Nine Network|2015-10": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "mark-latham|Host of Mark Latham's Outsiders|Rebel Media|2017": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "mark-latham|Chair of the Education Committee (Portfolio Committee No. 3)|Parliament of New South Wales|null": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "mark-latham|Chair of the Education Committee (Portfolio Committee No. 3)|Parliament of New South Wales|2019": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "laurence-neal|Federal Council Member|National Party of Australia|1982": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "laurence-neal|Anglican Deacon|Anglican Diocese of Riverina|null": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "paul-keating|Patron|John Curtin Prime Ministerial Library|2009-07": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "paul-keating|Co-Lead, Macquarie Street East Precinct Review|New South Wales Government|2018-11": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "warren-snowdon|Member, Independent Panel on the Phase Out of Live Sheep Exports by Sea|Department of Agriculture, Fisheries and Forestry|2023-03": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "warren-snowdon|Advisory Board Member|Indigenous Eye Health Unit, University of Melbourne|2022": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "brett-mason|Council Member|National Library of Australia|2024": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "graham-harris|Senior Officer, Naval Intelligence Division (Victoria)|Royal Australian Naval Reserve|1986-01": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "jim-turnour|Consultant|Jim Turnour Consulting|2019": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "kay-hull|Patron|Committee for Wagga|null": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "kerry-sibraa|Director|Jackson Wells|2001": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "michael-macklin|Member|Land Tribunal (Queensland)|1998": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "nick-bolkus|Chair|Envirogreen|null": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "peter-slipper|Associate|Brisbane Chambers|null": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "philip-cleary|President|Coburg Football Club|2003": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
+    "attempts": 1
+  },
+  "terri-butler|Policy and Advisory Consultant|Self-employed|2022": {
+    "last_examined_at": "2026-12-19T15:21:39.925Z",
     "attempts": 1
   }
 }
