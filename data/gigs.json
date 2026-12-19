@@ -55510,9 +55510,15 @@
     "category": "Energy (Renewables & Traditional)",
     "sources": [
       "https://www.go4worldbusiness.com/member/view/1345821/enerbi-pty-ltd.html",
-      "https://www.enerbi.com.au/about-us"
+      "https://www.enerbi.com.au/about-us",
+      "https://web.archive.org/web/20150706215821/http://www.biofuelsdigest.com/bdigest/2015/03/12/4-minutes-with-shayne-murphy-chairman-ceo-enerbi-pty/"
     ],
-    "pollie_slug": "shayne-murphy"
+    "pollie_slug": "shayne-murphy",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by a Biofuels Digest interview of 12 March 2015 (read via web.archive.org; the original URL now returns 404), titled '4 minutes with... Shayne Murphy, Chairman / CEO, Enerbi Pty'. In it he describes his role at the company as strategic development and says he was 'born in the west coast mining town of Queenstown Tasmania', which matches the former senator's APH biography (born 8.1.1952, Queenstown). Enerbi's own About page independently confirms identity: 'Shayne's background in the Tasmanian forestry industry led him to serve in the Australian Federal Senate for 11 years.' The go4WorldBusiness listing (Enerbi, Launceston, listed since August 2015) gives his designation as CEO. The role is well after he left the Senate on 30 June 2005. Caveat: the live About page gives him no title, and its March 2019 archived copy lists him as 'Chairman', so the CEO title is confirmed for 2015 but may not be current. No start or end date was found."
+    }
   },
   {
     "role": "Ophthalmologist",
@@ -55539,7 +55545,12 @@
     "sources": [
       "https://web.archive.org/web/20240217120337/https://rwc.org.au/wp-content/uploads/2023/09/AnnualReport2023_Web.pdf"
     ],
-    "pollie_slug": "daryl-melham"
+    "pollie_slug": "daryl-melham",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the cited Revesby Workers' Club 2023 annual report (read from the archived PDF). Note 16 'Related Parties' in the financial statements for the year ended 30 June 2023 discloses political donations, with the prior-year comparison: '(2022: $20,000 to the Banks FEC of which President Daryl Melham AM was campaign director)'. The directors' report in the same document identifies him as 'Formerly Federal Member of Parliament for the Seat of Banks (for 23 years)', so this is not a namesake. The disclosure relates to the 2022 financial year, well after he left parliament in September 2013. 'FEC' is read as Federal Electorate Council; the report does not expand it, though a search summary of his APH biography has him as president of the Banks Federal Electorate Council 1987-1990. The report gives no start or end date for the role, so none has been added. Web searches found no second source for the campaign director role. The live rwc.org.au copy of the PDF returned a 404, so the archived link should be kept."
+    }
   },
   {
     "role": "Founding Member",
@@ -55747,7 +55758,9 @@
     "organisation": "Australian Manufacturing Workers' Union Victorian Branch",
     "category": "Politics, Campaigning & Party Operations",
     "sources": [
-      "https://www.greenleft.org.au/2002/512/news/amwu-court-decision-fails-resolve-dispute"
+      "https://www.greenleft.org.au/2002/512/news/amwu-court-decision-fails-resolve-dispute",
+      "https://www.greenleft.org.au/2002/514/news/truce-victorian-amwu",
+      "https://www.crikey.com.au/2020/07/09/melbourne-security-guard-covid-breach/"
     ],
     "role_evidence": {
       "url": "https://www.greenleft.org.au/2002/512/news/amwu-court-decision-fails-resolve-dispute",
@@ -57424,18 +57437,32 @@
       "url": "https://brisbanechambers.com/associates/",
       "quote": "The Honourable Peter Slipper is currently an Associate at BrisbaneChambers."
     },
-    "pollie_slug": "peter-slipper"
+    "pollie_slug": "peter-slipper",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the organisation's own page, https://brisbanechambers.com/associates/, which states on the live page: \"The Honourable Peter Slipper is currently an Associate at BrisbaneChambers.\" It defines an Associate as a qualified barrister granted permission to join the chambers. Identity is certain: the same bio describes him as the former Member for Fisher, and Speaker and Deputy Speaker of the House of Representatives. The Tasmanian Bar profile supports this, listing Brisbane Chambers as his Queensland chambers address, though it does not use the title Associate. Dates are plausible: the Brisbane Chambers page was published in March 2020 and last modified in December 2024 (page metadata), and the bio refers to him starting practice in Tasmania in 2017, all after he left parliament in 2013. Neither page gives a start date for the Associate role, so none was added."
+    }
   },
   {
     "role": "Chair",
     "organisation": "Envirogreen",
     "category": "Agriculture, Forestry & Fisheries",
-    "sources": ["https://michaelwest.com.au/nick-bolkus/"],
+    "sources": [
+      "https://michaelwest.com.au/nick-bolkus/",
+      "https://announcements.asx.com.au/asxpdf/20190927/pdf/448yjr0z0wx65z.pdf",
+      "https://www.aspecthuntley.com.au/asxdata/20181030/pdf/02041323.pdf"
+    ],
     "role_evidence": {
       "url": "https://michaelwest.com.au/nick-bolkus/",
       "quote": "Chairman of Directors, Nuturf Australia P/L & Envirogreen P/L"
     },
-    "pollie_slug": "nick-bolkus"
+    "pollie_slug": "nick-bolkus",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by Wiseway Group Limited's ASX-lodged 2019 annual report (Directors' Report): 'The Hon. Nick Bolkus: Former Australian Senator. Currently independent non-executive director of AustChina Holdings Limited, Chair of Nuturf Australia Pty Ltd and Envirogreen Pty Ltd, and director of 12 companies privately owned by Cheung Kong Corporation'. Wiseway's October 2018 IPO prospectus says the same and describes his former ministerial and Senate career and his Bespoke Approach partnership, so identity is clear. He was described as current chair in 2018-19, well after leaving the Senate on 30 June 2005. The cited Michael West page also lists 'Chairman of Directors, Nuturf Australia P/L & Envirogreen P/L', undated and without a specific citation. No source read gives a start or end date, so none is added. ABN Lookup shows an Envirogreen Pty Limited (ABN 22 069 900 456) renamed Amgrow Pty Limited in 2009 and later registering the business name Nuturf; it does not name directors. The Geoffrey Bryant cleaning-products business 'Envirogreen Australia', which Wikipedia cites for this role, does not mention Bolkus on its archived home page and appears to be unrelated."
+    }
   },
   {
     "role": "Assistant Executive Secretary",
@@ -58089,13 +58116,19 @@
     "category": "Nonprofit, NGO and Charity",
     "sources": [
       "https://committee4wagga.com.au/news/2021/7/1/congratulations-kay-hull-oa-and-brigadier-mick-garraway-am-csc",
-      "https://committee4wagga.com.au/s/Committee_for_Wagga_Annual_Report_2022-23_FINAL.pdf"
+      "https://committee4wagga.com.au/s/Committee_for_Wagga_Annual_Report_2022-23_FINAL.pdf",
+      "https://committee4wagga.com.au/news/2022/11/15/y33rwm2vk3gqabhslbcm859xdg11wp"
     ],
     "role_evidence": {
       "url": "https://committee4wagga.com.au/news/2021/7/1/congratulations-kay-hull-oa-and-brigadier-mick-garraway-am-csc",
       "quote": "Kay Hull AO, Committee for Wagga patron and former Member for the Riverina, was appointment as an Officer of the Order of Australia (AO) in the Queen’s Birthday honours list for distinguished service to rural and regional communities through health, skills development, and agricultural organisations."
     },
-    "pollie_slug": "kay-hull"
+    "pollie_slug": "kay-hull",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the organisation's own pages. Committee for Wagga news post (1 July 2021): \"Kay Hull AO, Committee for Wagga patron and former Member for the Riverina\", which establishes both identity and role. The 2022-23 annual report refers to \"Committee 4 Wagga's patron Kay Hull AO\" and \"former Member for Riverina and current C4W patron Kay Hull AO\". A November 2022 news post on the same site also calls her current patron. All are well after she left parliament in July 2010. No start or end date found; the latest source confirming the role is the 2022-23 annual report."
+    }
   },
   {
     "role": "Chair",
@@ -58633,7 +58666,8 @@
     "category": "Government, Public Administration & Civil Service",
     "sources": [
       "https://www.awm.gov.au/about/our-people/council",
-      "https://minister.agriculture.gov.au/watt/media-releases/panel-underway-live-sheep-export-phase-out"
+      "https://minister.agriculture.gov.au/watt/media-releases/panel-underway-live-sheep-export-phase-out",
+      "https://www.agriculture.gov.au/sites/default/files/documents/independent-panel-report-phase-out-live-sheep-exports-by-sea.docx"
     ],
     "role_evidence": {
       "url": "https://www.awm.gov.au/about/our-people/council",
@@ -58641,7 +58675,12 @@
     },
     "start_date": "2023-03",
     "end_date": "2023-12",
-    "pollie_slug": "warren-snowdon"
+    "pollie_slug": "warren-snowdon",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Minister Watt's media release of 3 March 2023 says the independent panel on phasing out live sheep exports by sea 'also includes ... former Federal Minister the Hon Warren Snowdon'. The panel's own report, published by the department and dated 25 October 2023, lists him as a co-author and panel member. The Australian War Memorial council bio says he was a member of the four-person panel 'From March to December 2023', which supports the recorded dates. The report was due to the minister by 25 October 2023, but the December end date is kept because the bio states it explicitly."
+    }
   },
   {
     "role": "Advisory Board Member",
@@ -58656,7 +58695,12 @@
       "quote": "Since 2022, he has served as a member of the Advisory Board of the Indigenous Eye Health Unit at the University of Melbourne."
     },
     "start_date": "2022",
-    "pollie_slug": "warren-snowdon"
+    "pollie_slug": "warren-snowdon",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Minister Burke's media release of 14 February 2025 identifies him as the former Member for Lingiari and says 'Since 2022, he has served as a member of the Advisory Board of the Indigenous Eye Health Unit at the University of Melbourne.' The cited archived University of Melbourne page also lists Warren Snowdon among the advisory board members. The sources give only the year 2022, not a month; he left parliament in April 2022. The role has probably ended: search results for the unit's 'About' page say the board was retired in 2025. The live page blocked access (403) and the archived copy I could read (June 2025) does not mention a retirement, so no end date has been added."
+    }
   },
   {
     "role": "Columnist",
@@ -58709,7 +58753,12 @@
     },
     "start_date": "2009-07",
     "end_date": "2014-06",
-    "pollie_slug": "paul-keating"
+    "pollie_slug": "paul-keating",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The JCPML patron page (jcpml.curtin.edu.au) states \"In July 2009, Paul Keating, former Prime Minister of Australia\" became Patron of the library, and \"The Hon. Paul Keating resigned as JCPML patron in June 2014.\" Curtin University's media release of 23 February 2015 corroborates this: \"Ms Gillard follows in the footsteps of Paul Keating (2009 – 2014) and Foundation Patron Gough Whitlam (1998 – 2008).\" The recorded dates match."
+    }
   },
   {
     "role": "Co-Lead, Macquarie Street East Precinct Review",
@@ -58727,7 +58776,12 @@
     },
     "start_date": "2018-11",
     "end_date": "2021",
-    "pollie_slug": "paul-keating"
+    "pollie_slug": "paul-keating",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The NSW Government's precinct page describes the Macquarie Street East Precinct review as \"led by former prime minister Paul Keating\" and Lucy Turnbull. The Property Tribune (10 February 2021) says the review was commissioned by the state government in 2018 and led by the two. An AAP report in the Canberra Times (4 February 2021) says the Treasurer ordered the review, \"conducted by former prime minister Paul Keating and former Sydney lord mayor Lucy Turnbull\", with the report \"released on Thursday\". The November 2018 start rests on the apartments.com.au article dated 25 November 2018, which announces that the pair will work on the review. An undated-in-text copy on urban.com.au appeared in search results with a December 2020 date, but the article expects an initial report by mid-2019, which fits 2018. The 2021 end date matches the report's release."
+    }
   },
   {
     "role": "Chair",
@@ -58743,7 +58797,12 @@
     },
     "pollie_slug": "brendan-nelson",
     "start_date": "2020-02-11",
-    "end_date": "2022-12-20"
+    "end_date": "2022-12-20",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Defence Connect (20 Jan 2020) says: \"Effective 11 February, Dr Nelson will become chairman of the board for Boeing Australia Holdings\", and identifies him as the former Liberal leader and defence minister. ASPI's 2019-20 and 2021-22 annual reports also describe him as \"chairman of the board for Boeing Australia Holdings\". Boeing's 4 Dec 2022 release says Maria Fernandez succeeds him as regional president effective 20 Dec 2022 and will be \"board chair of Boeing Australia Holdings\". That supports both recorded dates, though the release does not give a separate date for the chair handover."
+    }
   },
   {
     "role": "Director",
@@ -58759,7 +58818,12 @@
     },
     "pollie_slug": "brendan-nelson",
     "start_date": "2020-06-18",
-    "end_date": "2023-05"
+    "end_date": "2023-05",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The United States Studies Centre's release of 18 June 2020 announces \"the appointment of Jane Allen, Brendan Nelson AO, and Ian Saines to its board\", and its biography identifies him as the former federal MP and minister. The Centre's release of 18 May 2023 thanks \"outgoing board members John Olsen AO, Heather Smith PSM, and Brendan Nelson AO\". Both recorded dates are supported."
+    }
   },
   {
     "role": "Council Member",
@@ -58768,7 +58832,8 @@
     "sources": [
       "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-12/ASPI%20Annual%20Report%202021-2022.pdf?VersionId=ey5w_.c8_Ogr8fiLoakr3RCP1dYO1AIh",
       "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2020-11/ASPI%20Annual%20Report.%2019-20.pdf?o3dpkV1i4_Fh0z1vDt3m9PYebtvrc6MS=",
-      "https://www.innovationaus.com/new-aspi-boss-was-a-coalition-govt-captains-call/"
+      "https://www.innovationaus.com/new-aspi-boss-was-a-coalition-govt-captains-call/",
+      "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2024-01/ASPI%20Annual%20Report%202022-2023.pdf"
     ],
     "role_evidence": {
       "url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-12/ASPI%20Annual%20Report%202021-2022.pdf?VersionId=ey5w_.c8_Ogr8fiLoakr3RCP1dYO1AIh",
@@ -58776,7 +58841,12 @@
     },
     "pollie_slug": "brendan-nelson",
     "start_date": "2020-06",
-    "end_date": "2022"
+    "end_date": "2022",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ASPI's 2021-22 annual report lists him as a Council member, with a biography covering his time as Liberal leader and defence minister, and says \"Dr Nelson was appointed to the ASPI Council in June 2020\". The 2019-20 report also records the appointment. ASPI's 2022-23 report (added) lists him among directors who completed their terms that year, with August 2022 the last meeting he attended. Its key management personnel table gives \"Part-year: term completed 23 September 2023\", which falls outside the reporting year and appears to be a typo for 2022, as the 2021-22 report already thanks him for his time on the Council. The end date is left as 2022."
+    }
   },
   {
     "role": "Patron",
@@ -58791,7 +58861,12 @@
       "url": "https://region.com.au/lifeline-thanks-canberra-bosses-for-65000-in-bail-money/250857/",
       "quote": "Lifeline patron Dr Nelson said he was involved with Lifeline Canberra because it was all about helping people."
     },
-    "pollie_slug": "brendan-nelson"
+    "pollie_slug": "brendan-nelson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Region Canberra (18 June 2018) refers to \"Lifeline patron and Director of the Australian War Memorial, Dr Brendan Nelson\" and says he was involved with Lifeline Canberra \"because it was all about helping people\". The University of South Australia's honorary degree citation (23 April 2019) covers his parliamentary career and lists him as \"Patron of Lifeline ACT\". Canberra Daily (9 May 2024) calls him Lifeline Canberra's \"first and last patron\" before Daniel Keighran VC. No exact start or end date was found. Canberra Daily says the organisation had been without a patron for three years, which suggests he finished around 2021, but that is too imprecise to record."
+    }
   },
   {
     "role": "Council Member",
@@ -58805,32 +58880,53 @@
       "quote": "Dr Brett Mason has also been reappointed as a member of the council, where he has served since 2018,"
     },
     "pollie_slug": "brett-mason",
-    "start_date": "2024"
+    "start_date": "2024",
+    "verification": {
+      "decision": "rejected",
+      "by": "claude",
+      "note": "Right person, but there was no separate Council Member role from 2024: this is the tail end of his term as Chair, already recorded as the verified gig 'Chair, Council of the National Library of Australia'. The cited Region article (21 Aug 2024) does say he was 'reappointed as a member of the council, where he has served since 2018', but adds that he 'will continue as chair until Professor Behrendt's term begins'. The Minister's release of 15 Aug 2024 says the same and identifies him as a Senator for Queensland 1999-2015 (https://minister.infrastructure.gov.au/burke/media-release/appointments-national-library-australia-council). The Library's 2024-25 annual report settles it (https://www.library.gov.au/sites/default/files/documents/2025-11/nla-annual-report-2024-25.pdf, Table A.1, pp. 116-117). It lists him as 'Outgoing Chair' and 'Former senator for Queensland', with a second 3-year term from 9 August 2021 'extended for 3 months commencing 9 August 2024' and a cessation date of 8 November 2024. The report also says he 'ended his term as Chair on 8 November 2024', so he left the Council the day his time as Chair ended and never sat as an ordinary member afterwards. He is absent from the Library's current Council page. Rejected as a duplicate and mischaracterisation, not a namesake or a fabricated appointment. Separate issue: the existing Chair gig has end_date 2024-11-30, which the annual report contradicts; it should be 2024-11-08."
+    }
   },
   {
     "role": "Senior Officer, Naval Intelligence Division (Victoria)",
     "organisation": "Royal Australian Naval Reserve",
     "category": "Defence & Military and Security",
-    "sources": ["https://navyleague.org.au/a-change-at-the-helm-of-the-navy-league/"],
+    "sources": [
+      "https://navyleague.org.au/a-change-at-the-helm-of-the-navy-league/",
+      "https://navyleague.org.au/commander-graham-harris-rfd-ranr/"
+    ],
     "role_evidence": {
       "url": "https://navyleague.org.au/a-change-at-the-helm-of-the-navy-league/",
       "quote": "LCDR Harris was awarded the Reserve Force Decoration in 1985, was promoted to Commander in June 1985 and became Senior Officer NID Victoria in January 1986."
     },
     "pollie_slug": "graham-harris",
-    "start_date": "1986-01"
+    "start_date": "1986-01",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the cited Navy League of Australia page, read directly. It identifies him as the same person: a barrister 'with a break from 1980 to 1983 when he entered Federal Parliament as the member for the Victorian seat of Chisholm'. It also establishes the role: he joined the 'RANR Intelligence Division (NID)', 'was promoted to Commander in June 1985 and became Senior Officer NID Victoria in January 1986'. The start date matches and falls after he left parliament in March 1983. Added the Navy League obituary as a supporting source: it confirms he was Member for Chisholm, a Commander in the Royal Australian Naval Reserve and later Director of Naval Intelligence (Reserves), but does not mention the Victorian post. No end date added: the cited page says he was appointed to the new national Senior Officer NID position created in 1989, but does not say when the Victorian role ended."
+    }
   },
   {
     "role": "Consultant",
     "organisation": "Jim Turnour Consulting",
     "category": "Professional Services & Management Consulting",
-    "sources": ["https://theconversation.com/profiles/jim-turnour-100855"],
+    "sources": [
+      "https://theconversation.com/profiles/jim-turnour-100855",
+      "https://abr.business.gov.au/AbnHistory/View?id=13847099892"
+    ],
     "role_evidence": {
       "url": "https://theconversation.com/profiles/jim-turnour-100855",
       "quote": "2019–2021 Self employed , Jim Turnour Consulting"
     },
     "pollie_slug": "jim-turnour",
     "start_date": "2019",
-    "end_date": "2021"
+    "end_date": "2021",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Conversation profile (live page checked) identifies him as the former Labor MP for Leichhardt 2007-2010 and lists \"2019–2021 Self employed , Jim Turnour Consulting\", between his Jabalbina Yalanji CEO role (2014-2019) and his Wuthathi general manager role (2021-2023). The entry is self-reported and doesn't use the word \"consultant\", which is inferred from the business name. The Australian Business Register supports it: James Pearce Turnour (his full name per Wikipedia), individual/sole trader, trading name \"Jim Turnour\", main location postcode 4870 Qld, ABN active 1 Jun 2011 to 30 Apr 2024. The register doesn't describe the type of work. No independent news or client page naming the consultancy was found. His JCU portfolio doesn't mention it. A search summary of his LinkedIn profile gave \"Principal, Jim Turnour Consulting, 2019 - Dec 2024\", but LinkedIn blocked access, so the end date is left at 2021 as The Conversation states."
+    }
   },
   {
     "role": "Member of International Advisory Board",
@@ -58845,7 +58941,12 @@
       "quote": "Hakluyt, the global strategic advisory firm for businesses and investors, is delighted to announce the appointment of The Honourable Julia Gillard AC, former prime minister of Australia and current chair of Wellcome, to its international advisory board."
     },
     "pollie_slug": "julia-gillard",
-    "start_date": "2026-10-19"
+    "start_date": "2026-10-19",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Hakluyt's press release on PR Newswire (London, 19 October 2026) announces 'the appointment of The Honourable Julia Gillard AC, former prime minister of Australia and current chair of Wellcome, to its international advisory board', and says 'This appointment is effective immediately', which matches the recorded start date. The Thailand Business News page is a syndicated copy of the same release."
+    }
   },
   {
     "role": "Chair of Judges, Women's Prize for Fiction",
@@ -58853,7 +58954,8 @@
     "category": "Arts, Culture & Sport",
     "sources": [
       "https://www.booksandpublishing.com.au/articles/2025/10/09/316503/gillard-to-judge-womens-prize-for-fiction/",
-      "https://www.juliagillard.com.au/julia-gillard/current-work"
+      "https://www.juliagillard.com.au/julia-gillard/current-work",
+      "https://womensprize.com/announcing-the-2026-winners-of-the-womens-prizes/"
     ],
     "role_evidence": {
       "url": "https://www.booksandpublishing.com.au/articles/2025/10/09/316503/gillard-to-judge-womens-prize-for-fiction/",
@@ -58861,7 +58963,12 @@
     },
     "pollie_slug": "julia-gillard",
     "start_date": "2025-10",
-    "end_date": "2026-06"
+    "end_date": "2026-06",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Books+Publishing (9 October 2025) reports the Women's Prize Trust announced that 'former prime minister of Australia Julia Gillard will chair the 2026 Women's Prize for Fiction judging panel'. The Trust's own winners page credits 'Julia Gillard, Chair of Judges for the 2026 Women's Prize for Fiction' and says the winners were announced on 11 June, supporting the June 2026 end date. The Trust's judges page now lists Merve Emre as chair for 2027."
+    }
   },
   {
     "role": "Director",
@@ -58869,7 +58976,8 @@
     "category": "Health, Medical & Aged Care",
     "sources": [
       "https://www.indaily.com.au/news/2014/12/18/gillard-joins-beyondblue",
-      "https://www.sbs.com.au/news/article/former-pm-gillard-joins-beyondblue-board/su0c1csq6"
+      "https://www.sbs.com.au/news/article/former-pm-gillard-joins-beyondblue-board/su0c1csq6",
+      "https://www.sbs.com.au/news/article/gillard-to-lead-mental-health-organisation/mjx3tn5dk"
     ],
     "role_evidence": {
       "url": "https://www.indaily.com.au/news/2014/12/18/gillard-joins-beyondblue",
@@ -58877,7 +58985,12 @@
     },
     "pollie_slug": "julia-gillard",
     "start_date": "2014-12",
-    "end_date": "2017-07"
+    "end_date": "2017-07",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "SBS (18 December 2014) and InDaily both report 'Former prime minister Julia Gillard has joined the board of beyondblue as a director'. A later SBS report says she would take over as chair when Jeff Kennett stepped down on 30 June (2017), so the July 2017 end date marks her move from director to chair, which is recorded as a separate gig."
+    }
   },
   {
     "role": "Commissioner",
@@ -58885,28 +58998,40 @@
     "category": "Education, Academia & Research",
     "sources": [
       "https://www.juliagillard.com.au/julia-gillard/current-work",
-      "https://www.globalpartnership.org/news/global-partnership-education-welcomes-new-commission-financing-global-education"
+      "https://www.globalpartnership.org/news/global-partnership-education-welcomes-new-commission-financing-global-education",
+      "https://educationcommission.org/about/commission-leadership/"
     ],
     "role_evidence": {
       "url": "https://www.juliagillard.com.au/julia-gillard/current-work",
       "quote": "In July 2015 Ms Gillard was also appointed to the Commission on Financing for Global Education, a high level commission tasked with identifying more effective and better coordinated ways to deploy resources to ensure that children are in school and learning."
     },
     "pollie_slug": "julia-gillard",
-    "start_date": "2015-07"
+    "start_date": "2015-07",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Education Commission's own leadership page lists 'Julia Gillard, Chair, Wellcome Trust; Former Prime Minister, Australia' among its members. The Global Partnership for Education release (September 2015) quotes its CEO saying 'our Board Chair Julia Gillard will be a member of this important commission'. Gillard's own site dates the appointment to July 2015, when the commission was announced in Oslo; the full list of commissioners was published on 22 September 2015. Start date left as recorded."
+    }
   },
   {
     "role": "Visiting Professor",
     "organisation": "King's College London",
     "category": "Education, Academia & Research",
     "sources": [
-      "https://www.kcl.ac.uk/archive/news/artshums/2016/former-australian-prime-minister-julia-gillard-appointed-as-visiting-professor"
+      "https://www.kcl.ac.uk/archive/news/artshums/2016/former-australian-prime-minister-julia-gillard-appointed-as-visiting-professor",
+      "https://canberratimes.com.au/story/6044822/former-prime-minister-julia-gillard-named-visiting-professor-at-londons-kings-college"
     ],
     "role_evidence": {
       "url": "https://www.kcl.ac.uk/archive/news/artshums/2016/former-australian-prime-minister-julia-gillard-appointed-as-visiting-professor",
       "quote": "The Hon Julia Gillard, who served as Prime Minister of Australia from June 2010 to June 2013, has joined King’s College London as a Visiting Professor."
     },
     "pollie_slug": "julia-gillard",
-    "start_date": "2016"
+    "start_date": "2016",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "King's College London's announcement says Gillard, 'who served as Prime Minister of Australia from June 2010 to June 2013, has joined King's College London as a Visiting Professor', working with the Policy Institute and the Menzies Centre. The Canberra Times reported the appointment on 1 September 2016. Her current KCL profile lists her only as Chair of the Global Institute for Women's Leadership, so the visiting professorship may have ended, but no end date was found."
+    }
   },
   {
     "role": "Chancellor",
@@ -58914,27 +59039,41 @@
     "category": "Education, Academia & Research",
     "sources": [
       "https://www.kcl.ac.uk/archive/news/artshums/2016/former-australian-prime-minister-julia-gillard-appointed-as-visiting-professor",
-      "https://canberra.edu.au/about-uc/media/media-releases/2015/october/honorary-doctorate"
+      "https://canberra.edu.au/about-uc/media/media-releases/2015/october/honorary-doctorate",
+      "https://ducere.education/faculty/hon-julia-gillard/"
     ],
     "role_evidence": {
       "url": "https://www.kcl.ac.uk/archive/news/artshums/2016/former-australian-prime-minister-julia-gillard-appointed-as-visiting-professor",
       "quote": "In February 2015, Ms Gillard was appointed Chancellor of Dūcere, an Australian-based online education provider offering courses in business and management."
     },
     "pollie_slug": "julia-gillard",
-    "start_date": "2015-02"
+    "start_date": "2015-02",
+    "end_date": "2017",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "King's College London says 'In February 2015, Ms Gillard was appointed Chancellor of Dūcere', and the University of Canberra (30 October 2015) refers to 'her current role as Chancellor of online education provider Dūcere'. Dūcere's own profile of her confirms the February 2015 appointment and says 'Gillard's role as chancellor ended in 2017', so an end date of 2017 is added."
+    }
   },
   {
     "role": "Member of Board of Governors",
     "organisation": "Committee for Economic Development of Australia",
     "category": "Education, Academia & Research",
     "sources": [
-      "https://www.kcl.ac.uk/archive/news/artshums/2016/former-australian-prime-minister-julia-gillard-appointed-as-visiting-professor"
+      "https://www.kcl.ac.uk/archive/news/artshums/2016/former-australian-prime-minister-julia-gillard-appointed-as-visiting-professor",
+      "https://www.ceda.com.au/getmedia/6f51a11b-03a2-4a83-9b98-c6c7d045bb78/32536-Annualreport2015-16.pdf",
+      "https://www.ceda.com.au/getmedia/9f8374f2-aee5-4c93-9be4-d47c91f3c359/Annual-Report-2017-18.pdf"
     ],
     "role_evidence": {
       "url": "https://www.kcl.ac.uk/archive/news/artshums/2016/former-australian-prime-minister-julia-gillard-appointed-as-visiting-professor",
       "quote": "Ms Gillard serves on the Board of Governors of the Committee for the Economic Development of Australia."
     },
-    "pollie_slug": "julia-gillard"
+    "pollie_slug": "julia-gillard",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "CEDA's 2015-16 annual report welcomes 'two new CEDA Governors in 2015-16 - Elizabeth Bryan AM and the Hon. Julia Gillard' and lists her under Board of Governors. She is also listed in the 2016-17 and 2017-18 reports but not in the 2018-19 one, so the role appears to have ended around 2018-19. The reports give financial years only, so no exact dates are set."
+    }
   },
   {
     "role": "Chair",
@@ -58942,24 +59081,41 @@
     "category": "Education, Academia & Research",
     "sources": [
       "https://giwl.anu.edu.au/news/anu-and-kings-college-london-partner-advance-gender-equity",
-      "https://www.juliagillard.com.au/julia-gillard/current-work"
+      "https://www.juliagillard.com.au/julia-gillard/current-work",
+      "https://giwl.anu.edu.au/about/our-people",
+      "https://giwl.anu.edu.au/about"
     ],
     "role_evidence": {
       "url": "https://giwl.anu.edu.au/news/anu-and-kings-college-london-partner-advance-gender-equity",
       "quote": "Ms Gillard will also chair the board of the Asia-Pacific satellite."
     },
-    "pollie_slug": "julia-gillard"
+    "pollie_slug": "julia-gillard",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ANU GIWL's people page lists Julia Gillard as 'Founder and Chair' and says 'She is the inaugural Chair of the Global Institute for Women's Leadership at The Australian National University and King's College London'. The 6 September 2019 ANU announcement said she 'will also chair the board of the Asia-Pacific satellite'. ANU GIWL's about page says the institute was established in 2020, but no source dates her appointment, so no start date is set."
+    }
   },
   {
     "role": "Host, A Podcast of One's Own",
     "organisation": "Global Institute for Women's Leadership",
     "category": "Media, Communications & Public Relations",
-    "sources": ["https://www.kcl.ac.uk/giwl/podcast", "https://giwl.anu.edu.au/our-podcast"],
+    "sources": [
+      "https://www.kcl.ac.uk/giwl/podcast",
+      "https://giwl.anu.edu.au/our-podcast",
+      "https://www.kcl.ac.uk/news/julia-gillard-launches-new-podcast-with-global-institute-for-womens-leadership"
+    ],
     "role_evidence": {
       "url": "https://www.kcl.ac.uk/giwl/podcast",
       "quote": "The Global Institute for Women's Leadership podcast is hosted by our Chair, Julia Gillard."
     },
-    "pollie_slug": "julia-gillard"
+    "pollie_slug": "julia-gillard",
+    "start_date": "2019-06",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "King's College London's podcast page says 'The Global Institute for Women's Leadership podcast is hosted by our Chair, Julia Gillard' and gives the title 'A Podcast of One's Own with Julia Gillard'. A KCL news item dated 5 June 2019 announces the series launching 'next week', so the start date is set to June 2019. Apple Podcasts shows the show active 2019-2026."
+    }
   },
   {
     "role": "Patron, Leadership Academy",
@@ -58973,7 +59129,12 @@
       "url": "https://www.johnmonash.com/our-leadership-academy/patron-advisory-board",
       "quote": "The Honourable Julia Gillard AC Patron-in-Chief, Leadership Academy"
     },
-    "pollie_slug": "julia-gillard"
+    "pollie_slug": "julia-gillard",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The General Sir John Monash Foundation's patrons page lists 'Patron, Leadership Academy - The Honourable Julia Gillard AC, 27th Prime Minister of Australia', and its Leadership Academy page calls her 'Patron-in-Chief, Leadership Academy'. Neither page dates the appointment, and searches found no dated announcement, so no start date is set."
+    }
   },
   {
     "role": "Director",
@@ -58985,7 +59146,12 @@
       "quote": "From 2001 he was special counsel and a board member of the public relations firm, Jackson Wells."
     },
     "pollie_slug": "kerry-sibraa",
-    "start_date": "2001"
+    "start_date": "2001",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed on the live page of the Biographical Dictionary of the Australian Senate (biography.senate.gov.au), in its entry for Kerry Walter Sibraa: \"From 2001 he was special counsel and a board member of the public relations firm, Jackson Wells.\" The entry is the official biography of this former senator, so identity is not in doubt. \"Director\" is accepted as equivalent to the source's \"board member\"; the source does not use the word \"director\", and it also gives him the title special counsel. The 2001 start is after he left the Senate (February 1994) and after his term as High Commissioner to Zimbabwe. The source gives no end date. No second source was confirmed: web searches surfaced lobbyist register listings that reportedly show him as Special Counsel at Jackson Wells Pty Ltd, but those pages could not be opened or read, so they are not added."
+    }
   },
   {
     "role": "Federal Council Member",
@@ -58997,7 +59163,12 @@
       "quote": "In 1982 he was elected to the Federal Council of the party and senior vice-president of the Victorian branch, of which he became president from 1986 until 1988."
     },
     "pollie_slug": "laurence-neal",
-    "start_date": "1982"
+    "start_date": "1982",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the Biographical Dictionary of the Australian Senate entry for Laurence William Neal (Senator for Victoria, 1980-81, National Country Party), read live: \"In 1982 he was elected to the Federal Council of the party and senior vice-president of the Victorian branch, of which he became president from 1986 until 1988.\" The entry is about this senator. The 1982 start date matches and falls after his term ended on 30 June 1981. The same entry says the federal party was called the National Country Party until 1982, so the recorded organisation name is reasonable. No end date is given for the Federal Council role."
+    }
   },
   {
     "role": "Anglican Deacon",
@@ -59008,7 +59179,12 @@
       "url": "https://biography.senate.gov.au/neal-laurence-william/",
       "quote": "In November 1987 Neal was ordained into the Anglican ministry, subsequently serving as deacon at various churches in the dioceses of Wangaratta and Riverina, including a term as locum minister at Corowa in 2007."
     },
-    "pollie_slug": "laurence-neal"
+    "pollie_slug": "laurence-neal",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the Biographical Dictionary of the Australian Senate entry for Laurence William Neal, read live: \"In November 1987 Neal was ordained into the Anglican ministry, subsequently serving as deacon at various churches in the dioceses of Wangaratta and Riverina, including a term as locum minister at Corowa in 2007.\" This establishes the deacon role in the Diocese of Riverina, after he left parliament. The entry does not say when his Riverina service began (November 1987 is the ordination date, and he also served in Wangaratta diocese), so no start date has been added."
+    }
   },
   {
     "role": "Regular Panellist, The Verdict",
@@ -59016,14 +59192,20 @@
     "category": "Media, Communications & Public Relations",
     "sources": [
       "https://www.thenewdaily.com.au/entertainment/2015/10/08/verdict/",
-      "https://www.mediaweek.com.au/triple-m-launch-lathamland-the-mark-latham-podcast/"
+      "https://www.mediaweek.com.au/triple-m-launch-lathamland-the-mark-latham-podcast/",
+      "https://www.bandt.com.au/media/the-verdict-is-in-premiere-of-channel-nines-the-verdict-flops"
     ],
     "role_evidence": {
       "url": "https://www.thenewdaily.com.au/entertainment/2015/10/08/verdict/",
       "quote": "Regular panel member, and former Federal Labor leader Mark Latham, appeared to be the designated controversial mouthpiece of the show."
     },
     "pollie_slug": "mark-latham",
-    "start_date": "2015-10"
+    "start_date": "2015-10",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The New Daily (8 October 2015; live page returns 403 to automated fetches, read via a web.archive.org copy) says of The Verdict: \"Regular panel member, and former Federal Labor leader Mark Latham, appeared to be the designated controversial mouthpiece of the show.\" Mediaweek (21 January 2016) separately calls him \"Former Labor leader and regular panelist of The Verdict\". B&T (9 October 2015), added, covers the Channel Nine premiere and lists Latham on the panel. The October 2015 start date matches the 8 October 2015 premiere. Wikipedia's episode table lists him in every episode through to the last on 25 November 2015, but no strong source was found for an end date, so none is set."
+    }
   },
   {
     "role": "Host of Mark Latham's Outsiders",
@@ -59031,14 +59213,20 @@
     "category": "Media, Communications & Public Relations",
     "sources": [
       "https://www.crikey.com.au/2017/08/23/mark-latham-backer-rebel-media-in-chaos/",
-      "https://www.thenewdaily.com.au/news/national/2017/04/04/mark-latham-launches-outsiders"
+      "https://www.thenewdaily.com.au/news/national/2017/04/04/mark-latham-launches-outsiders",
+      "https://www.canadaland.com/rebel-media-welcomes-milo-yiannopoulos/"
     ],
     "role_evidence": {
       "url": "https://www.crikey.com.au/2017/08/23/mark-latham-backer-rebel-media-in-chaos/",
       "quote": "It bills Latham on his page as “Australia’s most rebellious man”, and his weekly online-only TV program is listed as a “premium show”."
     },
     "pollie_slug": "mark-latham",
-    "start_date": "2017"
+    "start_date": "2017",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Crikey (23 August 2017) describes Rebel Media as the company \"that hosts Mark Latham's Outsiders\", says Latham announced he would partner with Rebel Media after being sacked from Sky News, and calls the show his \"weekly online-only TV program\". Canadaland (25 October 2017), added, independently calls Mark Latham's Outsiders Rebel's \"Australian series\", refers to \"his Rebel show\" and identifies him as a former Australian politician. The New Daily (4 April 2017; live page returns 403, read via a web.archive.org copy) confirms the former Labor leader launched Mark Latham's Outsiders that month but predates the Rebel partnership and does not mention it. The 2017 start is supported; no end date was found."
+    }
   },
   {
     "role": "Chair of the Education Committee (Portfolio Committee No. 3)",
@@ -59046,13 +59234,23 @@
     "category": "Politics, Campaigning & Party Operations",
     "sources": [
       "https://educationhq.com/news/nsw-education-committee-divided-over-incoherent-teacher-shortage-report-134789",
-      "https://educationhq.com/news/latham-calls-for-schools-to-face-more-scrutiny-75841/"
+      "https://educationhq.com/news/latham-calls-for-schools-to-face-more-scrutiny-75841/",
+      "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact/PC3%20-%20Final%20Report%20-%20Measurement%20and%20outcome%20based%20funding%20in%20NSW%20schools%20-%2018%20February%202020.pdf?serverRelativeUrl=%2Flcdocs%2Finquiries%2F2539%2FPC3+-+Final+Report+-+Measurement+and+outcome+based+funding+in+NSW+schools+-+18+February+2020.pdf",
+      "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact/Transcript%20-%201%20February%202023%20-%20Teacher%20shortages%20and%20education%20outcomes%20in%20NSW%20-%20CORRECTED.pdf?serverRelativeUrl=%2Flcdocs%2Ftranscripts%2F3091%2FTranscript+-+1+February+2023+-+Teacher+shortages+and+education+outcomes+in+NSW+-+CORRECTED.pdf",
+      "https://www.abc.net.au/mediawatch/episodes/latham/13318222"
     ],
     "role_evidence": {
       "url": "https://educationhq.com/news/nsw-education-committee-divided-over-incoherent-teacher-shortage-report-134789",
       "quote": "The NSW Legislative Council’s education committee, chaired by One Nation MLC Mark Latham, turned in the final report of its inquiry into teacher shortages on Tuesday."
     },
-    "pollie_slug": "mark-latham"
+    "pollie_slug": "mark-latham",
+    "start_date": "2019",
+    "end_date": "2023",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "NSW Parliament's Portfolio Committee No. 3 - Education final report on outcome-based funding (February 2020) lists \"The Hon Mark Latham MLC, Pauline Hanson's One Nation, Chair\". EducationHQ (10 November 2022) also describes the Legislative Council's education committee as \"chaired by One Nation MLC Mark Latham\". ABC Media Watch (26 April 2021) confirms identity: \"the former Labor opposition leader turned firebrand commentator turned One Nation politician\". Dates added from committee records: the 2020 report's minutes record a letter he sent as Committee Chair on 25 June 2019, and the 1 February 2023 hearing transcript still lists him as Chair. The committee's Budget Estimates 2023-2024 report shows Abigail Boyd as Chair at the 21 September 2023 meeting, so his term ended in 2023. The exact start and end days were not found."
+    }
   },
   {
     "role": "Member",
@@ -59065,7 +59263,12 @@
     },
     "pollie_slug": "michael-macklin",
     "start_date": "1998",
-    "end_date": "2003"
+    "end_date": "2003",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the cited Biographical Dictionary of the Australian Senate entry (biography.senate.gov.au), an official parliamentary biography of this specific former senator. The live page reads: \"He also served a five-year term (1998–2003) on the (Aboriginal) Land Tribunal Queensland.\" The dates fall after he left the Senate on 30 June 1990 and match the record. The entry describes a term on the tribunal without using the word \"member\", which is the ordinary reading. Two web searches for a second source, such as tribunal annual reports, found none naming him, so this rests on the Senate biography alone. The entry notes he sits on the dictionary's advisory board."
+    }
   },
   {
     "role": "President",
@@ -59073,7 +59276,9 @@
     "category": "Arts, Culture & Sport",
     "sources": [
       "https://coburgfc.com.au/club/history/hall-of-fame/",
-      "https://www.puntroadend.com/threads/dean-mighell-replaces-phil-cleary.4741/"
+      "https://www.puntroadend.com/threads/dean-mighell-replaces-phil-cleary.4741/",
+      "https://onlineopinion.com.au/author.asp?id=648",
+      "https://www.puntroadend.com/threads/cleary-to-fix-dunnies.1330/"
     ],
     "role_evidence": {
       "url": "https://coburgfc.com.au/club/history/hall-of-fame/",
@@ -59081,7 +59286,12 @@
     },
     "pollie_slug": "philip-cleary",
     "start_date": "2003",
-    "end_date": "2004"
+    "end_date": "2004",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Coburg FC Hall of Fame page confirms the role: Cleary \"became President in 1995 and again took on the job in conjunction with Dean Mighell in 2003\". That page doesn't mention his time in parliament, but his Online Opinion author bio covers identity and role together: \"independent member for Wills from 1992 to 1996 ... played 205 games with Coburg, coached the club to two VFA premierships, and is now its president\". A Moreland Leader article, reposted on the Punt Road End forum on 17 June 2003, says he was \"last week sworn in as the new Coburg Tigers Football Club President\" and had \"a previous stint as Coburg president in 1995 when he was Wills Federal MP\". The 2004 end date rests on the already cited forum thread (30 March to 5 April 2004), which reposts a Moreland Leader report that he had stepped down and vice-president Dean Mighell would take over. The 1995 term was while he was still an MP, so only the 2003 to 2004 term is post-parliamentary, and the recorded dates match it."
+    }
   },
   {
     "role": "Policy and Advisory Consultant",
@@ -59089,7 +59299,8 @@
     "category": "Professional Services & Management Consulting",
     "sources": [
       "https://ministers.dewr.gov.au/watt/new-fair-work-commission-appointments",
-      "https://statements.qld.gov.au/statements/99384"
+      "https://statements.qld.gov.au/statements/99384",
+      "https://westender.com.au/terri-butler-available-for-lunch/"
     ],
     "role_evidence": {
       "url": "https://ministers.dewr.gov.au/watt/new-fair-work-commission-appointments",
@@ -59097,7 +59308,12 @@
     },
     "pollie_slug": "terri-butler",
     "start_date": "2022",
-    "end_date": "2023"
+    "end_date": "2023",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Both cited government sources are live and identify her as the former federal Member for Griffith (2014–2022). The Queensland Government statement of 21 December 2023 on her QIRC appointment says she \"operated her own consultancy firm, providing policy and advisory consulting on a range of policy areas including employment, skills and jobs-related matters\", which matches the recorded role. The federal minister's release on her Fair Work Commission appointment says that before joining the QIRC in January 2024 she \"was the sole proprietor of a consulting business (2022–2023)\", which confirms the self-employment and the dates. A Westender article of 1 September 2022 also reports that she \"is also doing some private consultancy work\" after leaving parliament; added as a supporting source."
+    }
   },
   {
     "role": "Director",
@@ -59105,60 +59321,100 @@
     "category": "Financial Services and Banking",
     "sources": [
       "https://financialnewswire.com.au/superannuation/aist-board-federal-treasurer-australiansuper-exec/",
-      "https://www.moneymanagement.com.au/news/people-products/aist-appoints-former-treasurer-board"
+      "https://www.moneymanagement.com.au/news/people-products/aist-appoints-former-treasurer-board",
+      "https://web.archive.org/web/20230307220812/https://www.cbussuper.com.au/content/dam/cbus/files/governance/board-executive/Register-Relevant-Interests-Duties.pdf",
+      "https://www.investordaily.com.au/aist-bids-farewell-as-new-super-body-emerges/"
     ],
     "role_evidence": {
       "url": "https://financialnewswire.com.au/superannuation/aist-board-federal-treasurer-australiansuper-exec/",
       "quote": "Swan, also the Chair of Cbus Super, and Adams joined the Board from 1 April, filling the vacancies left by the resignations of Sonya Beyers from BUSS(Q) and Louise du Pre-Alba from AustralianSuper."
     },
     "pollie_slug": "wayne-swan",
-    "start_date": "2022-04-01"
+    "start_date": "2022-04-01",
+    "end_date": "2023-09",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Financial Newswire (22 April 2022) says AIST 'has appointed former Federal Treasurer and Deputy Prime Minister, Wayne Swan ... to its Board', and that Swan 'joined the Board from 1 April'. Money Management (26 April 2022) reports the same appointment; its cited URL returned a 403, so this was read at the site's alternative URL for the article. The Cbus register of interests dated 23 February 2023 also lists him as 'Australian Institute of Superannuation Trustees (AIST) Director'. End date is inferred: Investor Daily (27 September 2023) reports AIST members voted to wind it up and that it would 'close its doors this week', and the Cbus register of 10 May 2024 no longer lists the role."
+    }
   },
   {
     "role": "Non-Executive Director",
     "organisation": "Diatreme Resources",
     "category": "Natural Resources (Mining, Oil & Gas)",
     "sources": [
-      "https://bulletin.webull.com/qbd/announcement/20260617/499502671/96a880e3bc1fa6b21f07e70e72eb5b95.pdf"
+      "https://bulletin.webull.com/qbd/announcement/20260617/499502671/96a880e3bc1fa6b21f07e70e72eb5b95.pdf",
+      "https://www.cbussuper.com.au/globalassets/global-media/cbus/pdfs/forms-and-documents/board/register-relevant-interests-duties.pdf"
     ],
     "role_evidence": {
       "url": "https://bulletin.webull.com/qbd/announcement/20260617/499502671/96a880e3bc1fa6b21f07e70e72eb5b95.pdf",
       "quote": "Mr. Wayne Swan the outgoing Chair will remain as a non-executive Director."
     },
     "pollie_slug": "wayne-swan",
-    "start_date": "2026-06-17"
+    "start_date": "2026-06-17",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Diatreme's ASX announcement of 17 June 2026 (the cited PDF, read in full) says Brian Flannery becomes Chair 'with immediate effect, with outgoing Chair Mr Wayne Swan remaining as a non-executive director'. The company's April 2026 ASX annual report identifies him as the former MP ('Since retiring from Parliament in 2019...'). The Cbus register of interests, updated 19 November 2026, lists 'Diatreme Resources - Director'. The start date marks his move from Chair to non-executive director; he has been on the board since November 2021."
+    }
   },
   {
     "role": "Director",
     "organisation": "Industry Super Australia",
     "category": "Financial Services and Banking",
-    "sources": ["https://www.saxton.com.au/speakers/wayne-swan"],
+    "sources": [
+      "https://www.saxton.com.au/speakers/wayne-swan",
+      "https://web.archive.org/web/20230228141403/https://www.industrysuper.com/about-us/our-board/",
+      "https://web.archive.org/web/20230307220812/https://www.cbussuper.com.au/content/dam/cbus/files/governance/board-executive/Register-Relevant-Interests-Duties.pdf"
+    ],
     "role_evidence": {
       "url": "https://www.saxton.com.au/speakers/wayne-swan",
       "quote": "Mr Swan is Chair of Cbus Super and Diatreme Resources, a Director of Stanwell Corporation, Industry Super Australia and Australian Institute of Superannuation Trustees and a Member of IFM Shareholder Advisory Board and Downer Defence Advisory Board."
     },
-    "pollie_slug": "wayne-swan"
+    "pollie_slug": "wayne-swan",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Industry Super Australia's own 'Our board' page, archived 28 February 2023, lists 'Wayne Swan, Director'. The Cbus register of interests dated 23 February 2023 lists its Fund Chair Wayne Swan as 'Industry Super Australia (ISA) Director', which settles identity. The Saxton bio agrees. Exact dates were not found, so none are set: he is absent from the archived ISA board page of June 2021 and present in March 2022. The role is still in the Cbus register of 10 May 2024 but gone from the one dated 28 February 2025, so it appears to have ended between those dates."
+    }
   },
   {
     "role": "Shareholder Advisory Board Member",
     "organisation": "IFM Investors",
     "category": "Financial Services and Banking",
-    "sources": ["https://www.saxton.com.au/speakers/wayne-swan"],
+    "sources": [
+      "https://www.saxton.com.au/speakers/wayne-swan",
+      "https://www.cbussuper.com.au/globalassets/global-media/cbus/pdfs/forms-and-documents/board/register-relevant-interests-duties.pdf",
+      "https://michaelwest.com.au/wayne-swan/"
+    ],
     "role_evidence": {
       "url": "https://www.saxton.com.au/speakers/wayne-swan",
       "quote": "Mr Swan is Chair of Cbus Super and Diatreme Resources, a Director of Stanwell Corporation, Industry Super Australia and Australian Institute of Superannuation Trustees and a Member of IFM Shareholder Advisory Board and Downer Defence Advisory Board."
     },
-    "pollie_slug": "wayne-swan"
+    "pollie_slug": "wayne-swan",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Cbus Super register of interests, updated 19 November 2026, lists its Fund Chair Wayne Swan as 'IFM Shareholder Advisory Board - Trustee Member', under Cbus nominee directorships and other offices. The entry also appears in the registers of February 2023, May 2024, February 2025 and November 2025. The Saxton bio agrees, and Michael West Media lists him as 'Advisory board member of IFM Investors'. No start date was found; the earliest register seen with the entry is dated 23 February 2023."
+    }
   },
   {
     "role": "Defence Advisory Board Member",
     "organisation": "Downer Group",
     "category": "Defence & Military and Security",
-    "sources": ["https://www.saxton.com.au/speakers/wayne-swan"],
+    "sources": [
+      "https://www.saxton.com.au/speakers/wayne-swan",
+      "https://www.cbussuper.com.au/globalassets/global-media/cbus/pdfs/forms-and-documents/board/register-relevant-interests-duties.pdf"
+    ],
     "role_evidence": {
       "url": "https://www.saxton.com.au/speakers/wayne-swan",
       "quote": "Mr Swan is Chair of Cbus Super and Diatreme Resources, a Director of Stanwell Corporation, Industry Super Australia and Australian Institute of Superannuation Trustees and a Member of IFM Shareholder Advisory Board and Downer Defence Advisory Board."
     },
-    "pollie_slug": "wayne-swan"
+    "pollie_slug": "wayne-swan",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Cbus Super register of interests, updated 19 November 2026, lists 'Downer Defence Advisory Board - Member' under other appointments for its Fund Chair Wayne Swan. The entry also appears in the registers of February 2023, May 2024, February 2025 and November 2025. The Saxton bio agrees. Searches found no page from Downer itself naming the board's members, and no start date; the earliest register seen with the entry is dated 23 February 2023."
+    }
   }
 ]
