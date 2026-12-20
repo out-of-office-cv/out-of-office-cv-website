@@ -71,7 +71,7 @@
     selectedIndices = new Set(selectedIndices);
   }
 
-  function clearSelection() {
+  export function clearSelection() {
     selectedIndices = new Set();
     gigEdits = {};
   }
@@ -189,8 +189,6 @@
   function handleSubmit() {
     onsubmit(Array.from(selectedIndices), verifierId, gigEdits);
   }
-
-  export { clearSelection };
 </script>
 
 <div class="verify-section">

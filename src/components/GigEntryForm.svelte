@@ -19,6 +19,10 @@
     index: number;
   }
 
+  // An island with no props types as `Record<string, never>`, which rejects
+  // Astro's `client:*` directive under the TypeScript 7 content mappers.
+  const _props: Record<string, unknown> = $props();
+
   let pollies = $state<PollieOption[]>([]);
   let gigs = $state<GigWithIndex[]>([]);
 

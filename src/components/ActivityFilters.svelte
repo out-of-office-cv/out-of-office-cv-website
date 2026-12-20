@@ -11,7 +11,7 @@
   let actionFilter = $state(new Set<string>());
   let byFilter = $state(new Set<string>());
   let sortDir = $state<"desc" | "asc">("desc");
-  let visibleCount = $state(total);
+  let visibleCount = $state<number | null>(null);
 
   let eventEls: HTMLLIElement[] = [];
   let listEl: HTMLOListElement | null = null;
@@ -121,7 +121,7 @@
     {/each}
   </div>
 
-  <p class="count">{visibleCount} of {total}</p>
+  <p class="count">{visibleCount ?? total} of {total}</p>
 </section>
 
 <style>

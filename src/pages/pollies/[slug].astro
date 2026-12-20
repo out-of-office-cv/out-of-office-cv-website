@@ -6,19 +6,15 @@ import VerificationNote from "../../components/VerificationNote.astro";
 import PollieSearch from "../../components/PollieSearch.svelte";
 import { getCollection } from "astro:content";
 import { formatDate, timeAgo } from "../../utils";
-import type { Pollie, Gig, GigCountSplit } from "../../types";
-
-type PollieData = Pollie & { gigCount: GigCountSplit; gigs: Gig[] };
-
 export async function getStaticPaths() {
   const pollies = await getCollection("pollies");
-  return pollies.map((pollie: { data: PollieData }) => ({
+  return pollies.map((pollie) => ({
     params: { slug: pollie.data.slug },
     props: { pollie: pollie.data },
   }));
 }
 
-const { pollie } = Astro.props as { pollie: PollieData };
+const { pollie } = Astro.props;
 const hasUnverified = pollie.gigs.some((g) => g.verification?.decision !== "verified");
 ---
 

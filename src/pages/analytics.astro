@@ -2,7 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import CategoryDistributionChart from "../components/CategoryDistributionChart.svelte";
 import CategoryComparisonChart from "../components/CategoryComparisonChart.svelte";
-import { getCollection, type CollectionEntry } from "astro:content";
+import { getCollection } from "astro:content";
 import { groupParty, type PartyGroup } from "../utils/pollie";
 import { getDecade, isDecade1980sOrLater } from "../utils/decade";
 import { parseDate } from "../utils/date";
@@ -12,13 +12,13 @@ import type { GigCategory } from "../types";
 const pollies = await getCollection("pollies");
 
 const rows: AnalyticsRow[] = [];
-for (const entry of pollies as CollectionEntry<"pollies">[]) {
+for (const entry of pollies) {
   const decade = getDecade(parseDate(entry.data.ceasedDate));
   if (!isDecade1980sOrLater(decade)) continue;
   const partyGroup = groupParty(entry.data.party.trim());
   for (const gig of entry.data.gigs) {
     rows.push({
-      category: gig.category as GigCategory,
+      category: gig.category,
       partyGroup,
       decade,
     });

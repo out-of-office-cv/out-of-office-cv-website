@@ -2,15 +2,13 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ActivityFilters from "../components/ActivityFilters.svelte";
 import ActivityListServer from "../components/ActivityListServer.astro";
-import { getCollection, type CollectionEntry } from "astro:content";
+import { getCollection } from "astro:content";
 
 const events = await getCollection("activity");
 const pollies = await getCollection("pollies");
-const nameBySlug = new Map(
-  pollies.map((p: CollectionEntry<"pollies">) => [p.data.slug, p.data.name]),
-);
+const nameBySlug = new Map(pollies.map((p) => [p.data.slug, p.data.name]));
 
-const rows = events.map((e: CollectionEntry<"activity">) => ({
+const rows = events.map((e) => ({
   id: e.id,
   sha: e.data.sha,
   date: e.data.date,
@@ -23,10 +21,8 @@ const rows = events.map((e: CollectionEntry<"activity">) => ({
   note: e.data.note,
 }));
 
-const actions = Array.from(
-  new Set(rows.map((r: { action: string }) => r.action)),
-).sort() as string[];
-const bys = Array.from(new Set(rows.map((r: { by: string }) => r.by))).sort() as string[];
+const actions = [...new Set(rows.map((r) => r.action))].sort();
+const bys = [...new Set(rows.map((r) => r.by))].sort();
 ---
 
 <BaseLayout title="Activity">
