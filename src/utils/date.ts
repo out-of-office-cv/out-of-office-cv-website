@@ -1,24 +1,3 @@
-export type DateValidation =
-  | { valid: true; format: "full" | "year-month" | "year" }
-  | { valid: false };
-
-export const DATE_HINT = "YYYY, YYYY-MM, or YYYY-MM-DD";
-
-export function validateGigDate(value: string): DateValidation {
-  if (/^\d{4}-\d{2}-\d{2}$/.test(value)) {
-    const d = new Date(value);
-    return isNaN(d.getTime()) ? { valid: false } : { valid: true, format: "full" };
-  }
-  if (/^\d{4}-\d{2}$/.test(value)) {
-    const d = new Date(`${value}-01`);
-    return isNaN(d.getTime()) ? { valid: false } : { valid: true, format: "year-month" };
-  }
-  if (/^\d{4}$/.test(value)) {
-    return { valid: true, format: "year" };
-  }
-  return { valid: false };
-}
-
 export function parseDate(dateStr: string): Date | null {
   if (!dateStr) return null;
 

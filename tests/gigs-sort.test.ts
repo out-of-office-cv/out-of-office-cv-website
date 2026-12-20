@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { countGigsByPollie, sortGigsForDisplay, sortGigsForVerification } from "../src/utils/gigs";
+import { countGigsByPollie, sortGigsForDisplay } from "../src/utils/gigs";
 import type { Gig } from "../src/types";
 
 const baseGig = {
@@ -80,53 +80,5 @@ describe("sortGigsForDisplay", () => {
 
   it("handles empty array", () => {
     expect(sortGigsForDisplay([])).toEqual([]);
-  });
-});
-
-describe("sortGigsForVerification", () => {
-  it("sorts by pollie_slug primary, then by hostname of sources[0]", () => {
-    const gigs: Gig[] = [
-      { ...baseGig, pollie_slug: "bob", sources: ["https://linkedin.com/x"] },
-      { ...baseGig, pollie_slug: "alice", sources: ["https://theage.com.au/y"] },
-      { ...baseGig, pollie_slug: "alice", sources: ["https://abc.net.au/z"] },
-      { ...baseGig, pollie_slug: "bob", sources: ["https://abc.net.au/w"] },
-    ];
-    const result = sortGigsForVerification(gigs);
-    expect(result.map((g) => `${g.pollie_slug}:${new URL(g.sources[0]).hostname}`)).toEqual([
-      "alice:abc.net.au",
-      "alice:theage.com.au",
-      "bob:abc.net.au",
-      "bob:linkedin.com",
-    ]);
-  });
-
-  it("handles invalid source URLs without throwing", () => {
-    const gigs: Gig[] = [
-      { ...baseGig, pollie_slug: "a", sources: ["not-a-url"] },
-      { ...baseGig, pollie_slug: "a", sources: ["https://example.com/a"] },
-    ];
-    expect(() => sortGigsForVerification(gigs)).not.toThrow();
-  });
-
-  it("preserves extra properties on input items", () => {
-    interface GigWithIndex extends Gig {
-      index: number;
-    }
-    const gigs: GigWithIndex[] = [
-      { ...baseGig, pollie_slug: "b", index: 0 },
-      { ...baseGig, pollie_slug: "a", index: 1 },
-    ];
-    const result = sortGigsForVerification(gigs);
-    expect(result.map((g) => g.index)).toEqual([1, 0]);
-  });
-
-  it("does not mutate the input array", () => {
-    const gigs: Gig[] = [
-      { ...baseGig, pollie_slug: "b" },
-      { ...baseGig, pollie_slug: "a" },
-    ];
-    const snapshot = gigs.map((g) => g.pollie_slug);
-    sortGigsForVerification(gigs);
-    expect(gigs.map((g) => g.pollie_slug)).toEqual(snapshot);
   });
 });

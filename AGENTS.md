@@ -17,8 +17,9 @@ before building.
 
 `pnpm typecheck` is `svelte-check` on TypeScript 7, covering `.ts`, `.astro` and
 `.svelte` through the content mappers in `tsconfig.json`. A Svelte island that
-takes no props must still declare `$props()` as `GigEntryForm.svelte` does, or
-the check rejects its `client:*` directive.
+takes no props must still declare
+`const _props: Record<string, unknown> = $props();`, or the check rejects its
+`client:*` directive.
 
 The build reads the full git history of `data/gigs.json` for the activity page
 and throws on a shallow clone.

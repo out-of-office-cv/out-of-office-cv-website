@@ -39,21 +39,3 @@ export function sortGigsForDisplay(gigs: Gig[]): Gig[] {
     return endDateSortKey(b.end_date) - endDateSortKey(a.end_date);
   });
 }
-
-function hostnameOf(url: string): string {
-  try {
-    return new URL(url).hostname;
-  } catch {
-    return url;
-  }
-}
-
-export function sortGigsForVerification<T extends Gig>(gigs: T[]): T[] {
-  return gigs.toSorted((a, b) => {
-    const slugCmp = a.pollie_slug.localeCompare(b.pollie_slug);
-    if (slugCmp !== 0) return slugCmp;
-    const aHost = a.sources.length > 0 ? hostnameOf(a.sources[0]) : "";
-    const bHost = b.sources.length > 0 ? hostnameOf(b.sources[0]) : "";
-    return aHost.localeCompare(bHost);
-  });
-}

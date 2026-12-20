@@ -20,7 +20,6 @@
     "fetch-pollies": "tsx scripts/fetch-pollies.ts"
   },
   "dependencies": {
-    "@octokit/rest": "^22.0.1",
     "@plausible-analytics/tracker": "^0.4.7",
     "vega": "^6.4.3",
     "vega-embed": "^7.5.0",
