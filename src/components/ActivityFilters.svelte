@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { onMount } from "svelte";
+
   interface Props {
     actions: string[];
     bys: string[];
@@ -7,125 +9,118 @@
 
   let { actions, bys, total }: Props = $props();
 
+  interface Row {
+    el: HTMLLIElement;
+    text: string;
+  }
+
   let search = $state("");
   let actionFilter = $state(new Set<string>());
   let byFilter = $state(new Set<string>());
-  let sortDir = $state<"desc" | "asc">("desc");
-  let visibleCount = $state<number | null>(null);
+  let newestFirst = $state(true);
+  let shown = $state<number>();
 
-  let eventEls: HTMLLIElement[] = [];
-  let listEl: HTMLOListElement | null = null;
-
-  function init() {
-    if (typeof document === "undefined") return;
-    listEl = document.querySelector<HTMLOListElement>(".event-list");
-    eventEls = Array.from(document.querySelectorAll<HTMLLIElement>(".event-list .event"));
-    applyFilters();
-  }
+  // The list is server-rendered, newest first; the rows are read back from it
+  // so the page does not carry a second copy of the data as island props.
+  let list: HTMLOListElement;
+  let rows: Row[] = [];
 
   function applyFilters() {
-    if (eventEls.length === 0) return;
-    const q = search.toLowerCase().trim();
+    const query = search.toLowerCase().trim();
     let count = 0;
-    for (const el of eventEls) {
-      const searchText = el.dataset.search || "";
-      const action = el.dataset.action || "";
-      const by = el.dataset.by || "";
-
-      let visible = true;
-      if (actionFilter.size && !actionFilter.has(action)) visible = false;
-      if (visible && byFilter.size && !byFilter.has(by)) visible = false;
-      if (visible && q && !searchText.includes(q)) visible = false;
-
+    for (const { el, text } of rows) {
+      const visible =
+        (actionFilter.size === 0 || actionFilter.has(el.dataset.action ?? "")) &&
+        (byFilter.size === 0 || byFilter.has(el.dataset.by ?? "")) &&
+        (!query || text.includes(query));
       el.hidden = !visible;
       if (visible) count++;
     }
-    visibleCount = count;
+    shown = count;
   }
 
-  function applySort() {
-    if (!listEl || eventEls.length === 0) return;
-    const dir = sortDir;
-    const sorted = [...eventEls].sort((a, b) => {
-      const da = a.dataset.date || "";
-      const db = b.dataset.date || "";
-      return dir === "desc" ? db.localeCompare(da) : da.localeCompare(db);
-    });
-    for (const el of sorted) listEl.appendChild(el);
-    eventEls = sorted;
-  }
-
-  function toggle(set: Set<string>, value: string): Set<string> {
+  function toggled(set: Set<string>, value: string): Set<string> {
     const next = new Set(set);
-    if (next.has(value)) next.delete(value);
-    else next.add(value);
+    if (!next.delete(value)) next.add(value);
     return next;
   }
 
-  function toggleSort() {
-    sortDir = sortDir === "desc" ? "asc" : "desc";
-    applySort();
+  function reverseOrder() {
+    newestFirst = !newestFirst;
+    rows.reverse();
+    list.replaceChildren(...rows.map((row) => row.el));
   }
 
-  $effect(() => {
-    init();
+  onMount(() => {
+    list = document.querySelector<HTMLOListElement>(".event-list")!;
+    rows = Array.from(list.querySelectorAll<HTMLLIElement>(".event"), (el) => ({
+      el,
+      text: [".event-pollie", ".event-gig"]
+        .map((selector) => el.querySelector(selector)!.textContent)
+        .join(" ")
+        .toLowerCase(),
+    }));
   });
 </script>
 
-<section class="controls-section" aria-label="Activity filters">
+<search class="controls-section">
   <div class="controls">
+    <label for="activity-search" class="visually-hidden">Filter activity</label>
     <input
-      type="text"
+      id="activity-search"
+      type="search"
       bind:value={search}
       oninput={applyFilters}
       placeholder="Search by politician, role, organisation…"
       class="search"
-      aria-label="Filter activity"
+      autocomplete="off"
     />
-    <button type="button" class="sort-btn" onclick={toggleSort}>
-      Date {sortDir === "desc" ? "↓" : "↑"}
+    <button type="button" class="sort-btn" onclick={reverseOrder}>
+      Date <span aria-hidden="true">{newestFirst ? "↓" : "↑"}</span>
+      <span class="visually-hidden">, {newestFirst ? "newest" : "oldest"} first</span>
     </button>
   </div>
 
-  <div class="filter-row">
-    <span class="caps filter-label">Action</span>
-    {#each actions as a}
+  <div class="filter-row" role="group" aria-labelledby="activity-filter-action">
+    <span class="caps filter-label" id="activity-filter-action">Action</span>
+    {#each actions as action}
       <button
         type="button"
         class="chip"
-        class:active={actionFilter.has(a)}
+        aria-pressed={actionFilter.has(action)}
         onclick={() => {
-          actionFilter = toggle(actionFilter, a);
+          actionFilter = toggled(actionFilter, action);
           applyFilters();
         }}
       >
-        {a}
+        {action}
       </button>
     {/each}
   </div>
 
-  <div class="filter-row">
-    <span class="caps filter-label">By</span>
-    {#each bys as b}
+  <div class="filter-row" role="group" aria-labelledby="activity-filter-by">
+    <span class="caps filter-label" id="activity-filter-by">By</span>
+    {#each bys as by}
       <button
         type="button"
         class="chip"
-        class:active={byFilter.has(b)}
+        aria-pressed={byFilter.has(by)}
         onclick={() => {
-          byFilter = toggle(byFilter, b);
+          byFilter = toggled(byFilter, by);
           applyFilters();
         }}
       >
-        {b}
+        {by}
       </button>
     {/each}
   </div>
 
-  <p class="count">{visibleCount ?? total} of {total}</p>
-</section>
+  <p class="count" role="status">{shown ?? total} of {total}</p>
+</search>
 
 <style>
   .controls-section {
+    display: block;
     max-width: var(--measure-wide);
   }
 
@@ -187,7 +182,7 @@
     cursor: pointer;
   }
 
-  .chip.active {
+  .chip[aria-pressed="true"] {
     background: var(--color-accent-soft);
     border-color: var(--color-accent);
     color: var(--color-accent);
