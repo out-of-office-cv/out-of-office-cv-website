@@ -15,11 +15,9 @@ The scripts are in `package.json` (`pnpm lint` runs oxlint, then stylelint).
 CI (`.github/workflows/deploy.yml`) runs typecheck, lint, format:check and test
 before building.
 
-`pnpm typecheck` is `svelte-check` on TypeScript 7, covering `.ts`, `.astro` and
-`.svelte` through the content mappers in `tsconfig.json`. A Svelte island that
-takes no props must still declare
-`const _props: Record<string, unknown> = $props();`, or the check rejects its
-`client:*` directive.
+`pnpm typecheck` runs `astro check` (`.astro` and `.ts`) and then `svelte-check`
+(inside the `.svelte` components, which `astro check` skips). Keep TypeScript
+within the peer range that `@astrojs/check` and `@astrojs/svelte` declare.
 
 The build reads the full git history of `data/gigs.json` for the activity page
 and throws on a shallow clone.

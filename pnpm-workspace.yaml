@@ -3,7 +3,3 @@
 allowBuilds:
   esbuild: false
   sharp: false
-
-# @astrojs/svelte's peer range stops at TypeScript 6; it runs fine on 7.
-overrides:
-  "@astrojs/svelte>typescript:peer": "^5.3.3 || ^6.0.0 || ^7.0.0"
