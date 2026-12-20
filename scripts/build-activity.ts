@@ -195,6 +195,14 @@ export function classifyDiff(before: Gig[], after: Gig[], commit: CommitMeta): A
 
 export function loadActivityEvents(repoRoot: string): ActivityEvent[] {
   const filePath = "data/gigs.json";
+  const shallow = execSync(`git -C "${repoRoot}" rev-parse --is-shallow-repository`, {
+    encoding: "utf-8",
+  });
+  if (shallow.trim() === "true") {
+    throw new Error(
+      "The activity log needs the full git history, and this clone is shallow. Run `git fetch --unshallow` (in CI, check out with `fetch-depth: 0`).",
+    );
+  }
   const log = execSync(
     `git -C "${repoRoot}" log --reverse '--pretty=format:%H\x1f%an\x1f%aI' -- ${filePath}`,
     { encoding: "utf-8" },

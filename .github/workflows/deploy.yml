@@ -17,9 +17,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # The activity page is built from the full history of data/gigs.json.
       - uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
 
-      - uses: jdx/mise-action@v5.3.0
+      - uses: jdx/mise-action@v5.6.2
 
       - run: pnpm install --frozen-lockfile
 
@@ -41,7 +44,7 @@ jobs:
 
       - uses: actions/configure-pages@v6.0.0
 
-      - uses: actions/upload-pages-artifact@v5.0.0
+      - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: dist
 
