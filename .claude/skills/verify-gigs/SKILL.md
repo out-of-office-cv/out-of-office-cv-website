@@ -107,7 +107,9 @@ Each subagent prompt must include:
 > recorded as-is for the audit trail):
 >
 > - May append new sources discovered during investigation.
-> - May remove dead/404 sources (test via WebFetch).
+> - May remove dead/404 sources (test via WebFetch), except the URL that the
+>   gig's `role_evidence` cites: its quote and access date are the record of
+>   what that page said, and they need the link they refer to.
 > - May replace a weak source with a strong one _if the weak one was the only
 >   source about a same-named person_; explain in the note.
 > - May correct `start_date` / `end_date` when contradicted by a strong source.

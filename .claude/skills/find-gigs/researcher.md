@@ -162,6 +162,7 @@ type Candidate = {
   role_evidence: {
     url: string; // which source, must be one of `sources`
     quote: string; // sentence from that page stating the person holds the role
+    accessed: string; // YYYY-MM-DD, the day you opened that page
   };
   start_date?: string; // YYYY-MM-DD, YYYY-MM or YYYY; omit if unknown
   end_date?: string; // YYYY-MM-DD, YYYY-MM or YYYY; omit if unknown

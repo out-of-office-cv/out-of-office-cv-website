@@ -67,11 +67,18 @@ export interface Verification {
   note?: string;
 }
 
+export interface RoleEvidence {
+  url: string;
+  quote: string;
+  accessed?: string;
+}
+
 export interface Gig {
   role: string;
   organisation: string;
   category: GigCategory;
   sources: string[];
+  role_evidence?: RoleEvidence;
   verification?: Verification;
   pollie_slug: string;
   start_date?: string;

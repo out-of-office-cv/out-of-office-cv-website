@@ -204,4 +204,34 @@ describe("GigSchema validation", () => {
     const result = GigSchema.safeParse(gigWithEndDate);
     expect(result.success).toBe(true);
   });
+
+  const gigWithEvidence = (role_evidence: unknown) => ({
+    role: "Director",
+    organisation: "Test Corp",
+    category: "Professional Services & Management Consulting",
+    sources: ["https://example.com/board"],
+    role_evidence,
+    pollie_slug: "test-pollie",
+  });
+
+  it("keeps the role evidence, with or without an access date", () => {
+    const dated = {
+      url: "https://example.com/board",
+      quote: "She was appointed a director of Test Corp in 2020.",
+      accessed: "2026-12-20",
+    };
+    expect(GigSchema.parse(gigWithEvidence(dated)).role_evidence).toEqual(dated);
+
+    const { accessed: _accessed, ...undated } = dated;
+    expect(GigSchema.parse(gigWithEvidence(undated)).role_evidence).toEqual(undated);
+  });
+
+  it("rejects role evidence with no quote or a malformed access date", () => {
+    const url = "https://example.com/board";
+    expect(GigSchema.safeParse(gigWithEvidence({ url, quote: "" })).success).toBe(false);
+    expect(
+      GigSchema.safeParse(gigWithEvidence({ url, quote: "A quote.", accessed: "20 Dec 2026" }))
+        .success,
+    ).toBe(false);
+  });
 });
