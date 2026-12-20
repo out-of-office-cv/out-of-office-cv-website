@@ -193,40 +193,39 @@ export function classifyDiff(before: Gig[], after: Gig[], commit: CommitMeta): A
   return events;
 }
 
+// `execSync` caps output at 1 MB by default, and data/gigs.json is past that.
+const GIT_OUTPUT_LIMIT = 256 * 1024 * 1024;
+
+function git(repoRoot: string, args: string): string {
+  return execSync(`git -C "${repoRoot}" ${args}`, {
+    encoding: "utf-8",
+    maxBuffer: GIT_OUTPUT_LIMIT,
+  });
+}
+
 export function loadActivityEvents(repoRoot: string): ActivityEvent[] {
   const filePath = "data/gigs.json";
-  const shallow = execSync(`git -C "${repoRoot}" rev-parse --is-shallow-repository`, {
-    encoding: "utf-8",
-  });
-  if (shallow.trim() === "true") {
+  if (git(repoRoot, "rev-parse --is-shallow-repository").trim() === "true") {
     throw new Error(
       "The activity log needs the full git history, and this clone is shallow. Run `git fetch --unshallow` (in CI, check out with `fetch-depth: 0`).",
     );
   }
-  const log = execSync(
-    `git -C "${repoRoot}" log --reverse '--pretty=format:%H\x1f%an\x1f%aI' -- ${filePath}`,
-    { encoding: "utf-8" },
-  );
-  const lines = log.trim().split("\n").filter(Boolean);
+  const log = git(repoRoot, `log --reverse '--pretty=format:%H\x1f%an\x1f%aI' -- ${filePath}`);
   const events: ActivityEvent[] = [];
-  let prevContent = "[]";
-  for (const line of lines) {
+  let before: Gig[] = [];
+  for (const line of log.trim().split("\n").filter(Boolean)) {
     const [sha, author, date] = line.split("\x1f");
-    let after: Gig[] = [];
+    let after: Gig[];
     try {
-      const out = execSync(`git -C "${repoRoot}" show ${sha}:${filePath}`, { encoding: "utf-8" });
-      after = JSON.parse(out);
-    } catch {
-      after = [];
-    }
-    let before: Gig[] = [];
-    try {
-      before = JSON.parse(prevContent);
-    } catch {
-      before = [];
+      after = JSON.parse(git(repoRoot, `show ${sha}:${filePath}`));
+    } catch (error) {
+      // A commit that left the file unparseable has no gigs to compare; the
+      // next good commit is diffed against the last good one.
+      if (!(error instanceof SyntaxError)) throw error;
+      continue;
     }
     events.push(...classifyDiff(before, after, { sha, author, date }));
-    prevContent = JSON.stringify(after);
+    before = after;
   }
   return events;
 }
