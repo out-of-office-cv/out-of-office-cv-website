@@ -59872,10 +59872,16 @@
     "sources": [
       "https://www.gg.gov.au/sites/default/files/2020-02/qb18_media_notes_-_am_m_-_z.pdf",
       "https://regionalaustralia.org.au/common/Uploaded%20files/Files/Annual%20Reports/RAI_AnnualReport_18-19_Final.pdf",
-      "https://latrobevalleyexpress.com.au/news/2018/06/10/a-legacy-stretching-from-canberra-to-the-kimberley/"
+      "https://latrobevalleyexpress.com.au/news/2018/06/10/a-legacy-stretching-from-canberra-to-the-kimberley/",
+      "http://web.archive.org/web/20250421075339/https://regionalaustralia.org.au/Web/About-Us/Board-and-Staff-Pages/Christian-Zahra.aspx"
     ],
     "pollie_slug": "christian-zahra",
-    "start_date": "2011-09-22"
+    "start_date": "2011-09-22",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The RAI 2018-19 annual report lists 'Christian John Zahra AM, Director, 22 September 2011' and says he represented McMillan in Federal Parliament 1998-2004. The Governor-General's Queen's Birthday 2018 media notes have 'Founding Director, Regional Australia Institute, since 2011'. RAI's archived April 2025 bio says he has served on the Board 'since its inception in 2011 and was appointed Chair in 2021'; I found no evidence of a departure, but RAI's live board pages returned 404, so his current status is not confirmed."
+    }
   },
   {
     "role": "Director",
@@ -59887,7 +59893,12 @@
     ],
     "pollie_slug": "christian-zahra",
     "start_date": "2007",
-    "end_date": "2011"
+    "end_date": "2011",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Queen's Birthday 2018 media notes, which identify him as 'Member for McMillan, 1998-2004', list 'Director, Government Relations Australia Advisory Pty Ltd, 2007-2011'. The RAI 2018-19 annual report supports the association but gives the title as 'Partner at Government Relations Australia'."
+    }
   },
   {
     "role": "Manager, Government Relations and Strategy",
@@ -59898,7 +59909,12 @@
     ],
     "pollie_slug": "christian-zahra",
     "start_date": "2005",
-    "end_date": "2007"
+    "end_date": "2007",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Queen's Birthday 2018 media notes, which identify him as 'Member for McMillan, 1998-2004', list 'Manager, Government Relations and Strategy, Loy Yang Power, 2005-2007'. This is the only source checked that names the role."
+    }
   },
   {
     "role": "Executive Director",
@@ -59910,7 +59926,12 @@
     ],
     "pollie_slug": "christian-zahra",
     "start_date": "2011",
-    "end_date": "2014"
+    "end_date": "2014",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Queen's Birthday 2018 media notes list 'Executive Director, Pacific Strategy Partners Pty Ltd, 2011-2014'. The RAI 2018-19 annual report's director biography also says he was formerly 'Executive Director at Pacific Strategy Partners'."
+    }
   },
   {
     "role": "Chair",
@@ -59923,7 +59944,12 @@
     ],
     "pollie_slug": "christian-zahra",
     "start_date": "2005",
-    "end_date": "2007"
+    "end_date": "2007",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Queen's Birthday 2018 media notes list 'Chairman, Victorian Sustainable Timber Industry Council (STIC), 2005-2007'. The Latrobe Valley Express (10 June 2018) says that following his electoral loss he became 'chairman of the Victorian Sustainable Timber Industry Council', and the Marist Schools Australia alumni page also names him as Chair."
+    }
   },
   {
     "role": "Member",
@@ -59935,7 +59961,12 @@
     ],
     "pollie_slug": "christian-zahra",
     "start_date": "2010",
-    "end_date": "2013"
+    "end_date": "2013",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Queen's Birthday 2018 media notes list 'Member, Federal Ministerial Advisory Council on Regional Australia, 2010-2013'. His archived RAI board bio also says he 'served on the Ministerial Advisory Council on Regional Australia'."
+    }
   },
   {
     "role": "Non-Executive Director",
@@ -59947,7 +59978,12 @@
     ],
     "pollie_slug": "christian-zahra",
     "start_date": "2011",
-    "end_date": "2012"
+    "end_date": "2012",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Queen's Birthday 2018 media notes list 'Non-Executive Director, Mary MacKillop Foundation, 2011-2012'. The Midland Express (13 June 2018), writing about the former Member for McMillan, says he 'has held the position of director of many foundations and corporations', including 'the Mary MacKillop Foundation'."
+    }
   },
   {
     "role": "Non-Executive Director",
@@ -59959,18 +59995,29 @@
     ],
     "pollie_slug": "christian-zahra",
     "start_date": "2012",
-    "end_date": "2014"
+    "end_date": "2014",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Queen's Birthday 2018 media notes list 'Non-Executive Director, Nyimarr Limited, 2012-2014'. The Marist Schools Australia alumni page also describes him as 'a Director of two Aboriginal organisations in the Kimberley, Waardi Limited and Nyimarr Limited'."
+    }
   },
   {
     "role": "Non-Executive Director",
     "organisation": "Waardi Limited",
     "category": "Nonprofit, NGO and Charity",
     "sources": [
-      "https://www.gg.gov.au/sites/default/files/2020-02/qb18_media_notes_-_am_m_-_z.pdf"
+      "https://www.gg.gov.au/sites/default/files/2020-02/qb18_media_notes_-_am_m_-_z.pdf",
+      "https://msa.edu.au/marist-alumni/2023/4/27/christian-zahra-am"
     ],
     "pollie_slug": "christian-zahra",
     "start_date": "2011",
-    "end_date": "2014"
+    "end_date": "2014",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Queen's Birthday 2018 media notes list 'Non-Executive Director, Waardi Limited, 2011-2014 and since 2018', so this record's dates match his first term; the later term is already a separate record in gigs.json. The Marist Schools Australia alumni page, added as a source, also names him as a Director of Waardi Limited."
+    }
   },
   {
     "role": "Director",
@@ -59982,7 +60029,12 @@
     ],
     "pollie_slug": "christian-zahra",
     "start_date": "2015",
-    "end_date": "2017"
+    "end_date": "2017",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Queen's Birthday 2018 media notes list 'Director, East Kimberley Job Pathways, 2015-2017'. The Midland Express (13 June 2018) also names East Kimberley Job Pathways among the bodies where he 'has held the position of director'."
+    }
   },
   {
     "role": "Director",
@@ -59995,7 +60047,12 @@
     ],
     "pollie_slug": "christian-zahra",
     "start_date": "2015",
-    "end_date": "2017"
+    "end_date": "2017",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Queen's Birthday 2018 media notes list 'Director, East Kimberley Aboriginal Development Corporation, 2015-2017'. The Latrobe Valley Express (10 June 2018) says he 'was also a director of the East Kimberley Aboriginal Development Corporation from 2015 to 2017', and the Midland Express also names the directorship."
+    }
   },
   {
     "role": "Director",
@@ -60006,7 +60063,12 @@
     ],
     "pollie_slug": "christian-zahra",
     "start_date": "2015",
-    "end_date": "2017"
+    "end_date": "2017",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Queen's Birthday 2018 media notes, which identify him as 'Member for McMillan, 1998-2004', list 'Director, East Kimberley Aboriginal Development Corporation Darwin Limited, 2015-2017' as a separate entry from the parent corporation. This is the only source checked that names the role."
+    }
   },
   {
     "role": "Director",
@@ -60017,7 +60079,12 @@
     ],
     "pollie_slug": "christian-zahra",
     "start_date": "2015",
-    "end_date": "2017"
+    "end_date": "2017",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Queen's Birthday 2018 media notes, which identify him as 'Member for McMillan, 1998-2004', list 'Director, Larrakia Darwin Hotel Partnership, 2015-2017'. This is the only source checked that names the role."
+    }
   },
   {
     "role": "Director",
@@ -60028,7 +60095,12 @@
     ],
     "pollie_slug": "christian-zahra",
     "start_date": "2016",
-    "end_date": "2017"
+    "end_date": "2017",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Queen's Birthday 2018 media notes, which identify him as 'Member for McMillan, 1998-2004', list 'Director, Bungle Bungle Guided Tours, 2016-2017'. This is the only source checked that names the role."
+    }
   },
   {
     "role": "Director",
@@ -60040,7 +60112,12 @@
       "https://www.uts.edu.au/research/centres/australia-china-relations-institute/about/advisory-board/warwick-smith"
     ],
     "pollie_slug": "warwick-smith",
-    "start_date": "2014-09-12"
+    "start_date": "2014-09-12",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The SGH Annual Report 2026 (ASX) lists 'The Hon. Warwick Smith AO, Director of SGH Limited - since 12 September 2014' and shows him as a current director. SGH's own board page gives the same appointment date, and the UTS bio ties the role to the former federal minister."
+    }
   },
   {
     "role": "Lead Independent Director",
@@ -60052,14 +60129,24 @@
       "https://www.jemena.com.au/news/mr_aug23/",
       "https://www.jemena.com.au/siteassets/asset-folder/documents/reports/sgspaa-group-accounts---31-dec-23.pdf"
     ],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The AALD bio calls the former federal minister 'the Lead Independent Director and Commonwealth Nominee of Jemena Pipeline and Energy', and EDP says 'non-executive and lead independent director of Jemena Energy'. Jemena's August 2023 release calls him its 'Independent Non-Executive Director', and the SGSPAA 2023 accounts list Warwick Leslie Smith as a director."
+    }
   },
   {
     "role": "Chair",
     "organisation": "Jemena Northern Gas Pipeline Pty Ltd",
     "category": "Energy (Renewables & Traditional)",
     "sources": ["https://edp.com/en/asia-pacific/singapore/business-advisory-committee-ws"],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "EDP's official Business Advisory Committee bio of the former federal minister says he is 'Chairman of Jemena Northern Gas Pipeline Pty Ltd', separately from his lead independent director role at Jemena Energy. This is the only source found for the chair title. Searches turned up no Jemena page naming the subsidiary's chair, and no start date."
+    }
   },
   {
     "role": "Chair",
@@ -60071,7 +60158,12 @@
       "https://edp.com/en/asia-pacific/singapore/business-advisory-committee-ws",
       "https://dragomanglobal.com/warwick-smith"
     ],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "UTS:ACRI says he 'holds the position of Chairman at both Ord Minnett and Wollar Solar'. AALD and EDP say the same, and Dragoman and the SGH Annual Report 2026 give the entity as 'Wollar Solar Finance'."
+    }
   },
   {
     "role": "Director",
@@ -60081,21 +60173,36 @@
       "https://dragomanglobal.com/warwick-smith",
       "https://announcements.asx.com.au/asxpdf/20260811/pdf/072m7w5dr14xl3.pdf"
     ],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The SGH Annual Report 2026 states 'Mr Smith is also a Director of Jemena Energy and Hive & Wellness (Capilano)'. Dragoman's bio of the former federal minister says the same."
+    }
   },
   {
     "role": "Member, Business Advisory Committee",
     "organisation": "EDP Asia-Pacific",
     "category": "Energy (Renewables & Traditional)",
     "sources": ["https://edp.com/en/asia-pacific/singapore/business-advisory-committee-ws"],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "EDP's Asia-Pacific site carries his profile under the heading 'Business Advisory Committee', describing 'Hon Warwick Smith AO, Former Federal Government Minister of Australia'."
+    }
   },
   {
     "role": "Chair",
     "organisation": "Australia-China Energy Transition Dialogue",
     "category": "Diplomacy & International Relations",
     "sources": ["https://edp.com/en/asia-pacific/singapore/business-advisory-committee-ws"],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "EDP's official bio of the former federal minister says 'He is also the Chairman of Ord Minnett, Wollar Solar and the Australia-China Energy Transition Dialogue'. A targeted search found no second source naming the Dialogue's chair, so this rests on EDP alone."
+    }
   },
   {
     "role": "Chair",
@@ -60106,7 +60213,12 @@
       "https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf",
       "https://www.uts.edu.au/research/centres/australia-china-relations-institute/about/advisory-board/warwick-smith"
     ],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ANZ's February 2018 media release says he 'will continue to serve as Board Director, ANZ China and Chair, ANZ Thailand'. The Governor-General's 2019 AO notes list 'Board Director and Chairman, ANZ Thailand'."
+    }
   },
   {
     "role": "Director",
@@ -60117,7 +60229,12 @@
       "https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf",
       "https://www.boaoforum.org/ljnh/en/2016anyjjb/22917.htm"
     ],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ANZ's February 2018 media release says he 'will continue to serve as Board Director, ANZ China', and the Governor-General's 2019 AO notes list 'Board Director, ANZ Bank China'. Other bios, including UTS and Boao, also describe him as its chairman."
+    }
   },
   {
     "role": "Chair, Global Engagement Committee",
@@ -60128,14 +60245,24 @@
       "https://www.aald.org/advisory-board/warwick-smith/"
     ],
     "pollie_slug": "warwick-smith",
-    "end_date": "2024-07"
+    "end_date": "2024-07",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The BCA release of 2 July 2024 says 'Mr Shaw replaces Warwick Smith AO, who will be retiring from the role as Chair' and calls him 'the longstanding Chair of the Global Engagement Committee'. This supports the recorded July 2024 end date."
+    }
   },
   {
     "role": "Chair, China Leadership Group",
     "organisation": "Business Council of Australia",
     "category": "Diplomacy & International Relations",
     "sources": ["https://www.energystoragehub.org.au/warwick-smith"],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ARC Research Hub for Integrated Energy Storage Solutions bio says he 'concurrently serves as Chairman of the China Leadership Group of the Business Council of Australia'. A targeted search found no BCA page using that group name. BCA does confirm he was the longstanding chair of its Global Engagement Committee."
+    }
   },
   {
     "role": "President",
@@ -60148,7 +60275,12 @@
     ],
     "pollie_slug": "warwick-smith",
     "start_date": "2003",
-    "end_date": "2006"
+    "end_date": "2006",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Foreign Minister's March 2017 release says he was previously 'President of the Australia-China Business Council'. The Australian Embassy in Beijing's 2011 release gives the dates as 2003 to 2006, though it uses the title 'Chairman'."
+    }
   },
   {
     "role": "Chair",
@@ -60160,7 +60292,12 @@
       "https://www.boaoforum.org/ljnh/en/2016anyjjb/22917.htm"
     ],
     "pollie_slug": "warwick-smith",
-    "end_date": "2016-04"
+    "end_date": "2016-04",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Asia Society Australia's release of 27 April 2016 thanks 'the outgoing Chairman The Hon Warwick Smith AM for over 15 years' dedicated service and leadership', which supports the end date. The Foreign Minister's 2017 release also calls him former 'Chairman of the Asia Society Australia'."
+    }
   },
   {
     "role": "Global Trustee",
@@ -60171,7 +60308,12 @@
       "https://www.aald.org/advisory-board/warwick-smith/",
       "https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf"
     ],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Asia Society Australia's April 2016 release says 'He remains a Global Trustee of Asia Society', and the 2019 AO notes list him as 'Global Trustee, Asia Society, current'. Later bios (AALD, UTS, EDP) say he 'was' a Global Trustee, so the role has ended, but no end date was found."
+    }
   },
   {
     "role": "Deputy Chair",
@@ -60180,7 +60322,12 @@
     "sources": ["https://china.embassy.gov.au/bjng/22092011release_en.html"],
     "pollie_slug": "warwick-smith",
     "start_date": "2003",
-    "end_date": "2009"
+    "end_date": "2009",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Australian Embassy in Beijing's 2011 release on his Australia-China Council appointment lists 'Deputy Chair of Asia Society (2003 - 2009)'. The release does not say whether this was the global body or the Australian centre."
+    }
   },
   {
     "role": "Member, Expert Committee on Financial Cooperation",
@@ -60192,14 +60339,27 @@
       "https://www.uts.edu.au/research/centres/australia-china-relations-institute/about/advisory-board/warwick-smith"
     ],
     "pollie_slug": "warwick-smith",
-    "start_date": "2015"
+    "start_date": "2015",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2019 AO notes list 'Expert Committee on Financial Cooperation, Asia, since 2015' directly under his Boao Forum entry. The Boao Forum's 2016 guest page says he 'is currently on the Expert Committee for Financial Co-Operation for BOAO', and UTS also lists the role."
+    }
   },
   {
     "role": "Founding Chair",
     "organisation": "China Matters",
     "category": "Diplomacy & International Relations",
-    "sources": ["https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf"],
-    "pollie_slug": "warwick-smith"
+    "sources": [
+      "https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf",
+      "https://web.archive.org/web/20170301080411/http://chinamatters.org.au/wp-content/uploads/2015/06/Dinner-remarks-Linda-Jakobson-China-Matters-21052015.pdf"
+    ],
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2019 AO notes list 'Founding Chair, China Matters'. Founder Linda Jakobson's May 2015 speech names him among 'the three individuals who later became the three other board directors of China Matters', which confirms the founding board seat but not the chair title. An archived board page from June 2016 shows Andrew Harding as chair, so his term had ended by then."
+    }
   },
   {
     "role": "Chair",
@@ -60208,21 +60368,42 @@
     "sources": ["https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf"],
     "pollie_slug": "warwick-smith",
     "start_date": "2002",
-    "end_date": "2005"
+    "end_date": "2005",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2019 AO notes list 'Past Chair, Global Foundation, 2002-2005', matching the record. Two web searches and a look at archived Global Foundation pages found no second source naming the chair for those years."
+    }
   },
   {
     "role": "Director",
     "organisation": "Foundation for Australian Studies in China",
     "category": "Education, Academia & Research",
-    "sources": ["https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf"],
-    "pollie_slug": "warwick-smith"
+    "sources": [
+      "https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf",
+      "https://web.archive.org/web/20170204040632/http://fasic.org.au/index.php/home/directors"
+    ],
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "FASIC's own archived 'Directors and Officers' page (February 2017) lists 'The Hon. Warwick Smith AM - Director', with a bio noting his federal ministerial career. The Governor-General's 2019 AO notes list 'Board Director, Foundation Australian Studies in China'."
+    }
   },
   {
     "role": "Member, Leadership Council",
     "organisation": "Australia-China Youth Dialogue",
     "category": "Diplomacy & International Relations",
-    "sources": ["https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf"],
-    "pollie_slug": "warwick-smith"
+    "sources": [
+      "https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf",
+      "https://static1.squarespace.com/static/54e44989e4b00c727dc67ca5/t/5c4c228f352f531fd26e7b2c/1548493481083/ACYD+-+Summary+Report+2018_v6-compressed.pdf"
+    ],
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Australia-China Youth Dialogue's 2018 summary report says 'The Leadership Council includes' and lists 'Hon. Warwick L. Smith'. The Governor-General's 2019 AO notes list 'Member, Leadership Council of the Australia-China Youth Dialogue'."
+    }
   },
   {
     "role": "President",
@@ -60230,21 +60411,36 @@
     "category": "Diplomacy & International Relations",
     "sources": ["https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf"],
     "pollie_slug": "warwick-smith",
-    "start_date": "2015"
+    "start_date": "2015",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2019 AO notes for The Honourable Warwick Leslie Smith list 'President, Yangtze River International Chamber of Commerce, since 2015'. An English-language search found no second source."
+    }
   },
   {
     "role": "Member, Advisory Council",
     "organisation": "Australian British Chamber of Commerce",
     "category": "Diplomacy & International Relations",
     "sources": ["https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf"],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2019 AO notes list 'Member, Advisory Council, Australian British Chamber of Commerce, current'."
+    }
   },
   {
     "role": "Governor",
     "organisation": "American Chamber of Commerce in Australia",
     "category": "Diplomacy & International Relations",
     "sources": ["https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf"],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2019 AO notes list 'Governor, American Chamber of Commerce Australia', as well as a separate current membership."
+    }
   },
   {
     "role": "Chair",
@@ -60252,35 +60448,60 @@
     "category": "Nonprofit, NGO and Charity",
     "sources": ["https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf"],
     "pollie_slug": "warwick-smith",
-    "start_date": "2015"
+    "start_date": "2015",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2019 AO notes list 'Chairman, Mustard Seed Institute, Rwanda, since 2015'. A targeted search found no second source naming him as chair."
+    }
   },
   {
     "role": "Chair, Advisory Board",
     "organisation": "Australian Centre on China in the World, Australian National University",
     "category": "Education, Academia & Research",
     "sources": ["https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf"],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2019 AO notes list 'Former Chair, Advisory Board, China in the World Centre, Australian National University'. The role had ended by June 2019, but no dates were found."
+    }
   },
   {
     "role": "Member, Board of Governors, Endowment for Excellence",
     "organisation": "Australian National University",
     "category": "Education, Academia & Research",
     "sources": ["https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf"],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2019 AO notes list 'Member, Board of Governors, Endowment for Excellence, Australian National University'."
+    }
   },
   {
     "role": "Chair, Advisory Committee, China Studies Centre",
     "organisation": "University of Sydney",
     "category": "Education, Academia & Research",
     "sources": ["https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf"],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2019 AO notes list 'Past Chair and Panel Member, Advisory Committee, China Studies Centre, University of Sydney'. The chair role had ended by June 2019. A search found no university page with dates."
+    }
   },
   {
     "role": "Chair, Advisory Group",
     "organisation": "University of Sydney/Tsinghua University",
     "category": "Education, Academia & Research",
     "sources": ["https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf"],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2019 AO notes list 'Chair, Advisory Group, University of Sydney/Tsinghua University'."
+    }
   },
   {
     "role": "Director",
@@ -60288,14 +60509,24 @@
     "category": "Politics, Campaigning & Party Operations",
     "sources": ["https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf"],
     "pollie_slug": "warwick-smith",
-    "start_date": "2017"
+    "start_date": "2017",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2019 AO notes list 'Director, Menzies Research Centre, since 2017', matching the recorded start date."
+    }
   },
   {
     "role": "Trustee, VisAsia",
     "organisation": "Art Gallery of New South Wales",
     "category": "Arts, Culture & Sport",
     "sources": ["https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf"],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2019 AO notes list 'Member and Trustee, VisAsia Committee, Art Gallery of NSW, current'."
+    }
   },
   {
     "role": "Chair",
@@ -60306,7 +60537,12 @@
       "https://www.nsw.gov.au/sites/default/files/2023-07/2015-11-Premier-Baird-China.pdf",
       "https://www.boaoforum.org/ljnh/en/2016anyjjb/22917.htm"
     ],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2019 AO notes list 'Chair, New South Wales Export and Investment Advisory Board, current'. The NSW Government's November 2015 China travel report names 'The Honourable Warwick Smith AM, Chair, NSW Export and Investment Advisory Panel', and the 2016 Boao bio also lists the chairmanship."
+    }
   },
   {
     "role": "Chair",
@@ -60317,13 +60553,21 @@
       "https://www.boaoforum.org/ljnh/en/2016anyjjb/22917.htm"
     ],
     "pollie_slug": "warwick-smith",
-    "start_date": "2015"
+    "start_date": "2015",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2019 AO notes list 'Chair, New South Wales Financial Services Knowledge Hub, since 2015'. The 2016 Boao bio says 'Chairman of the Financial Services Knowledge Hub'."
+    }
   },
   {
     "role": "Special Envoy, Trade and Investment",
     "organisation": "New South Wales Government",
     "category": "Government, Public Administration & Civil Service",
-    "sources": ["https://www.energystoragehub.org.au/warwick-smith"],
+    "sources": [
+      "https://www.energystoragehub.org.au/warwick-smith",
+      "https://www.nsw.gov.au/sites/default/files/2023-07/2017-12-Premier-Berejiklians-travel-to-China-and-the-Philippines.pdf"
+    ],
     "pollie_slug": "warwick-smith"
   },
   {
@@ -60336,14 +60580,27 @@
     ],
     "pollie_slug": "warwick-smith",
     "start_date": "2016-09",
-    "end_date": "2016-12"
+    "end_date": "2016-12",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The APO record of the government response says the review was commissioned in September 2016, 'The Hon Warwick L Smith AM was appointed as the Independent Reviewer' and his final report was provided in December 2016. The 2019 AO notes also list him as chair of the review in 2016."
+    }
   },
   {
     "role": "Member, Steering Committee",
     "organisation": "Joint Study on Aviation Capacity for the Sydney Region",
     "category": "Government, Public Administration & Civil Service",
-    "sources": ["https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf"],
-    "pollie_slug": "warwick-smith"
+    "sources": [
+      "https://www.gg.gov.au/sites/default/files/2019-06/ad19_-media_notes_-_ao.pdf",
+      "https://web.archive.org/web/20200302000005/https://www.westernsydneyairport.gov.au/sites/default/files/sydney_aviation_capacity.pdf"
+    ],
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Joint Study report lists The Hon Warwick Smith AM under Steering Committee members, describing him as a former member of the House of Representatives 'appointed in his individual capacity to the Steering Committee'. The 2019 AO notes list the role against 2012, the year of the report. No appointment date was found, so the dates are left blank."
+    }
   },
   {
     "role": "Chair",
@@ -60354,51 +60611,100 @@
       "https://www.boaoforum.org/ljnh/en/2016anyjjb/22917.htm",
       "https://www.energystoragehub.org.au/warwick-smith"
     ],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2019 AO notes list 'Chair, Flagship Property Group, current', and the 2016 Boao bio says 'Chairman of the Flagship Property Group'. The energy storage hub bio says 'Formerly, Chairman of the Flagship Property Group', so the role has ended, but no end date was found."
+    }
   },
   {
     "role": "Director of Global Strategy",
     "organisation": "Shanghai Shenglong Investment Group",
     "category": "Financial Services and Banking",
     "sources": ["https://www.energystoragehub.org.au/warwick-smith"],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ARC Research Hub for Integrated Energy Storage Solutions bio says he is 'Executive Chairman of AL Capital and Aqualand Australia and Director of Global Strategy, Shanghai Shenglong Investment Group Limited'. Two searches found no second source for this exact title. Aqualand's own site confirms the related Aqualand and AL Capital chairmanships."
+    }
   },
   {
     "role": "Director",
     "organisation": "Coates Hire",
     "category": "Professional Services & Management Consulting",
-    "sources": ["https://www.energystoragehub.org.au/warwick-smith"],
-    "pollie_slug": "warwick-smith"
+    "sources": [
+      "https://www.energystoragehub.org.au/warwick-smith",
+      "https://announcements.asx.com.au/asxpdf/20180917/pdf/43ydhqk5jt2851.pdf"
+    ],
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Magnis Resources Annual Report 2018 (ASX) says he is currently 'a director of Coates Hire, ANZ Bank China and Chair of ANZ Bank Thailand'. The energy storage hub bio says he was formerly 'a Board Director for Coates Hire and Magnis Energy Technologies Ltd'."
+    }
   },
   {
     "role": "Director",
     "organisation": "Magnis Energy Technologies",
     "category": "Natural Resources (Mining, Oil & Gas)",
-    "sources": ["https://www.energystoragehub.org.au/warwick-smith"],
-    "pollie_slug": "warwick-smith"
+    "sources": [
+      "https://www.energystoragehub.org.au/warwick-smith",
+      "https://announcements.asx.com.au/asxpdf/20180917/pdf/43ydhqk5jt2851.pdf",
+      "https://announcements.asx.com.au/asxpdf/20191224/pdf/44cwc68q46nd49.pdf"
+    ],
+    "pollie_slug": "warwick-smith",
+    "start_date": "2018-09-07",
+    "end_date": "2020-01-01",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Magnis Annual Report 2018 states 'The Hon. Warwick Smith was appointed as Non-Executive Director on 7 September 2018'. Its December 2019 ASX announcement says 'with the effective date of 1 January 2020, that The Hon. Warwick Smith AO, will resign as a Non-Executive Director'. Both missing dates are added from these filings."
+    }
   },
   {
     "role": "Chair, Industry Advisory Board",
     "organisation": "ARC Research Hub for Integrated Energy Storage Solutions",
     "category": "Education, Academia & Research",
     "sources": ["https://www.energystoragehub.org.au/warwick-smith"],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ARC Research Hub for Integrated Energy Storage Solutions' own site lists 'Warwick Smith, Chairman, Industry Advisory Board', with a bio describing his time as a federal government minister."
+    }
   },
   {
     "role": "Fellow",
     "organisation": "Australian Institute of International Affairs",
     "category": "Diplomacy & International Relations",
     "sources": [
-      "https://www.uts.edu.au/research/centres/australia-china-relations-institute/about/advisory-board/warwick-smith"
+      "https://www.uts.edu.au/research/centres/australia-china-relations-institute/about/advisory-board/warwick-smith",
+      "https://www.internationalaffairs.org.au/?p=573"
     ],
-    "pollie_slug": "warwick-smith"
+    "pollie_slug": "warwick-smith",
+    "start_date": "2021",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Australian Institute of International Affairs' own Fellows page lists 'The Honourable Warwick Smith AO' under 'Fellows 2021', which supplies the missing start date. His UTS:ACRI profile is headed 'Fellow, Australian Institute of International Affairs'."
+    }
   },
   {
     "role": "Member, Advisory Board",
     "organisation": "Australian American Leadership Dialogue",
     "category": "Diplomacy & International Relations",
-    "sources": ["https://www.aald.org/advisory-board/"],
-    "pollie_slug": "warwick-smith"
+    "sources": [
+      "https://www.aald.org/advisory-board/",
+      "https://www.aald.org/advisory-board/warwick-smith/"
+    ],
+    "pollie_slug": "warwick-smith",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Australian American Leadership Dialogue's Advisory Board page lists 'Hon Warwick Smith AO'. His linked AALD profile identifies him as the former federal government minister with a 15-year parliamentary career."
+    }
   },
   {
     "role": "Patron",
