@@ -7,22 +7,39 @@ import SiteFooter from "../components/SiteFooter.astro";
 interface Props {
   title?: string;
   description?: string;
+  /** Markdown pages reach the layout through their frontmatter. */
+  frontmatter?: { title?: string; description?: string };
+  /** Set on pages that show portraits, which are served by the APH. */
+  preconnectPhotos?: boolean;
 }
 
-const { title, description } = Astro.props;
-const siteTitle = title ? `${title} | Out of Office CV` : "Out of Office CV";
-const siteDescription = description || "A record of what Australian ex-parliamentarians do next.";
+const SITE_NAME = "Out of Office CV";
+
+const { frontmatter, preconnectPhotos = false } = Astro.props;
+const title = Astro.props.title ?? frontmatter?.title;
+const description =
+  Astro.props.description ??
+  frontmatter?.description ??
+  "A record of what Australian ex-parliamentarians do next.";
+const pageTitle = title ? `${title} | ${SITE_NAME}` : SITE_NAME;
+const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
 
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{siteTitle}</title>
-    <meta name="description" content={siteDescription} />
-    <link rel="canonical" href="https://www.outofoffice.cv" />
-    <link rel="preconnect" href="https://www.aph.gov.au" crossorigin />
-    <Font cssVariable="--font-serif" preload />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title ?? SITE_NAME} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    {preconnectPhotos && <link rel="preconnect" href="https://www.aph.gov.au" />}
+    <Font cssVariable="--font-serif" preload={[{ style: "normal" }]} />
     <Font cssVariable="--font-sans" preload />
   </head>
   <body>

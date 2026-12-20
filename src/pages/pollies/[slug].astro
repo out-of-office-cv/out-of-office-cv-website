@@ -16,9 +16,14 @@ export async function getStaticPaths() {
 
 const { pollie } = Astro.props;
 const hasUnverified = pollie.gigs.some((g) => g.verification?.decision !== "verified");
+const seat =
+  pollie.house === "senate"
+    ? `Senator for ${pollie.state}`
+    : `MP for ${[pollie.division, pollie.state].filter(Boolean).join(", ")}`;
+const description = `What ${pollie.name}, former ${pollie.party.trim()} ${seat}, has done since leaving parliament, with sources.`;
 ---
 
-<BaseLayout title={pollie.name}>
+<BaseLayout title={pollie.name} description={description} preconnectPhotos>
   <PollieSearch client:visible />
   <PollieHeader
     name={pollie.name}
