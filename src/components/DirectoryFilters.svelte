@@ -1,6 +1,7 @@
 <script lang="ts">
+  import { onMount } from "svelte";
   import type { House } from "../types";
-  import { getPartyColour } from "../utils/pollie";
+  import PollieCombobox, { type PollieOption } from "./PollieCombobox.svelte";
 
   interface Props {
     decades: string[];
@@ -10,14 +11,11 @@
 
   let { decades, states, parties }: Props = $props();
 
-  interface SearchEntry {
-    slug: string;
-    name: string;
-    party: string;
-    house: House;
-    division: string;
-    state: string;
-    searchText: string;
+  interface Entry {
+    el: HTMLLIElement;
+    section: HTMLElement;
+    pollie: PollieOption;
+    text: string;
   }
 
   let searchInput = $state("");
@@ -25,105 +23,53 @@
   let stateFilter = $state("");
   let partyFilter = $state("");
   let decadeFilter = $state("");
-  let searchOpen = $state(false);
-  let highlightedIndex = $state(-1);
+  let shown = $state<number>();
 
-  let searchIndex = $state<SearchEntry[]>([]);
+  // The directory is server-rendered; the entries are read back from it so the
+  // page does not carry a second copy of the data as island props.
+  let entries = $state.raw<Entry[]>([]);
+  const options = $derived(entries.map((entry) => entry.pollie));
 
-  let entryEls: HTMLLIElement[] = [];
-  let sectionEls: HTMLElement[] = [];
+  const hasActiveFilters = $derived(
+    !!(searchInput || houseFilter || stateFilter || partyFilter || decadeFilter),
+  );
 
-  function buildIndex() {
-    if (typeof document === "undefined") return;
-    entryEls = Array.from(document.querySelectorAll<HTMLLIElement>(".decade-section .entry"));
-    sectionEls = Array.from(document.querySelectorAll<HTMLElement>(".decade-section"));
-    searchIndex = entryEls.map((el) => {
-      const a = el.querySelector("a");
-      const slug = a?.getAttribute("href")?.split("/")[2] ?? "";
-      const name = el.querySelector(".entry-name")?.textContent?.trim() || "";
-      const party = el.dataset.party || "";
-      const house = (el.dataset.house || "reps") as House;
-      const division = el.querySelector(".entry-location")?.textContent?.trim() || "";
-      const state = el.dataset.state || "";
-      return {
-        slug,
-        name,
-        party,
-        house,
-        division: division.split(",")[0]?.trim() || "",
-        state,
-        searchText: `${name} ${division} ${state} ${party}`.toLowerCase(),
-      };
-    });
+  function readEntry(el: HTMLLIElement): Entry {
+    const section = el.closest<HTMLElement>(".decade-section")!;
+    const name = el.querySelector(".entry-name")!.textContent.trim();
+    const { slug = "", party = "", house, state = "", division = "" } = el.dataset;
+    return {
+      el,
+      section,
+      pollie: { slug, name, party, house: house as House, division, state },
+      text: `${name} ${division} ${state} ${party}`.toLowerCase(),
+    };
   }
 
   function applyFilters() {
-    if (entryEls.length === 0) return;
     const query = searchInput.toLowerCase().trim();
-    const sectionVisible = new Map<HTMLElement, number>();
-    for (const section of sectionEls) sectionVisible.set(section, 0);
+    const perSection = new Map<HTMLElement, number>();
 
-    for (let i = 0; i < entryEls.length; i++) {
-      const el = entryEls[i];
-      const entry = searchIndex[i];
-      const section = el.closest<HTMLElement>(".decade-section");
-      const sectionDecade = section?.dataset.decade || "";
-
-      let visible = true;
-      if (decadeFilter && sectionDecade !== decadeFilter) visible = false;
-      if (visible && houseFilter && entry.house !== houseFilter) visible = false;
-      if (visible && stateFilter && entry.state !== stateFilter) visible = false;
-      if (visible && partyFilter && entry.party !== partyFilter) visible = false;
-      if (visible && query && !entry.searchText.includes(query)) visible = false;
-
+    for (const { el, section, pollie, text } of entries) {
+      const visible =
+        (!decadeFilter || section.dataset.decade === decadeFilter) &&
+        (!houseFilter || pollie.house === houseFilter) &&
+        (!stateFilter || pollie.state === stateFilter) &&
+        (!partyFilter || pollie.party === partyFilter) &&
+        (!query || text.includes(query));
       el.hidden = !visible;
-      if (visible && section) sectionVisible.set(section, (sectionVisible.get(section) || 0) + 1);
+      perSection.set(section, (perSection.get(section) ?? 0) + (visible ? 1 : 0));
     }
 
-    let anyVisible = false;
-    for (const [section, count] of sectionVisible) {
+    let total = 0;
+    for (const [section, count] of perSection) {
+      total += count;
       section.hidden = count === 0;
-      if (count > 0) anyVisible = true;
-      const countEl = section.querySelector("[data-visible-count]");
-      const labelEl = section.querySelector("[data-entry-label]");
-      if (countEl) countEl.textContent = String(count);
-      if (labelEl) labelEl.textContent = count === 1 ? "entry" : "entries";
+      section.querySelector("[data-visible-count]")!.textContent = String(count);
+      section.querySelector("[data-entry-label]")!.textContent = count === 1 ? "entry" : "entries";
     }
-    showEmptyState(!anyVisible);
-  }
-
-  function showEmptyState(show: boolean) {
-    if (typeof document === "undefined") return;
-    const el = document.querySelector<HTMLElement>(".empty-state");
-    if (el) el.hidden = !show;
-  }
-
-  let searchResults = $derived.by(() => {
-    const query = searchInput.toLowerCase().trim();
-    if (!query) return [];
-    return searchIndex.filter((p) => p.searchText.includes(query)).slice(0, 20);
-  });
-
-  function handleSearchKeydown(e: KeyboardEvent) {
-    if (!searchOpen) return;
-    if (e.key === "ArrowDown") {
-      e.preventDefault();
-      highlightedIndex = Math.min(highlightedIndex + 1, searchResults.length - 1);
-    } else if (e.key === "ArrowUp") {
-      e.preventDefault();
-      highlightedIndex = Math.max(highlightedIndex - 1, 0);
-    } else if (e.key === "Enter" && highlightedIndex >= 0) {
-      e.preventDefault();
-      window.location.href = `/pollies/${searchResults[highlightedIndex].slug}/`;
-    } else if (e.key === "Escape") {
-      searchOpen = false;
-    }
-  }
-
-  function handleSearchInput() {
-    searchOpen = searchInput.trim().length > 0;
-    highlightedIndex = -1;
-    applyFilters();
+    document.querySelector<HTMLElement>(".empty-state")!.hidden = total > 0;
+    shown = total;
   }
 
   function clearFilters() {
@@ -133,23 +79,15 @@
     partyFilter = "";
     decadeFilter = "";
     applyFilters();
+    // The Clear button is about to unmount; keep focus in the controls.
+    document.getElementById("pollie-search")?.focus();
   }
 
-  let hasActiveFilters = $derived(
-    !!(searchInput || houseFilter || stateFilter || partyFilter || decadeFilter),
-  );
-
-  function markerClass(party: string): string {
-    const colour = getPartyColour(party);
-    return `marker marker-${colour || "default"}`;
-  }
-
-  function houseClass(house: House): string {
-    return `marker marker-${house}`;
-  }
-
-  $effect(() => {
-    buildIndex();
+  onMount(() => {
+    entries = Array.from(
+      document.querySelectorAll<HTMLLIElement>(".decade-section .entry"),
+      readEntry,
+    );
   });
 </script>
 
@@ -157,64 +95,15 @@
   <h2 class="directory-heading">The directory</h2>
 
   <div class="search-wrapper">
-    <label for="pollie-search" class="visually-hidden">
-      Search politicians by name, electorate, state or party
-    </label>
-    <!-- svelte-ignore a11y_role_supports_aria_props -->
-    <input
+    <PollieCombobox
       id="pollie-search"
-      type="text"
-      bind:value={searchInput}
-      oninput={handleSearchInput}
-      onkeydown={handleSearchKeydown}
-      onfocusin={() => {
-        if (searchInput.trim()) searchOpen = true;
-      }}
-      onfocusout={() => {
-        setTimeout(() => (searchOpen = false), 150);
-      }}
+      label="Search politicians by name, electorate, state or party"
       placeholder="Search by name, electorate, state or party"
-      class="search-input"
-      role="combobox"
-      aria-expanded={searchOpen}
-      aria-controls="pollie-search-listbox"
-      aria-autocomplete="list"
-      aria-activedescendant={highlightedIndex >= 0
-        ? `pollie-option-${highlightedIndex}`
-        : undefined}
+      {options}
+      large
+      bind:value={searchInput}
+      oninput={applyFilters}
     />
-    {#if searchOpen && searchInput.trim()}
-      <ul id="pollie-search-listbox" class="combobox-content" role="listbox">
-        {#each searchResults as pollie, i (pollie.slug)}
-          <li
-            id={`pollie-option-${i}`}
-            role="option"
-            class="combobox-item"
-            class:highlighted={i === highlightedIndex}
-            aria-selected={i === highlightedIndex}
-            onmousedown={() => {
-              window.location.href = `/pollies/${pollie.slug}/`;
-            }}
-            onmouseenter={() => {
-              highlightedIndex = i;
-            }}
-          >
-            <span class="combobox-name">{pollie.name}</span>
-            <span class="combobox-meta">
-              <span class={markerClass(pollie.party)}>{pollie.party}</span>
-              <span class={houseClass(pollie.house)}>
-                {pollie.house === "senate" ? "Senator" : "MP"}
-              </span>
-              <span class="combobox-location">
-                {pollie.division || pollie.state}{pollie.division ? `, ${pollie.state}` : ""}
-              </span>
-            </span>
-          </li>
-        {:else}
-          <li class="combobox-empty">No politicians found</li>
-        {/each}
-      </ul>
-    {/if}
   </div>
 
   <div class="filter-row">
@@ -267,9 +156,13 @@
     </select>
 
     {#if hasActiveFilters}
-      <button type="button" class="btn-link clear-link" onclick={clearFilters}> Clear </button>
+      <button type="button" class="btn-link clear-link" onclick={clearFilters}>Clear</button>
     {/if}
   </div>
+
+  <p class="visually-hidden" role="status">
+    {#if shown !== undefined}{shown} {shown === 1 ? "entry" : "entries"} shown{/if}
+  </p>
 </search>
 
 <style>
@@ -280,100 +173,16 @@
     border-bottom: 1px solid var(--color-rule);
   }
 
+  .search-wrapper {
+    margin-bottom: var(--space-md);
+  }
+
   .directory-heading {
     margin-top: 0;
     margin-bottom: var(--space-md);
     font-size: var(--text-h2);
     font-weight: 600;
     letter-spacing: -0.005em;
-  }
-
-  .search-wrapper {
-    position: relative;
-    margin-bottom: var(--space-md);
-  }
-
-  .search-input {
-    width: 100%;
-    font-family: var(--font-serif-stack);
-    font-size: 1.2rem;
-    font-style: italic;
-    padding: var(--space-sm) 0;
-    background: transparent;
-    color: var(--color-ink);
-    border: none;
-    border-bottom: 1px solid var(--color-rule-strong);
-    border-radius: 0;
-    box-shadow: none;
-    transition: border-bottom-color var(--dur-fast) var(--ease-out);
-  }
-
-  .search-input::placeholder {
-    color: var(--color-ink-3);
-    font-style: italic;
-  }
-
-  .search-input:focus {
-    border-bottom-color: var(--color-accent);
-    box-shadow: 0 1px 0 0 var(--color-accent);
-  }
-
-  .combobox-content {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    background: var(--color-paper);
-    border: 1px solid var(--color-rule-strong);
-    border-top: none;
-    max-height: 22rem;
-    overflow-y: auto;
-    z-index: 100;
-  }
-
-  .combobox-item {
-    padding: var(--space-sm) var(--space-md);
-    cursor: pointer;
-    border-bottom: 1px solid var(--color-rule);
-    display: grid;
-    gap: 0.2rem;
-    transition: background var(--dur-fast) var(--ease-out);
-  }
-
-  .combobox-item:last-child {
-    border-bottom: none;
-  }
-
-  .combobox-item.highlighted {
-    background: var(--color-paper-tint);
-  }
-
-  .combobox-name {
-    font-family: var(--font-serif-stack);
-    font-weight: 600;
-    color: var(--color-ink);
-  }
-
-  .combobox-meta {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: var(--space-xs);
-    font-family: var(--font-sans-stack);
-    font-size: var(--text-meta);
-  }
-
-  .combobox-location {
-    color: var(--color-ink-3);
-  }
-
-  .combobox-empty {
-    padding: var(--space-md);
-    font-style: italic;
-    color: var(--color-ink-3);
   }
 
   .filter-row {

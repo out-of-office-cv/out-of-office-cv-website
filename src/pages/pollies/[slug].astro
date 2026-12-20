@@ -3,7 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import PollieHeader from "../../components/PollieHeader.astro";
 import GigList from "../../components/GigList.astro";
 import VerificationNote from "../../components/VerificationNote.astro";
-import PollieSearch from "../../components/PollieSearch.svelte";
+import PollieCombobox from "../../components/PollieCombobox.svelte";
 import { getCollection } from "astro:content";
 import { formatDate, timeAgo } from "../../utils";
 export async function getStaticPaths() {
@@ -24,7 +24,15 @@ const description = `What ${pollie.name}, former ${pollie.party.trim()} ${seat},
 ---
 
 <BaseLayout title={pollie.name} description={description} preconnectPhotos>
-  <PollieSearch client:visible />
+  <search class="jump">
+    <PollieCombobox
+      id="pollie-jump"
+      label="Jump to another politician"
+      placeholder="Jump to another politician…"
+      src="/pollies-index.json"
+      client:idle
+    />
+  </search>
   <PollieHeader
     name={pollie.name}
     division={pollie.division}
@@ -38,3 +46,11 @@ const description = `What ${pollie.name}, former ${pollie.party.trim()} ${seat},
   {hasUnverified && <VerificationNote />}
   <GigList gigs={pollie.gigs} />
 </BaseLayout>
+
+<style>
+  .jump {
+    display: block;
+    margin-bottom: var(--space-xl);
+    max-width: 34rem;
+  }
+</style>
