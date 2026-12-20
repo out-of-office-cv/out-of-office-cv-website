@@ -23,7 +23,7 @@ const sorted = events.toSorted((a, b) => Date.parse(b.date) - Date.parse(a.date)
 
 <ol class="event-list" role="list">
   {sorted.map((e) => <li class="event" data-action={e.action} data-by={e.by}>
-    <time class="event-date" datetime={e.date}>{e.date.slice(0, 10)}</time>
+    <time class="event-date">{e.date.slice(0, 10)}</time>
     <a class="event-pollie" href={`/pollies/${e.pollie_slug}/`}>{e.pollie_name}</a>
     <span class="event-gig">{e.role} @ {e.organisation}</span>
     <span class={`event-action action-${e.action}`}>{e.action}</span>

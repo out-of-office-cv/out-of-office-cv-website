@@ -56,6 +56,16 @@ describe("pollie page generation", () => {
     expect(content).toMatch(/\d+ years? ago/);
   });
 
+  it("splits the activity log by year, with the latest year at /activity/", () => {
+    const latest = readFileSync(resolve(distDir, "activity/index.html"), "utf-8");
+    expect(latest).toContain('href="/activity/2025/"');
+
+    const earlier = readFileSync(resolve(distDir, "activity/2025/index.html"), "utf-8");
+    const years = Array.from(earlier.matchAll(/<time class="event-date">(\d{4})-/g), (m) => m[1]);
+    expect(years.length).toBeGreaterThan(0);
+    expect(new Set(years)).toEqual(new Set(["2025"]));
+  });
+
   it("generates correct number of pollie pages", () => {
     const dirs = readdirSync(distPolliesDir, { withFileTypes: true }).filter((d) =>
       d.isDirectory(),
