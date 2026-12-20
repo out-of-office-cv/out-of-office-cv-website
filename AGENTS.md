@@ -15,6 +15,14 @@ The scripts are in `package.json` (`pnpm lint` runs oxlint, then stylelint).
 CI (`.github/workflows/deploy.yml`) runs typecheck, lint, format:check and test
 before building.
 
+`pnpm typecheck` is `svelte-check` on TypeScript 7, covering `.ts`, `.astro` and
+`.svelte` through the content mappers in `tsconfig.json`. A Svelte island that
+takes no props must still declare `$props()` as `GigEntryForm.svelte` does, or
+the check rejects its `client:*` directive.
+
+The build reads the full git history of `data/gigs.json` for the activity page
+and throws on a shallow clone.
+
 ## Scripts
 
 - `pnpm fetch-pollies` --- fetch pollie data from APH Parliamentary Handbook API
@@ -55,5 +63,5 @@ The two main types in this site's data model are `Pollie` (a politician) and
 `src/types.ts`.
 
 `data/` holds `pollies.csv` (from the APH Parliamentary Handbook API),
-`gigs.json` (post-office roles), `gigs.ts` (typed re-export as `Gig[]`) and
-`gigs-schema.ts` (Zod schema for gig validation).
+`gigs.json` (post-office roles) and `gigs-schema.ts` (Zod schema for gig
+validation).
