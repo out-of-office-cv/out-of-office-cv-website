@@ -60447,5 +60447,2834 @@
     "pollie_slug": "karin-sowada",
     "start_date": "1999",
     "end_date": "1999"
+  },
+  {
+    "role": "Patron",
+    "organisation": "Pittwater RSL Sub-Branch",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://irp.cdn-website.com/e804aa86/files/uploaded/-55+-+Nov+2026.pdf",
+      "https://irp.cdn-website.com/e804aa86/files/uploaded/-47_-_Apr_2025.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://irp.cdn-website.com/e804aa86/files/uploaded/-55+-+Nov+2026.pdf",
+      "quote": "The Hon. Bronwyn Bishop AO, Patron, Pittwater RSL sub-Branch",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "bronwyn-bishop",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The sub-Branch's own newsletter No. 55 (November 2026, page 1) lists \"The Hon. Bronwyn Bishop AO, Patron, Pittwater RSL sub-Branch\" among Remembrance Day attendees. Newsletter No. 47 (April 2025) also lists \"The Hon. Bronwyn Bishop AO, Patron\" at its 24 February 2025 Purple Poppy Day service. The honorifics match the former Speaker, whose seat of Mackellar covered the area. Start date unknown: issues from April 2024 and January 2025 name her without the title, and no appointment notice was found."
+    }
+  },
+  {
+    "role": "Panel Member, Review of Funding for Schooling (Gonski Review)",
+    "organisation": "Australian Government",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://education.gov.au/download/1307/review-funding-schooling-final-report-december-2011/1280/document/pdf",
+      "https://cabinet.qld.gov.au/documents/2011/mar/review%20of%20funding%20for%20school/Attachments/Review%20EmergingIssuesPaper.pdf",
+      "https://www.parliament.wa.gov.au/WebCMS/webcms.nsf/resources/file-pw---fs---carmen-lawrence/$file/Fact%20Sheets%20Women's%20First%20Portraits%20Carmen%20Lawrence%20September%202022.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://education.gov.au/download/1307/review-funding-schooling-final-report-december-2011/1280/document/pdf",
+      "quote": "I also express my gratitude to my colleagues on the panel; Ken Boston AO, Kathryn Greiner AO, Carmen Lawrence, Bill Scales AO, and Peter Tannock AM.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "carmen-lawrence",
+    "start_date": "2010",
+    "end_date": "2011-12",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The December 2011 final report (education.gov.au) lists her on the expert panel and identifies her as 'Director of the Centre for the Study of Social Change ... University of Western Australia and former Federal Minister and Premier of Western Australia'. Quote confirmed on the page. The review was initiated on 15 April 2010."
+    }
+  },
+  {
+    "role": "Chair, Independent Review of Public Education in Western Australia",
+    "organisation": "State School Teachers' Union of Western Australia",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.sstuwa.org.au/campaigns-home/review/facing-facts-western-teacher-articles/facing-facts-where-we-started",
+      "https://www.sstuwa.org.au/campaigns-home/review",
+      "https://www.sstuwa.org.au/pdfgenerate/9885",
+      "https://www.parliament.wa.gov.au/parliament/library/MPHistoricalData.nsf/(Lookup)/A020FE99CBD01DA1482577E50028A6AD"
+    ],
+    "role_evidence": {
+      "url": "https://www.sstuwa.org.au/campaigns-home/review/facing-facts-western-teacher-articles/facing-facts-where-we-started",
+      "quote": "has appointed Dr Carmen Lawrence to head an independent review into the issues currently being faced by the public education system in WA.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "carmen-lawrence",
+    "start_date": "2022-10-10",
+    "end_date": "2023-11",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "SSTUWA's own page says it 'has appointed Dr Carmen Lawrence to head an independent review' and describes her as 'a former Premier and Education Minister'; its later summary lists 'Dr Carmen Lawrence AO, Chair'. The WA Parliament biographical register also records 'Chair, independent inquiry into the state of public education in WA. Announced 10 October 2022'."
+    }
+  },
+  {
+    "role": "Chair, Positive Ageing Alliance",
+    "organisation": "COTA WA",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.cotawa.org.au/media-statement-emeritus-professor-carmen-lawrence-ao-appointed-chair-cota-wa-positive-ageing-alliance-2022/"
+    ],
+    "role_evidence": {
+      "url": "https://www.cotawa.org.au/media-statement-emeritus-professor-carmen-lawrence-ao-appointed-chair-cota-wa-positive-ageing-alliance-2022/",
+      "quote": "is delighted to announce the appointment of Emerita Professor Carmen Lawrence AO as the new Chair of the Positive Ageing Alliance.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "carmen-lawrence",
+    "start_date": "2022-09",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "COTA WA media statement of 13 September 2022 announces 'the appointment of Emerita Professor Carmen Lawrence AO as the new Chair of the Positive Ageing Alliance' and identifies her as Australia's first female State Premier. This is a separate, earlier position from the existing Chair @ COTA WA gig (August 2024): the statement names a different person as COTA WA board chair."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Rio Tinto WA Future Fund",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.businessnews.com.au/article/Carmen-Lawrence-joins-Rios-Future-Fund",
+      "https://www.businessnews.com.au/article/Appointments-Lawrence-to-Rio-Tinto-board"
+    ],
+    "role_evidence": {
+      "url": "https://www.businessnews.com.au/article/Carmen-Lawrence-joins-Rios-Future-Fund",
+      "quote": "Former Western Australian Premier Carmen Lawrence has today been appointed to the board of the Rio Tinto WA Future Fund, replacing founding board member Kerry Sanderson.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "carmen-lawrence",
+    "start_date": "2008-11-25",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Business News, 25 November 2008: 'Former Western Australian Premier Carmen Lawrence has today been appointed to the board of the Rio Tinto WA Future Fund, replacing founding board member Kerry Sanderson.' The quote is in the free preview. Found no source for an end date."
+    }
+  },
+  {
+    "role": "Advisory Board Member",
+    "organisation": "National Centre for Student Equity in Higher Education",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.acses.edu.au/hon-fred-chaney-ao-chair-national-centre-student-equity-board/",
+      "https://www.acses.edu.au/app/uploads/2015/12/NCSEHE-Annual-Report-2015-Final-Web-Copy.pdf",
+      "https://www.acses.edu.au/app/uploads/2022/08/2021-Annual-Report-Accessible-Final.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.acses.edu.au/hon-fred-chaney-ao-chair-national-centre-student-equity-board/",
+      "quote": "Other NCSEHE Board members include: Professor Bruce Chapman, Professor of Economics and Director of Policy Impact, Australian National University Winthrop Professor Carmen Lawrence, School of Psychology, The University of Western Australia",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "carmen-lawrence",
+    "start_date": "2013-07",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The centre's announcement of 18 July 2013 lists 'Winthrop Professor Carmen Lawrence, School of Psychology, The University of Western Australia' among its Board members. The 2015 annual report lists her on the Advisory Board and identifies her as the first woman Premier; the 2021 annual report still lists her."
+    }
+  },
+  {
+    "role": "Interim Chair, Advisory Board",
+    "organisation": "National Centre for Student Equity in Higher Education",
+    "category": "Education, Academia & Research",
+    "sources": ["https://www.acses.edu.au/app/uploads/2016/08/2015-16-NCSEHE-Annual-Report.pdf"],
+    "role_evidence": {
+      "url": "https://www.acses.edu.au/app/uploads/2016/08/2015-16-NCSEHE-Annual-Report.pdf",
+      "quote": "Professor Carmen Lawrence, School of Psychology, University of Western Australia (Interim Chair)",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "carmen-lawrence",
+    "start_date": "2015",
+    "end_date": "2016",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The 2015-16 NCSEHE annual report lists 'Professor Carmen Lawrence ... (Interim Chair)' and identifies her as the first woman Premier of a State. Her signed chair's report says 'As Interim Chair, I have overseen three NCSEHE Advisory Board meetings held on 17 July 2015, 4 December 2015 and 8 April 2016'. Distinct from her ordinary membership (candidate 4)."
+    }
+  },
+  {
+    "role": "International Advisory Board Member",
+    "organisation": "UWA Public Policy Institute",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.businessnews.com.au/article/Barnett-Lawrences-on-thinktank-board",
+      "https://www.uwa.edu.au/institutes/public-policy/-/media/public-policy/documents/uwa-public-policy-institute-annual-report-2020-21_digital.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.businessnews.com.au/article/Barnett-Lawrences-on-thinktank-board",
+      "quote": "Colin Barnett, Carmen Lawrence and Jennifer Lawrence are among the high profile names appointed to the UWA Public Policy Institute’s international advisory board today.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "carmen-lawrence",
+    "start_date": "2019-05",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Business News, 2 May 2019, reports Carmen Lawrence among those 'appointed to the UWA Public Policy Institute's international advisory board today'. The institute's 2020-21 annual report lists 'The Honourable Carmen Lawrence, Former Premier of Western Australia' under International Advisory Board."
+    }
+  },
+  {
+    "role": "External Advisory Board Member",
+    "organisation": "UWA Oceans Institute",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "http://web.archive.org/web/20191206061445/http://www.news.uwa.edu.au/2019072311514/uwa-oceans-institute-announces-new-external-advisory-board",
+      "https://www.uwa.edu.au/institutes/oceans-institute/-/media/Oceans-Institute/Documents/Research-Highlights-Report-2017-2018.pdf",
+      "https://web.archive.org/web/20251009211618/https://www.businessnews.com.au/Person/Carmen-Lawrence"
+    ],
+    "role_evidence": {
+      "url": "http://web.archive.org/web/20191206061445/http://www.news.uwa.edu.au/2019072311514/uwa-oceans-institute-announces-new-external-advisory-board",
+      "quote": "The new members are Dr Erica Smyth AC, Professor Carmen Lawrence, Professor John Chandler and Adjunct Professor Luke Smith.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "carmen-lawrence",
+    "start_date": "2019-07-23",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "UWA news (July 2019, archived) names Professor Carmen Lawrence as a new member of the Oceans Institute External Advisory Board, and the institute's 2017-2018 research report also lists her. Identity confirmed by the archived Business News profile of the former premier, which gives 'Advisory Board Member, Oceans Institute / The University of Western Australia', 2019."
+    }
+  },
+  {
+    "role": "Advisory Board Member",
+    "organisation": "Centre for Rock Art Research and Management, University of Western Australia",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "http://web.archive.org/web/20250325110748/https://www.crarm.uwa.edu.au/advisory-board"
+    ],
+    "role_evidence": {
+      "url": "http://web.archive.org/web/20250325110748/https://www.crarm.uwa.edu.au/advisory-board",
+      "quote": "The Advisory Board provides independent advice to support the Centre’s strategic planning and contribution to the understanding and conservation of Australian rock art. Elizabeth Bradshaw Chair Elizabeth Bradshaw is a seasoned cultural heritage and social performance manager with over 30 years of experience in the mining and cultural heritage sectors. She spent over two decades at Rio Tinto (1996–2018), including as global lead for cultural heritage, and has worked on heritage management for government and Indigenous communities. Now, through Elizabeth Bradshaw Consulting Pty Ltd, she provides expert advice to businesses, governments, and stakeholders. She is an Adjunct Associate Professor at UWA, Senior Industry Fellow at the University of Queensland, and an Expert Member of the ICOMOS International Scientific Committee for Archaeological Heritage Management. Carmen Lawrence Dr. Lawrence is a respected academic and former politician.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "carmen-lawrence",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The centre's own Advisory Board page (archived March 2025) has an entry for Carmen Lawrence that describes her as 'WA's first female Premier and Treasurer' who retired from politics in 2007. No start date found."
+    }
+  },
+  {
+    "role": "Advisory Board Member",
+    "organisation": "Critical and Ethical Mental Health Research Group, University of Adelaide",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "http://web.archive.org/web/20240526182914/https://www.adelaide.edu.au/robinson-research-institute/critical-and-ethical-mental-health/advisory-board"
+    ],
+    "role_evidence": {
+      "url": "http://web.archive.org/web/20240526182914/https://www.adelaide.edu.au/robinson-research-institute/critical-and-ethical-mental-health/advisory-board",
+      "quote": "The CEMH's advisory board consist of international academics, ethicists, and advisors with lived experience that share our mission. The role of our advisors is to provide our team with critical feedback, advice and recommendations in our approach to research. Emeritus Professor Allen Frances Allen was the Chair of the American Psychiatric Association's DSM-IV Task Force. He was chair of the Department of Psychiatry at Duke University School of Medicine, Durham, North Carolina, and is now Professor Emeritus there. Allen is the author of Saving Normal and Essentials of Psychiatric Diagnosis. Worried by the direction of the draft DSM-5, Allen became an outspoken critic and prolific blogger, with articles in Psychology Today, Psychiatric Times, the Huffington Post, and the New York Times. Professor Peter C Gøtzsche Peter is founder and director of The Nordic Cochrane Centre. He is a specialist in internal medicine; worked with clinical trials and regulatory affairs in the drug industry 1975-1983, and at hospitals in Copenhagen 1984-95. He cofounded The Cochrane Collaboration in 1993. He became professor of Clinical Research Design and Analysis in 2010 at the University of Copenhagen and is a member of several groups publishing guidelines for good reporting of research. Peter has published more than 70 papers in \"the big five\" (BMJ, Lancet, JAMA, Ann Intern Med and N Engl J Med) and his scientific works have been cited over 15,000 times. He is author of Deadly medicines and organised crime: How big pharma has corrupted health care, Mammography Screening: truth, lies and controversy, and Rational Diagnosis and Treatment. Evidence-Based Clinical Decision-Making. Professor Carmen Lawrence",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "carmen-lawrence",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The University of Adelaide group's Advisory Board page (archived May 2024) has an entry for Professor Carmen Lawrence that identifies her as the first woman Premier of a State, Member for Fremantle, and retired from politics in 2007. No start date found."
+    }
+  },
+  {
+    "role": "Advisory Board Member",
+    "organisation": "UWA Publishing",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "http://web.archive.org/web/20110408223616/http://www.uwap.uwa.edu.au/about/advisory-board",
+      "https://www.businessnews.com.au/Person/Carmen-Lawrence",
+      "https://web.archive.org/web/20251009211618/https://www.businessnews.com.au/Person/Carmen-Lawrence"
+    ],
+    "role_evidence": {
+      "url": "http://web.archive.org/web/20110408223616/http://www.uwap.uwa.edu.au/about/advisory-board",
+      "quote": "The current Advisory Board members are: Professor Ted Snell , Vice Chancellery Professor Carmen Lawrence , Institute of Advanced Studies",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "carmen-lawrence",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "UWA Publishing's own page (archived September 2009 and April 2011) lists 'Professor Carmen Lawrence, Institute of Advanced Studies' among current Advisory Board members. The WA Parliament register places the former premier at that institute, and the Business News profile says she is 'a member of its Advisory Board'."
+    }
+  },
+  {
+    "role": "Chair, Publishing Committee",
+    "organisation": "UWA Publishing",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "https://www.businessnews.com.au/Person/Carmen-Lawrence",
+      "https://web.archive.org/web/20251009211618/https://www.businessnews.com.au/Person/Carmen-Lawrence"
+    ],
+    "role_evidence": {
+      "url": "https://www.businessnews.com.au/Person/Carmen-Lawrence",
+      "quote": "is currently chair of Collegium Symphonic Chorus and chair of the publishing committee for UWA Publishing as well as a member of its Advisory Board.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "carmen-lawrence",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Business News profile of the former premier says she is 'chair of the publishing committee for UWA Publishing as well as a member of its Advisory Board', in text written after her 2007 retirement. The live Business News profile is paywalled after the first lines; the archived copy added here shows the full text. It is the only source found for the committee chair; the same sentence's Advisory Board claim is confirmed by UWA Publishing's own page."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Collegium Symphonic Chorus",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://www.businessnews.com.au/Person/Carmen-Lawrence",
+      "https://web.archive.org/web/20251009211618/https://www.businessnews.com.au/Person/Carmen-Lawrence"
+    ],
+    "role_evidence": {
+      "url": "https://www.businessnews.com.au/Person/Carmen-Lawrence",
+      "quote": "Dr Lawrence was, for several years, a board member of Deckchair Theatre and is currently chair of Collegium Symphonic Chorus",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "carmen-lawrence",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Business News profile of the former premier says she 'is currently chair of Collegium Symphonic Chorus', in text written after her 2007 retirement. The live Business News profile is paywalled after the first lines; the archived copy added here shows the full text. It is the only source found: web searches and archived pages of the choir (renamed Perth Symphonic Chorus) do not name its chair. The profile's Deckchair Theatre and UWA Publishing Advisory Board claims are confirmed by those organisations' own pages."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Deckchair Theatre",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "http://web.archive.org/web/20090524065400/http://www.deckchairtheatre.com.au/about/board",
+      "https://www.businessnews.com.au/Person/Carmen-Lawrence",
+      "https://web.archive.org/web/20100323153426/http://www.deckchairtheatre.com.au:80/about/board",
+      "https://web.archive.org/web/20251009211618/https://www.businessnews.com.au/Person/Carmen-Lawrence"
+    ],
+    "role_evidence": {
+      "url": "http://web.archive.org/web/20090524065400/http://www.deckchairtheatre.com.au/about/board",
+      "quote": "Board Michele Kosky Chair John Caithness Treasurer Tiffany Laslett Secretary Cathy Hall Veronica Lake Dr. Carmen Lawrence Saffron Solomon Zoe Weir",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "carmen-lawrence",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Deckchair Theatre's own Board page lists 'Dr. Carmen Lawrence' in May 2009 and again in March 2010, after she left parliament. The Business News profile of the former premier says she 'was, for several years, a board member of Deckchair Theatre'. She is absent from the November 2010 board list."
+    }
+  },
+  {
+    "role": "Trustee",
+    "organisation": "Conservation Trust of Western Australia",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "https://assets.nationbuilder.com/ccwa/pages/15134/attachments/original/1637556579/CCWA_Annual_Report_2020_21.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://assets.nationbuilder.com/ccwa/pages/15134/attachments/original/1637556579/CCWA_Annual_Report_2020_21.pdf",
+      "quote": "The trustees of the Conservation Trust of WA are Professor Carmen Lawrence (President), Jason Parish (Treasurer), Sue Graham-Taylor (Trustee), Philip Jennings (Trustee) and Peter Ewing (Trustee).",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "carmen-lawrence",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Conservation Council of WA 2020-21 annual report says 'The trustees of the Conservation Trust of WA are Professor Carmen Lawrence (President) ...'. The same report carries her message as CCWA President, the role already recorded for the former premier. The trust is a separate body from the council, so this is not a duplicate."
+    }
+  },
+  {
+    "role": "Fellow",
+    "organisation": "Australia and New Zealand School of Government",
+    "category": "Education, Academia & Research",
+    "sources": ["https://anzsog.edu.au/faculty-and-expert-contributors/carmen-lawrence"],
+    "role_evidence": {
+      "url": "https://anzsog.edu.au/faculty-and-expert-contributors/carmen-lawrence",
+      "quote": "Dr Carmen Lawrence is a Fellow of ANZSOG",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "carmen-lawrence",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ANZSOG's own faculty page says 'Dr Carmen Lawrence is a Fellow of ANZSOG' and 'She is also Professor of Psychology, The University of Western Australia and Former Premier of WA'. The professorship dates the entry to after she left parliament. No start or end date found."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Little Wings",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.littlewings.org.au/our-board-of-directors/",
+      "https://www.theleader.com.au/story/9403055/four-candidates-vie-for-liberal-preselection-in-cronulla/"
+    ],
+    "role_evidence": {
+      "url": "https://www.littlewings.org.au/our-board-of-directors/",
+      "quote": "David Coleman joined the board of Little Wings in April 2026.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "david-coleman",
+    "start_date": "2026-04",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Little Wings' own board page lists him as NSW director and says \"David Coleman joined the board of Little Wings in April 2026\". It identifies him as \"the Federal Member for Banks in Sydney\" between 2013 and 2025. The St George & Sutherland Shire Leader (19 December 2026) quotes a Liberal Party statement that he is \"serving as a director of a children's health charity\", without naming the charity."
+    }
+  },
+  {
+    "role": "Brand Ambassador",
+    "organisation": "Eating Disorders Families Australia",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://edfa.org.au/about-index-edfa/brand-ambassadors/",
+      "https://www.theleader.com.au/story/9403055/four-candidates-vie-for-liberal-preselection-in-cronulla/"
+    ],
+    "role_evidence": {
+      "url": "https://edfa.org.au/about-index-edfa/brand-ambassadors/",
+      "quote": "Eating Disorders Families Australia (EDFA) is proud to work with our brand ambassadors, who generously dedicate their time to support our mission of helping families and carers of those living with eating disorders around Australia.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "david-coleman",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "EDFA's brand ambassadors page has an entry for David Coleman, identified as \"the Federal Member for Banks from 2013 to 2025\", under the introduction \"proud to work with our brand ambassadors\". The recorded quote is that introduction, which is on the page but does not name him; his entry further down does. The entry is written after he left parliament. The St George & Sutherland Shire Leader (19 December 2026) quotes a Liberal Party statement that he is an \"ambassador for a non-profit in mental health\", without naming it. No start date found."
+    }
+  },
+  {
+    "role": "Technology Sector Adviser",
+    "organisation": "Self-employed",
+    "category": "Professional Services & Management Consulting",
+    "sources": [
+      "https://edfa.org.au/about-index-edfa/brand-ambassadors/",
+      "https://www.theleader.com.au/story/9403055/four-candidates-vie-for-liberal-preselection-in-cronulla/"
+    ],
+    "role_evidence": {
+      "url": "https://edfa.org.au/about-index-edfa/brand-ambassadors/",
+      "quote": "He now leads an advisory business focused on the technology sector.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "david-coleman",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "EDFA's brand ambassadors page, in an entry identifying him as the Federal Member for Banks from 2013 to 2025, says \"He now leads an advisory business focused on the technology sector\". The St George & Sutherland Shire Leader (19 December 2026) quotes a Liberal Party statement that he \"currently runs his own small business, advising companies on business strategy\", which confirms the self-employment. The technology focus comes from EDFA only. Searches found no business name or start date."
+    }
+  },
+  {
+    "role": "Consultant",
+    "organisation": "Various mining groups",
+    "category": "Natural Resources (Mining, Oil & Gas)",
+    "sources": [
+      "https://announcements.asx.com.au/asxpdf/20220923/pdf/45ffh6f3fwt52b.pdf",
+      "https://www.annualreports.com/HostedData/AnnualReportArchive/c/ASX_CCZ_2023.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://announcements.asx.com.au/asxpdf/20220923/pdf/45ffh6f3fwt52b.pdf",
+      "quote": "Since leaving politics, Dr Jensen consulted to several mining groups prior to joining the Company.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "dennis-jensen",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by Castillo Copper's 30 June 2022 Annual Report (ASX release, directors' particulars): \"Dr Jensen is a former MP, with 12 years' experience in federal politics ... Since leaving politics, Dr Jensen consulted to several mining groups prior to joining the Company.\" The quote is on the page and is repeated in the 2023 Annual Report. Identity is clear (former federal MP, ex-CSIRO/DST scientist). Both sources are the same company bio, and neither names the mining groups or gives dates. Searches for a named client, and checks of other Castillo announcements, Business News, Wikipedia, his own site and coverage of his 2019 defamation case, found no independent corroboration and nothing contradicting it. A law firm's account of that case reports his affidavit that he had not yet secured work when he wrote a 2019 Facebook post, so the consulting may postdate mid-2019; no dates added because none is stated."
+    }
+  },
+  {
+    "role": "Author",
+    "organisation": "Independent (Another Love and War Novel)",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "https://snowflakeshope.wordpress.com/about/",
+      "https://anotherloveandwarnovel.wordpress.com/about/",
+      "https://anotherloveandwarnovel.wordpress.com/",
+      "https://anotherloveandwarnovel.wordpress.com/wp-content/uploads/2014/07/another-love-and-war-novel.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://snowflakeshope.wordpress.com/about/",
+      "quote": "DEAR READER, if you haven’t already, take a look at my most recent work entitled ‘Another Love and War Novel’",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "elizabeth-harvey",
+    "start_date": "2014-06",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by her own author page on the Snowflake's Hope blog, which says \"Elizabeth Harvey was the Federal Labor MP for the Adelaide seat of Hawker from 1987 to 1990\" and contains the recorded quote calling 'Another Love and War Novel' \"my most recent work\". The novel's own site, signed Elizabeth Harvey, says \"I was inspired to write the book while researching the Great War record of my grandfather\" and cites her \"experiences as a Federal Labor MP in the 1980s\". Crikey (4 April 2013) links to the Snowflake's Hope blog as hers, which supports its authenticity. The 215-page novel is downloadable from its own site with Elizabeth Harvey on its title page. The download post is dated 29 June 2014, which supports the start date. This is a different work from the recorded Snowflake's Hope entry. All confirmation of this title is self-published: searches for independent coverage or a library catalogue record found none."
+    }
+  },
+  {
+    "role": "Co-Chair, ACT Chapter",
+    "organisation": "Justice Reform Initiative",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.justicereforminitiative.org.au/lorana_bartels_gary_humphries_canberra_road_toll_is_tragic_but_increasing_prison_sentences_is_not_the_answer",
+      "https://www.justicereforminitiative.org.au/our_patrons",
+      "https://www.parliament.act.gov.au/__data/assets/pdf_file/0011/1886474/Submission-005-Justice-Reform-Initiative.pdf",
+      "https://assets.nationbuilder.com/justicereforminitiative/pages/335/attachments/original/1783666220/JRI_submission_to_Bail_Amendment_Bill_2026_final.pdf?1783666220="
+    ],
+    "role_evidence": {
+      "url": "https://www.justicereforminitiative.org.au/lorana_bartels_gary_humphries_canberra_road_toll_is_tragic_but_increasing_prison_sentences_is_not_the_answer",
+      "quote": "They co-chair the ACT chapter of the Justice Reform Initiative.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "gary-humphries",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Justice Reform Initiative's republished Canberra Times op-ed (6 January 2023) identifies him as 'a former chief minister of the ACT and senator representing the ACT in the Australian Parliament' and says he and Lorana Bartels 'co-chair the ACT chapter of the Justice Reform Initiative'. Quote confirmed on the page. The organisation's patrons page and its submissions to the ACT Legislative Assembly also list 'Gary Humphries AO (co-chair)'."
+    }
+  },
+  {
+    "role": "Patron",
+    "organisation": "Justice Reform Initiative",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.canberratimes.com.au/story/7939559/act-must-avoid-knee-jerk-choices-on-dangerous-driving-bail-and-parole-govt-told/",
+      "https://web.archive.org/web/20201019205020/https://www.justicereforminitiative.org.au/ourpatrons",
+      "https://www.justicereforminitiative.org.au/our_patrons"
+    ],
+    "role_evidence": {
+      "url": "https://www.canberratimes.com.au/story/7939559/act-must-avoid-knee-jerk-choices-on-dangerous-driving-bail-and-parole-govt-told/",
+      "quote": "Other Justice Reform Initiative patrons include former Liberal chief ministers Kate Carnell and Gary Humphries, former Labor deputy chief minister and attorney-general Simon Corbell and ACT Human Rights Commission president Dr Helen Watchirs.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "gary-humphries",
+    "start_date": "2020",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Canberra Times article says 'Other Justice Reform Initiative patrons include former Liberal chief ministers Kate Carnell and Gary Humphries'. Quote confirmed on the page. The organisation's own patrons page lists him under ACT patrons, and the archived copy from 19 October 2020 already does so, which supports the 2020 start. Patron is a separate position from co-chair of the ACT chapter: the 2020 list names him without the co-chair title."
+    }
+  },
+  {
+    "role": "National Executive Member",
+    "organisation": "Australian Institute of Administrative Law",
+    "category": "Legal & Judicial",
+    "sources": [
+      "https://www.energystoragehub.org.au/gary-humphries",
+      "https://web.archive.org/web/20170202185746/http://www.aial.org.au/about/national-executive",
+      "https://web.archive.org/web/20230222043712/https://aial.org.au/about/national-executive/",
+      "https://web.archive.org/web/20240115222853/https://aial.org.au/about/national-executive/",
+      "https://web.archive.org/web/20190325040817/https://www.aat.gov.au/AnnualReports/201617/appendix-6.html",
+      "https://web.archive.org/web/20240305005305/https://aial.org.au/about/national-executive/"
+    ],
+    "role_evidence": {
+      "url": "https://www.energystoragehub.org.au/gary-humphries",
+      "quote": "He now serves on a number of national bodies, including the national executive of the Australian Institute of Administrative Law.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "gary-humphries",
+    "start_date": "2016",
+    "end_date": "2023",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Energy Storage Hub biography of the former senator says he serves on 'the national executive of the Australian Institute of Administrative Law'. Quote confirmed on the page. The AAT annual report 2016-17 (Table A6.4) lists 'Australian Institute of Administrative Law - National Executive, Deputy President Gary Humphries, Officer'. AIAL's archived lists name him as an Officer, a separate seat from the President, Vice President and Treasurer entries already held, for 2016-2017 and 2022-2023, and in the June 2021 and January 2022 captures. He is not on the 2015-16 list, which supports the 2016 start. End date corrected to 2023: the last list naming him is headed 2022-2023, and the 2023-2024 list omits him (the January 2024 capture still showed the 2022-2023 list). The same lists show the existing Treasurer entry ended by the 2022-2023 term, when Geoffrey McCarthy was Treasurer."
+    }
+  },
+  {
+    "role": "Columnist",
+    "organisation": "Canberra Daily",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "https://canberraweekly.com.au/to-the-editor-australia-institute-responds-to-criticisms/",
+      "https://canberradaily.com.au/to-the-editor-climate-alarmist-predictions-simply-not-true/",
+      "https://canberraweekly.com.au/to-the-editor-hydroxychloroquine-is-not-a-bleach/",
+      "https://canberraweekly.com.au/political-capital-canberra-liberals-clawing-out-of-the-grave/"
+    ],
+    "role_evidence": {
+      "url": "https://canberraweekly.com.au/to-the-editor-australia-institute-responds-to-criticisms/",
+      "quote": "The Australia Institute has responded to criticisms levelled at them in a recent piece by Canberra Daily columnist Gary Humphries.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "gary-humphries",
+    "start_date": "2021",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The publication itself calls him 'Canberra Daily columnist Gary Humphries' (29 July 2021). Quote confirmed on the page. Other letters pages refer to 'Columnist Gary Humphries' and 'his column' in CW (Canberra Weekly, the related print title). His pieces ran repeatedly from April to August 2021, and the 8 April 2021 'Political capital' piece is signed 'a former ACT MLA (1989-2003) and Chief Minister (2000-2001), and Australian Senator (2003-2013)', which confirms identity and the 2021 start. This is a different publication from the existing Canberra Times columnist entry."
+    }
+  },
+  {
+    "role": "Patron",
+    "organisation": "Foundation for Rural and Regional Renewal",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://frrr.org.au/blog/team-member/the-right-honourable-ian-sinclair-ac/",
+      "https://frrr.org.au/about-frrr/patrons-board-and-governance/"
+    ],
+    "role_evidence": {
+      "url": "https://frrr.org.au/blog/team-member/the-right-honourable-ian-sinclair-ac/",
+      "quote": "Mr Sinclair was FRRR’s inaugural Chairman, serving from inception to 30 June 2019 and following his retirement, was appointed as a Patron of FRRR.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "ian-sinclair",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by FRRR's own profile page, which contains the recorded quote: 'Mr Sinclair was FRRR's inaugural Chairman, serving from inception to 30 June 2019 and following his retirement, was appointed as a Patron of FRRR.' The same page gives his career as federal member for New England, National Party leader and Speaker, so identity is certain. FRRR's governance page lists him among 'Other current Patrons ... founding retired board members the Rt Hon Ian Sinclair AC and Bill Kelty AC'. This is a different position from the recorded inaugural chairmanship. Neither page dates the appointment beyond its following his retirement on 30 June 2019, so no start date is added."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "NSW Ministerial Advisory Committee on Health Services in Smaller Towns",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-1999-00/Annual-Report-1999-00.pdf",
+      "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2000-01/Annual-Report-2000-01.pdf",
+      "https://web.archive.org/web/20250424070723/https://www.parliament.nsw.gov.au/lcdocs/transcripts/2820/Transcript%2027%20August%202001.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-1999-00/Annual-Report-1999-00.pdf",
+      "quote": "The NSW Ministerial Advisory Committee on Health Services in Smaller Towns (the ‘Sinclair Committee’), chaired by the Right Hon Ian Sinclair, reported on options for the delivery of health services in small rural towns.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "ian-sinclair",
+    "start_date": "1999",
+    "end_date": "2000",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the NSW Health Annual Report 1999/00, which contains the recorded quote ('the 'Sinclair Committee'), chaired by the Right Hon Ian Sinclair') and lists 'The Right Honourable Ian Sinclair (Chair)' under this committee in its appendix. The 2000/01 report repeats that he chaired it. The 'Right Hon' style matches the former MP. The 1999 start is supported: the committee 'met with 41 rural communities across NSW between July and December 1999'. The 2000 end is inferred from the delivery of its report: evidence to a NSW Legislative Council committee on 27 August 2001 says the 'Ian Sinclair report on smaller country towns' was commissioned in 1999 and came out in early 2000. No source gives a formal end date."
+    }
+  },
+  {
+    "role": "Co-Chair",
+    "organisation": "NSW Health Clinical and Community Advisory Group",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2004-05/Annual-Report-2004-05.pdf",
+      "https://web.archive.org/web/20260109014224/https://www.parliament.nsw.gov.au/bill/files/1440/C9204.pdf",
+      "https://www.news-medical.net/news/2004/07/29/3647.aspx"
+    ],
+    "role_evidence": {
+      "url": "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2004-05/Annual-Report-2004-05.pdf",
+      "quote": "The Clinical and Community Advisory Group (CCAG), chaired by the Rt Hon, Ian Sinclair AC and Wendy McCarthy AO, conducted a series of 62 public consultations in 35 locations across NSW",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "ian-sinclair",
+    "start_date": "2004",
+    "end_date": "2004",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the NSW Health Annual Report 2004/05, which contains the recorded quote, and by NSW Legislative Council Hansard of 17 November 2004 (Health Services Amendment Bill, second reading): 'the Minister established the clinical and community advisory group, jointly chaired by the Rt Hon. Ian Sinclair, AC, and Ms Wendy McCarthy, AO, to recommend an appropriate model for area health advisory councils'. The title and AC match the former MP. The group is separate from the Health Care Advisory Council, which he co-chaired with Judith Whitworth. It was in place by 29 July 2004, when a news report refers to 'the advisory committee headed by Ian Sinclair and Wendy McCarthy'. The 2004 end is inferred from Hansard, which says its final report was tabled the day before the speech and thanks the co-chairs for their leadership. The live Hansard PDF returns 403 to automated fetches, so the archived copy that was read is added."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "NSW Health External Review and Evaluation Reference Group",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2000-01/Annual-Report-2000-01.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2000-01/Annual-Report-2000-01.pdf",
+      "quote": "An External Review and Evaluation Reference Group (chaired by Mrs Gabrielle Kibble and including the Hon. Mr Ian Sinclair and representatives from the Cabinet Office,Treasury and Premiers Department) monitors and evaluates economic and financial performance, health outcomes and clinical effectiveness.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "ian-sinclair",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the NSW Health Annual Report 2000/01, which contains the recorded quote: 'An External Review and Evaluation Reference Group (chaired by Mrs Gabrielle Kibble and including the Hon. Mr Ian Sinclair and representatives from the Cabinet Office, Treasury and Premiers Department) monitors and evaluates economic and financial performance, health outcomes and clinical effectiveness.' Identity is secure: the same report names 'the Hon Ian Sinclair' as chair of the smaller towns committee whose recommendations this group was monitoring. The present tense and monitoring function show a standing role. His membership rests on this one official source. The 2001/02 and 2002/03 reports mention the group and its chair but not its members, and a targeted search found no other member list. No appointment or end date was found, so none is added."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "AUSTCARE",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": ["https://actionaid.org.au/wp-content/uploads/2018/08/Financial-Report-2009.pdf"],
+    "role_evidence": {
+      "url": "https://actionaid.org.au/wp-content/uploads/2018/08/Financial-Report-2009.pdf",
+      "quote": "Rt.Hon. Ian Sinclair AC BA LLB (Syd) D Univ (Hon.UNE) DLitt (Hon SCU) Barrister/Grazier/Director Director from 29 September 1999 President from 25 February 2000 Resigned as Director and President on 30 June 2009",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "ian-sinclair",
+    "start_date": "1999-09-29",
+    "end_date": "2009-06-30",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Confirmed by the directors' report in the 2008/09 annual financial report of ActionAid Australia (formerly Austcare), which lists 'Rt.Hon. Ian Sinclair AC ... Barrister/Grazier/Director', 'Director from 29 September 1999', 'President from 25 February 2000', 'Resigned as Director and President on 30 June 2009'. Both candidate dates match exactly and the title, AC and occupation match the former MP. The directorship began five months before the presidency and the report dates it separately, so it is treated as a distinct position from the recorded President entry. The company was renamed ActionAid Australia on 1 June 2009, a month before he resigned."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Australian Government Reconstruction Inspectorate",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://pmtranscripts.pmc.gov.au/node/26222",
+      "https://www.sydneyolympicpark.nsw.gov.au/sites/default/files/2023-11/sopa_annual_report_2016-17.pdf",
+      "https://southburnett.com.au/news2/2014/02/20/inspectors-check-on-road-repairs/"
+    ],
+    "role_evidence": {
+      "url": "https://pmtranscripts.pmc.gov.au/node/26222",
+      "quote": "Former Federal Finance Minister John Fahey has been appointed as Chair of the Reconstruction Inspectorate.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "john-fahey",
+    "start_date": "2011-02-07",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "PM's media release of 7 Feb 2011 (pmtranscripts.pmc.gov.au/node/26222): \"Former Federal Finance Minister John Fahey has been appointed as Chair of the Reconstruction Inspectorate.\" The Sydney Olympic Park Authority 2016-17 annual report says he \"currently chairs the Australian Government Reconstruction Inspectorate\". No source found for when the role ended."
+    }
+  },
+  {
+    "role": "Non-Executive Director",
+    "organisation": "Endeavour Energy (formerly Integral Energy)",
+    "category": "Energy (Renewables & Traditional)",
+    "sources": [
+      "https://web.archive.org/web/20140214072918/http://www.avant.org.au/avant-annual-report-2013/",
+      "https://wayback.archive-it.org/22771/20240425232840/https://media.opengov.nsw.gov.au/pairtree_root/6c/98/28/df/26/ef/4b/61/bd/80/1e/f1/19/74/44/1b/obj/Endeavour_Energy_Annual_Performance_Report_2011_12.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20140214072918/http://www.avant.org.au/avant-annual-report-2013/",
+      "quote": "He is also a Director of Assetinsure Pty Limited, Men of League Foundation Limited, Endeavour Energy Limited and Coasting Pty Limited.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "john-fahey",
+    "start_date": "2002-03-01",
+    "end_date": "2012-02-29",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Endeavour Energy 2011-12 annual performance report, board profile of John Fahey AC: \"appointed a non-executive director in March 2002. Term (including re-appointments): 1 March 2002 - 29 February 2012\". The role_evidence quote is in the Avant 2013 annual report, which identifies him as the former Premier and Finance Minister; it still lists the directorship in 2013, but the company's own report is preferred for the end date."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Assetinsure",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://web.archive.org/web/20080719231720/http://www.assetinsure.com.au/ssl/cms/files_cms/AI_Concise_Annual_Rpt_2004.pdf",
+      "https://web.archive.org/web/20170223011518/http://www.assetinsure.com.au/wp-content/uploads/doc/CBL_Corporation_Group_Annual_Rpt_2015.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20080719231720/http://www.assetinsure.com.au/ssl/cms/files_cms/AI_Concise_Annual_Rpt_2004.pdf",
+      "quote": "The Hon. John Fahey AC, Chairman, former Premier of NSW and Federal Minister for Finance and Administration.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "john-fahey",
+    "start_date": "2003-09-01",
+    "end_date": "2016",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Assetinsure 2004 concise annual report: \"The Hon. John Fahey AC, Chairman, former Premier of NSW and Federal Minister for Finance and Administration\", with the directors' report giving \"appointed 1 September 2003\". CBL Corporation's 2015 annual report says he \"is retiring from the Board\" and acknowledges his 12 years \"in chairing the Assetinsure Board\"."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Doctors' Health Fund",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://web.archive.org/web/20200226050028/https://www.doctorshealthfund.com.au/board-member-changes",
+      "https://web.archive.org/web/20150323160229/http://www.avant.org.au/annual-report-2014/",
+      "https://www.sopa.nsw.gov.au/sites/default/files/2023-11/sopa_annual_report_2019-20.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20200226050028/https://www.doctorshealthfund.com.au/board-member-changes",
+      "quote": "The Hon John Fahey A.C retired from the role of Doctors’ Health Fund Chairman of the Board in November after 5 years of service.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "john-fahey",
+    "start_date": "2014",
+    "end_date": "2019-11",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Doctors' Health Fund notice (archived February 2020): \"The Hon John Fahey A.C retired from the role of Doctors' Health Fund Chairman of the Board in November after 5 years of service.\" Avant's 2014 annual report identifies him as the former Premier and Finance Minister and \"the Chair of DHF\"."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Avant Mutual Group",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://web.archive.org/web/20150326131457/http://www.avant.org.au/uploadedFiles/Content/About_Us/Governance/Avant%20Annual%20Report%202008-2009.pdf",
+      "https://web.archive.org/web/20140214072918/http://www.avant.org.au/avant-annual-report-2013/",
+      "https://web.archive.org/web/20200226050028/https://www.doctorshealthfund.com.au/board-member-changes"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20150326131457/http://www.avant.org.au/uploadedFiles/Content/About_Us/Governance/Avant%20Annual%20Report%202008-2009.pdf",
+      "quote": "The Hon John Fahey is a Director of Avant Insurance Limited and is also a Director of Avant Mutual Group Limited.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "john-fahey",
+    "end_date": "2019",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Avant 2008-09 annual report: \"The Hon John Fahey is a Director of Avant Insurance Limited and is also a Director of Avant Mutual Group Limited\", in a bio covering his time as Premier and Finance Minister. The Doctors' Health Fund notice confirms he \"also retires from the Board of Avant Mutual Group where he served as a Director\"."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Australasian Medical Insurance Limited",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://wayback.archive-it.org/22771/20240712155140/https://media.opengov.nsw.gov.au/pairtree_root/a8/23/c5/fc/7f/d3/14/c7/ff/90/d1/c7/fa/74/a0/69/obj/document.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://wayback.archive-it.org/22771/20240712155140/https://media.opengov.nsw.gov.au/pairtree_root/a8/23/c5/fc/7f/d3/14/c7/ff/90/d1/c7/fa/74/a0/69/obj/document.pdf",
+      "quote": "He currently serves on a number of commercial, sporting and community Boards including the health-related Royal Flying Doctors Service and Australasian Medical Insurance Limited and is a patron of Cancer Voices NSW.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "john-fahey",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Cancer Institute NSW annual report, board profile of the former Premier and Finance Minister: \"He currently serves on a number of commercial, sporting and community Boards including the health-related Royal Flying Doctors Service and Australasian Medical Insurance Limited\". Not marked as a duplicate of the Avant Mutual Group candidate: this is a separate insurance company, and the Avant 2008-09 report lists his insurance company and group directorships separately. No appointment dates found."
+    }
+  },
+  {
+    "role": "Non-Executive Director",
+    "organisation": "Cumnock Coal",
+    "category": "Natural Resources (Mining, Oil & Gas)",
+    "sources": [
+      "https://announcements.asx.com.au/asxpdf/20070717/pdf/313grgrvsqbssv.pdf",
+      "https://announcements.asx.com.au/asxpdf/20070817/pdf/3140vtd3lz91dm.pdf",
+      "https://www.maynereport.com/articles/2009/11/23-1615-6931.html"
+    ],
+    "role_evidence": {
+      "url": "https://announcements.asx.com.au/asxpdf/20070717/pdf/313grgrvsqbssv.pdf",
+      "quote": "It was a precondition to Xstrata Coal putting forward the Proposal that the independent directors of Cumnock Coal, Tony Clark and John Fahey, first obtained an independent assessment of the Xstrata Coal proposal.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "john-fahey",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Cumnock Coal's ASX announcement of 17 July 2007 names \"the independent directors of Cumnock Coal, Tony Clark and John Fahey\" and lists \"John Fahey AC, Non Executive Independent Director\"; the August 2007 ASX report lists him among the directors in office. The Mayne Report identifies this director as \"former NSW Premier John Fahey\"."
+    }
+  },
+  {
+    "role": "Senior Adviser",
+    "organisation": "JPMorgan",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://www.canberratimes.com.au/story/6921916/fahey-tough-olympic-winner-budget-cutter/",
+      "https://www.sopa.nsw.gov.au/sites/default/files/2023-11/sopa_annual_report_2019-20.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.canberratimes.com.au/story/6921916/fahey-tough-olympic-winner-budget-cutter/",
+      "quote": "He became a senior adviser to JP Morgan and a National Catholic Education commissioner, joined the board of the Cancer Institute and the Royal Flying Doctor Service, and worked on several rugby league bodies and the Bradman Cricket Foundation.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "john-fahey",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Canberra Times obituary, on his activities after leaving politics in 2001: \"He became a senior adviser to JP Morgan\". The Sydney Olympic Park Authority 2019-20 annual report lists \"J.P. Morgan Advisory Council\" under Advisory Board in his board member profile. No dates found."
+    }
+  },
+  {
+    "role": "Board Member",
+    "organisation": "Cancer Institute NSW",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.canberratimes.com.au/story/6921916/fahey-tough-olympic-winner-budget-cutter/",
+      "https://wayback.archive-it.org/22771/20240712155140/https://media.opengov.nsw.gov.au/pairtree_root/a8/23/c5/fc/7f/d3/14/c7/ff/90/d1/c7/fa/74/a0/69/obj/document.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.canberratimes.com.au/story/6921916/fahey-tough-olympic-winner-budget-cutter/",
+      "quote": "He became a senior adviser to JP Morgan and a National Catholic Education commissioner, joined the board of the Cancer Institute and the Royal Flying Doctor Service, and worked on several rugby league bodies and the Bradman Cricket Foundation.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "john-fahey",
+    "start_date": "2003-08",
+    "end_date": "2005-01",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Cancer Institute NSW annual report, board member profiles: \"The Hon John Fahey AC (August 2003 - January 2005)\", described as former Premier and Minister for Finance, and \"Mr Fahey resigned from the Board in January 2005\". The Canberra Times obituary also says he \"joined the board of the Cancer Institute\"."
+    }
+  },
+  {
+    "role": "Commissioner",
+    "organisation": "National Catholic Education Commission",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.canberratimes.com.au/story/6921916/fahey-tough-olympic-winner-budget-cutter/",
+      "https://www.olympicuniversity.ru/en/about/administration/detail/-/content/entry/1949376"
+    ],
+    "role_evidence": {
+      "url": "https://www.canberratimes.com.au/story/6921916/fahey-tough-olympic-winner-budget-cutter/",
+      "quote": "He became a senior adviser to JP Morgan and a National Catholic Education commissioner, joined the board of the Cancer Institute and the Royal Flying Doctor Service, and worked on several rugby league bodies and the Bradman Cricket Foundation.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "john-fahey",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Canberra Times obituary, on his activities after leaving politics in 2001: \"He became a senior adviser to JP Morgan and a National Catholic Education commissioner\". The Russian International Olympic University profile says that since leaving Parliament he contributed to organisations including \"the National Catholic Education Commission\". No dates found."
+    }
+  },
+  {
+    "role": "Patron",
+    "organisation": "Cancer Voices NSW",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.cancervoices.org.au/patrons/",
+      "https://wayback.archive-it.org/22771/20240712155140/https://media.opengov.nsw.gov.au/pairtree_root/a8/23/c5/fc/7f/d3/14/c7/ff/90/d1/c7/fa/74/a0/69/obj/document.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.cancervoices.org.au/patrons/",
+      "quote": "Cancer Voices NSW was delighted when John Fahey accepted an invitation to become its first patron in 2002, after recovering from treatment for lung cancer during 2001.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "john-fahey",
+    "start_date": "2002",
+    "end_date": "2014",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Cancer Voices NSW patrons page, headed \"The Honourable John Fahey AC 2002 - 2014\": \"Cancer Voices NSW was delighted when John Fahey accepted an invitation to become its first patron in 2002\". The page identifies him as the former Premier and Finance Minister."
+    }
+  },
+  {
+    "role": "Patron",
+    "organisation": "Sydney Burns Foundation",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://web.archive.org/web/20150326131437/http://www.avant.org.au/uploadedFiles/Content/About_Us/Governance/Avant%20Annual%20Report%202009-2010.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20150326131437/http://www.avant.org.au/uploadedFiles/Content/About_Us/Governance/Avant%20Annual%20Report%202009-2010.pdf",
+      "quote": "He is also a patron of the Sydney Burns Foundation.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "john-fahey",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Avant 2009-10 annual report, director's bio identifying him as the former Premier, Finance Minister and WADA President: \"He is also a patron of the Sydney Burns Foundation.\" Two further searches found no page from the foundation itself naming its patrons, and no dates."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Bradman Foundation",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://www.sydneyolympicpark.nsw.gov.au/sites/default/files/2023-11/sopa_annual_report_2018-19.pdf",
+      "https://www.olympicuniversity.ru/en/about/administration/detail/-/content/entry/1949376",
+      "https://www.parliament.nsw.gov.au/members/Pages/member-details.aspx?pk=2015"
+    ],
+    "role_evidence": {
+      "url": "https://www.sydneyolympicpark.nsw.gov.au/sites/default/files/2023-11/sopa_annual_report_2018-19.pdf",
+      "quote": "Mr Fahey has also served as a Director and Chairman of the Bradman Foundation, Australian Rugby League Development Chairman for 10 years and a Director of the Royal Flying Doctor Service.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "john-fahey",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Sydney Olympic Park Authority 2018-19 annual report, board profile: \"Mr Fahey has also served as a Director and Chairman of the Bradman Foundation\". The Russian International Olympic University profile also lists him as \"Chairman of the Board of the Bradman Foundation\". This is a different position from the existing Director @ Bradman Foundation entry. No dates found for the chairmanship."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "Rugby League Centenary Committee",
+    "category": "Arts, Culture & Sport",
+    "sources": ["https://www.nswrl.com.au/news/2020/09/12/vale-john-fahey/"],
+    "role_evidence": {
+      "url": "https://www.nswrl.com.au/news/2020/09/12/vale-john-fahey/",
+      "quote": "He also acted as Chairman of Australian Rugby League Development Limited, which was the governing arm of Junior League development throughout Australia, and was a member of Rugby League’s Centenary Committee.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "john-fahey",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "NSWRL obituary for the former Premier, on his involvement after retiring from politics: he \"was a member of Rugby League's Centenary Committee\". No membership dates found."
+    }
+  },
+  {
+    "role": "Chair, 2015 Committee",
+    "organisation": "Liberal Party of Australia (NSW Division)",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": ["https://nswliberal.org.au/news/vale-hon-john-fahey-ac"],
+    "role_evidence": {
+      "url": "https://nswliberal.org.au/news/vale-hon-john-fahey-ac",
+      "quote": "John continued serving the Party after his retirement from federal parliament in 2001, including chairing the 2015 Committee that helped to deliver an outstanding victory for the Baird Liberal Government.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "john-fahey",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "NSW Liberal Party obituary, quoting State Director Chris Stone: \"John continued serving the Party after his retirement from federal parliament in 2001, including chairing the 2015 Committee that helped to deliver an outstanding victory for the Baird Liberal Government.\" The page blocks automated fetches (HTTP 403) but opens in a normal browser, where the quote was confirmed. SBS reported on 26 July 2014 that he was on a three-man panel running the party's finances, property and fundraising; it does not name that panel, so it is not added as a source and no start date is set."
+    }
+  },
+  {
+    "role": "President",
+    "organisation": "Westgate Biodiversity: Bili Nursery & Landcare",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "https://www.pmhps.org.au/2022/07/meeting-26-july-2022-7-30pm/",
+      "https://westgatebiodiversity.org.au/about-us/about-our-amalgamation/",
+      "https://www.docklandsnews.com.au/westgate-park-appeal",
+      "https://westgatebiodiversity.org.au/our-committee/"
+    ],
+    "role_evidence": {
+      "url": "https://www.pmhps.org.au/2022/07/meeting-26-july-2022-7-30pm/",
+      "quote": "Lyn is the the president of Westgate Biodiversity: Bili Nursery & Landcare formed from the merger of Friends of Westgate Park and the St Kilda Indigenous Nursery (based next to the Port Melbourne Football Ground).",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "lyn-allison",
+    "start_date": "2018-06",
+    "end_date": "2026",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Port Melbourne Historical & Preservation Society page (July 2022) carries the quote: \"Lyn is the the president of Westgate Biodiversity: Bili Nursery & Landcare\", and identifies her as elected to the Senate for the Australian Democrats in 1996 and later party leader. The organisation's own amalgamation page lists \"Lyn Allison, president\" on the initial committee and dates its establishment to June 2018. The Melburnian still calls her president on 10 June 2026, and the organisation's committee page (modified November 2026) now lists Bim Graham as President, which supports the 2026 end date."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Accountability Round Table",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.accountabilityrt.org/ibac-report-should-be-a-game-changer/",
+      "https://www.accountabilityrt.org/minutes-of-the-2023-agm/",
+      "https://www.accountabilityrt.org/wp-content/uploads/2025/11/ART-Board-Review-23-October-2025-1.pdf",
+      "https://www.accountabilityrt.org/art-board/",
+      "https://web.archive.org/web/20251108030655/https://www.accountabilityrt.org/art-board/",
+      "https://www.accountabilityrt.org/art-backs-ibac-commissioner-criticisms-of-her-legislation/"
+    ],
+    "role_evidence": {
+      "url": "https://www.accountabilityrt.org/ibac-report-should-be-a-game-changer/",
+      "quote": "Chairperson of ART, Lyn Allison, said that otherwise lobbyists and MPs prepared to corrupt planning processes will carry on regardless.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "lyn-allison",
+    "end_date": "2025",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ART's own board page, archived 8 November 2025, lists \"Lyn Allison CHAIR Former Senator for Victoria from 1996 to 2008\". The July 2023 ART post carries the quote \"Chairperson of ART, Lyn Allison\", and the 2023 AGM minutes record \"Welcome by the Chair Lyn Allison\". An ART post of 1 December 2025 names Sophie Torney as Chair, which supports the 2025 end date. Archived board pages show her as Deputy Chair in September 2022 and Chair by June 2023, so the start date falls between those and is left unset. Distinct from the existing Contributor entry."
+    }
+  },
+  {
+    "role": "Ambassador",
+    "organisation": "Dementia Australia",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.dementia.org.au/about-us/patrons-ambassadors-and-honorary-advisors",
+      "https://www.dementia.org.au/sites/default/files/2024-02/DA-2017-18-Annual-Report.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.dementia.org.au/about-us/patrons-ambassadors-and-honorary-advisors",
+      "quote": "Ambassadors Lyn Allison Former Senator and Leader of the Australian Democrats",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "lyn-allison",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Dementia Australia's own patrons and ambassadors page lists her under Ambassadors as \"Lyn Allison Former Senator and Leader of the Australian Democrats\", and its 2017-18 annual report also lists her under Ambassadors. The page separately says she sat on the Alzheimer's Australia Vic board from 2008 to April 2015, so this is a different position from the existing Alzheimer's Australia Board Member entry."
+    }
+  },
+  {
+    "role": "Board Member",
+    "organisation": "Family Planning Victoria",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.visionaustralia.org/sites/default/files/docs/about-us/annual-report-2010-2011-pdf.pdf?sfvrsn=0",
+      "https://web.archive.org/web/20110217124548/http://www.fpv.org.au/our-board/",
+      "https://web.archive.org/web/20110308113036/http://www.fpv.org.au/assets/Uploads/PDF-Downloads/Annual-report-2008-09.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.visionaustralia.org/sites/default/files/docs/about-us/annual-report-2010-2011-pdf.pdf?sfvrsn=0",
+      "quote": "Lyn also serves on boards of Mental Illness Fellowship of Victoria, Orygen Youth Health, Women’s Health Council of Victoria, Family Planning Victoria, Berry Street, Alzheimers Australia Victoria and chairs a nursing home management committee.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "lyn-allison",
+    "start_date": "2008-10",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Vision Australia's 2010-11 annual report identifies her as \"Senator for Victoria 1996-08\" and says she \"also serves on boards of ... Family Planning Victoria\". Family Planning Victoria's own archived board page (February 2011) lists \"Lyn Allison, B Ed (Chair - External Relations)\" among its current board members, and its 2008-09 annual report lists her as commencing on the board in October 2008. She was still listed on the board page archived in April 2013; no end date was found."
+    }
+  },
+  {
+    "role": "Vice President",
+    "organisation": "Rationalist Society of Australia",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://rationalist.com.au/wp-content/uploads/RSA-newsletter-September-quarter-2012.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://rationalist.com.au/wp-content/uploads/RSA-newsletter-September-quarter-2012.pdf",
+      "quote": "Lyn Allison, RSA Vice President.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "lyn-allison",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Rationalist Society of Australia's own September quarter 2012 newsletter has an editorial by her that is signed \"Lyn Allison, RSA Vice President.\" The same editorial refers to \"My experience in the Senate from 1996 to 2008\", which settles identity. No start or end date was found."
+    }
+  },
+  {
+    "role": "Committee Member",
+    "organisation": "Rationalist Society of Australia",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://rationalist.com.au/on-death-and-dying/",
+      "https://rationalist.com.au/wp-content/uploads/RSA-Newsletter-December-2012.pdf",
+      "https://rationalist.com.au/wp-content/uploads/RSA-newsletter-September-quarter-2012.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://rationalist.com.au/on-death-and-dying/",
+      "quote": "A contribution by Rationalist Society Committee member Lyn Allison to a symposium organised by the Ecumenical and Interfaith Commission",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "lyn-allison",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The society's own page dated 12 April 2010 describes \"Rationalist Society Committee member Lyn Allison\", and its December 2012 newsletter says \"Committee member Lyn Allison updates us on the progress of religion in public schools campaign\". Neither page mentions the Senate; identity comes from the society's September 2012 newsletter, where the same Lyn Allison, writing on the same campaign, refers to \"My experience in the Senate from 1996 to 2008\". Treated as a separate position from Vice President (candidate 4), since the 2010 source predates the only evidence of that office."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Southern Cross Airlines Holdings Limited",
+    "category": "Retail, Hospitality & Tourism",
+    "sources": [
+      "https://nla.gov.au/nla.news-article127199598",
+      "https://nla.gov.au/nla.news-article127231315",
+      "https://nla.gov.au/nla.news-article132378522"
+    ],
+    "role_evidence": {
+      "url": "https://nla.gov.au/nla.news-article127199598",
+      "quote": "The company revealed that former Fraser Government minister Dame Margaret Guilfoyle had resigned from the board yesterday, but Mr Coats said he could give no reason.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "margaret-guilfoyle",
+    "end_date": "1993-03-04",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Canberra Times, 5 March 1993, p. 1 (quote confirmed on page), reports that 'former Fraser Government minister Dame Margaret Guilfoyle had resigned from the board' of Southern Cross Airlines Holdings Ltd, parent of Compass Mark II. The company's prospectus advertisement of 11 May 1992 lists her among the board members, and the Canberra Times of 8 June 1993 refers to 'Dame Margaret Guilfoyle and another director, Brian Powell'."
+    }
+  },
+  {
+    "role": "Presiding Member, Board of Management",
+    "organisation": "Australian Institute of Family Studies",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id%3A%22media/pressrel/A5705%22",
+      "https://nla.gov.au/nla.obj-2317726019",
+      "https://nla.gov.au/nla.obj-1092815437",
+      "https://www.vic.gov.au/dame-margaret-guilfoyle-ac-dbe"
+    ],
+    "role_evidence": {
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id%3A%22media/pressrel/A5705%22",
+      "quote": "Dame Margaret will continue in the role of Presiding Member of the Board.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "margaret-guilfoyle",
+    "start_date": "1998-05",
+    "end_date": "2000-05",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Minister Warwick Smith's release of 16 July 1998 (quote confirmed on page) says she 'will continue in the role of Presiding Member of the Board'. The AIFS 1997-98 annual report lists her as 'Presiding Member (from May 1998)' and 'Senator for Victoria 1971-1987'. Table 2.2 of the AIFS 2005-06 annual report gives her term as presiding member as May 1998 to May 2000. This is a separate position from the existing Board Member entry: she joined the board earlier and replaced Ann Sherry as presiding member in May 1998."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Review of the Social Security Review and Appeals System",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://nla.gov.au/nla.obj-2324096726",
+      "https://nla.gov.au/nla.obj-2013421063",
+      "https://nla.gov.au/nla.obj-2326330563",
+      "https://nla.gov.au/nla.obj-2021046861",
+      "https://nla.gov.au/nla.obj-2021046384"
+    ],
+    "role_evidence": {
+      "url": "https://nla.gov.au/nla.obj-2324096726",
+      "quote": "This independent review is being chaired by Dame Margaret Guilfoyle.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "margaret-guilfoyle",
+    "start_date": "1996-12",
+    "end_date": "1997-08",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Social Security Appeals Tribunal 1996-97 annual report (quote confirmed on page) says the review announced on 20 December 1996 'is being chaired by Dame Margaret Guilfoyle'. The Department of Social Security 1997-98 annual report says the Government asked her to undertake the review in December 1996 and that she presented 'the Guilfoyle Report' to the Minister in August 1997. Page-level links added because the cited links open whole volumes."
+    }
+  },
+  {
+    "role": "Co-Chair",
+    "organisation": "Honouring Women Initiative",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://pmtranscripts.pmc.gov.au/node/23077",
+      "https://formerministers.dss.gov.au/441/media_r_22012002_1/",
+      "https://www.irishtimes.com/life-and-style/abroad/margaret-guilfoyle-irish-born-first-female-finance-minister-of-australia-1.4440476"
+    ],
+    "role_evidence": {
+      "url": "https://pmtranscripts.pmc.gov.au/node/23077",
+      "quote": "Two of them, Dame Margaret Guilfoyle and Joan Kirner have agreed to co-chair the initiative",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "margaret-guilfoyle",
+    "start_date": "2001-01",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "John Howard's launch speech, released 25 January 2001 (quote confirmed on page), says 'Dame Margaret Guilfoyle and Joan Kirner have agreed to co-chair the initiative'. Senator Vanstone's release of 22 January 2002 lists her as a Lead Ambassador and 'Former Senator for Victoria', showing the role continued. The Irish Times obituary also calls her co-chairwoman of the 2001 initiative."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "Family Services Council",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id%3A%22media/pressrel/9UG30%22"
+    ],
+    "role_evidence": {
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id%3A%22media/pressrel/9UG30%22",
+      "quote": "Other members are Dame Margaret Guilfoyle, Ms Dale Bagshaw, Dr Margaret Alston, Ms Susan Gribben, Mr Daniel Ford, Ms Helen Disney, Ms Dianne Gibson, Mr Paul Tyrrell, and Ms Helen Hambling.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "margaret-guilfoyle",
+    "start_date": "1997",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Attorney-General Daryl Williams's release of 14 July 1997 (quote confirmed on page), issued for the inaugural meeting of the Family Services Council's second term, names the new chair and says 'Other members are Dame Margaret Guilfoyle, Ms Dale Bagshaw...'. It describes the council as an independent advisory body to government. The title and name identify the former senator. A search for a second source and for an end date found nothing."
+    }
+  },
+  {
+    "role": "Committee Member",
+    "organisation": "Review of the Australian Blood Banking and Plasma Product Sector",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id%3A%22media/pressrel/H8806%22",
+      "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id%3A%22media/pressrel/7A946%22"
+    ],
+    "role_evidence": {
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id%3A%22media/pressrel/H8806%22",
+      "quote": "The other members of the Committee are Dame Margaret Guilfoyle, Professor Robert Beal and Professor Judith Whitworth.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "margaret-guilfoyle",
+    "start_date": "1999-05",
+    "end_date": "2001",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Health Minister Michael Wooldridge's release of 10 May 1999 (quote confirmed on page) establishes the review under Sir Ninian Stephen and says 'The other members of the Committee are Dame Margaret Guilfoyle, Professor Robert Beal and Professor Judith Whitworth'. His release of 8 June 2001, publishing the report, thanks the same four people for producing it."
+    }
+  },
+  {
+    "role": "Vice Chair",
+    "organisation": "Australian Children's Television Foundation",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id%3A%22media/pressrel/KD966%22"
+    ],
+    "role_evidence": {
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id%3A%22media/pressrel/KD966%22",
+      "quote": "Janet Holmes a Court [Chairman ACTF]; Dame Margaret Guilfoyle [Vice Chairman, ACTF]; Dame Beryl Beaurepaire, ACTF Board Members",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "margaret-guilfoyle",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Arts Minister Rod Kemp's speech to the ACTF 20th anniversary symposium, 20 March 2002 (quote confirmed on page), acknowledges 'Dame Margaret Guilfoyle [Vice Chairman, ACTF]' alongside Janet Holmes a Court as chairman. Her ACTF board service is independently recorded in the Australian Women's Register and the Senate condolence debate of 30 November 2020. Vice chair is a separate position from the existing Director entry. Searches for ACTF annual reports of the period found no dates for the vice-chair term."
+    }
+  },
+  {
+    "role": "Review Committee Member",
+    "organisation": "Social Policy Research Centre",
+    "category": "Education, Academia & Research",
+    "sources": ["https://nla.gov.au/nla.obj-2013421063", "https://nla.gov.au/nla.obj-2021070898"],
+    "role_evidence": {
+      "url": "https://nla.gov.au/nla.obj-2013421063",
+      "quote": "Membership of the review committee was: Mr Ian Castles AO (Chair), the Hon Dame Margaret Guilfoyle DBE and Professor John McCallum.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "margaret-guilfoyle",
+    "end_date": "1998-02",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Department of Social Security 1997-98 annual report (quote confirmed on page) says the Minister and the UNSW Vice-Chancellor appointed a committee to review the Social Policy Research Centre: 'Membership of the review committee was: Mr Ian Castles AO (Chair), the Hon Dame Margaret Guilfoyle DBE and Professor John McCallum'. It reported in February 1998. She was an external reviewer of the centre. Page-level link added because the cited link opens the whole volume."
+    }
+  },
+  {
+    "role": "Chair, Advisory Board",
+    "organisation": "JD Elevators PNG",
+    "category": "Science, Engineering & Technical Professions",
+    "sources": [
+      "https://jdelevators.com/about-us/",
+      "https://volleyball.org.au/wp-content/uploads/filr/14589/AnnualReport2024-2025.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://jdelevators.com/about-us/",
+      "quote": "Michael Johnson is the Chairman of the Advisory Board of JD Elevators PNG.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "michael-johnson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "JD Elevators PNG's own about page lists him as 'Chairman, Advisory Board' and says he 'is the Chairman of the Advisory Board of JD Elevators PNG', was 'elected to the Australian Parliament at 31 years of age and served three terms' and is a national board member for volleyball. Volleyball Australia's 2024-25 annual report states the same role and his 2001-2010 term in Parliament."
+    }
+  },
+  {
+    "role": "Chair, Advisory Board",
+    "organisation": "Orbitz Elevators",
+    "category": "Science, Engineering & Technical Professions",
+    "sources": [
+      "https://www.sportingwheelies.org.au/wp-content/uploads/SWDA0016-Annual-Report-2021-22_FA-WEB-004.pdf",
+      "https://web.archive.org/web/20180318022804/http://orbitzelevators.com.au/about-us/our-team/?team=Michael%20Johnson",
+      "https://www.sportingwheelies.org.au/wp-content/uploads/Annual-Report-2022-23-WEB-version.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.sportingwheelies.org.au/wp-content/uploads/SWDA0016-Annual-Report-2021-22_FA-WEB-004.pdf",
+      "quote": "He is Chairman of the Advisory Board of Orbitz Elevators and Executive Director of Kokoda Capital, and sits on the Advisory Boards of Black Sky Aerospace (BSA) and Grabba Technology Group.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "michael-johnson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Orbitz Elevators' own team page (archived March 2018) lists 'Michael Johnson, Chairman Advisory Board'. The Sporting Wheelies 2021-22 and 2022-23 annual reports say he 'is Chairman of the Advisory Board of Orbitz Elevators and Executive Director of Kokoda Capital', born in Hong Kong with University of Queensland arts and law degrees, which matches the former Member for Ryan."
+    }
+  },
+  {
+    "role": "Member, Advisory Board",
+    "organisation": "Black Sky Industries",
+    "category": "Defence & Military and Security",
+    "sources": [
+      "https://volleyball.org.au/wp-content/uploads/filr/14589/AnnualReport2024-2025.pdf",
+      "https://www.sportingwheelies.org.au/wp-content/uploads/SWDA0016-Annual-Report-2021-22_FA-WEB-004.pdf",
+      "https://www.sportingwheelies.org.au/wp-content/uploads/Annual-Report-2022-23-WEB-version.pdf",
+      "https://www.defenceconnect.com.au/industry/14685-black-sky-aerospace-rebrands-into-black-sky-industries"
+    ],
+    "role_evidence": {
+      "url": "https://volleyball.org.au/wp-content/uploads/filr/14589/AnnualReport2024-2025.pdf",
+      "quote": "He is Chairman of the Advisory Board of JD Elevators Group (PNG) & sits on the Advisory Board of Queensland’s two leading Private Sector Defence Manufacturers, Black Sky Industries (BSI) & EPE Global Defence Group (EPE).",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "michael-johnson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Volleyball Australia's 2024-25 annual report says he 'sits on the Advisory Board of Queensland's two leading Private Sector Defence Manufacturers, Black Sky Industries (BSI) & EPE Global Defence Group (EPE)' and was a three-term Member of the Australian Parliament from 2001-2010. The Sporting Wheelies 2021-22 and 2022-23 annual reports put him on the advisory board of Black Sky Aerospace, the company's name before it rebranded as Black Sky Industries (Defence Connect). Both bios appear in reports of bodies he was a director of; no page from the company itself was found naming him."
+    }
+  },
+  {
+    "role": "Member, Advisory Board",
+    "organisation": "EPE Global Defence Group",
+    "category": "Defence & Military and Security",
+    "sources": [
+      "https://volleyball.org.au/wp-content/uploads/filr/14589/AnnualReport2024-2025.pdf",
+      "https://www.epequip.com/meet-our-team/"
+    ],
+    "role_evidence": {
+      "url": "https://volleyball.org.au/wp-content/uploads/filr/14589/AnnualReport2024-2025.pdf",
+      "quote": "He is Chairman of the Advisory Board of JD Elevators Group (PNG) & sits on the Advisory Board of Queensland’s two leading Private Sector Defence Manufacturers, Black Sky Industries (BSI) & EPE Global Defence Group (EPE).",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "michael-johnson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "EPE's own 'Meet our team' page lists 'Michael A. Johnson' under the heading 'EPE Advisory Board'. Volleyball Australia's 2024-25 annual report says he sits on the advisory board of EPE Global Defence Group and identifies him as a three-term Member of the Australian Parliament from 2001-2010."
+    }
+  },
+  {
+    "role": "Member, Advisory Board",
+    "organisation": "Grabba Technology Group",
+    "category": "Technology (Software, IT & Digital Services)",
+    "sources": [
+      "https://www.sportingwheelies.org.au/wp-content/uploads/SWDA0016-Annual-Report-2021-22_FA-WEB-004.pdf",
+      "https://www.sportingwheelies.org.au/wp-content/uploads/Annual-Report-2022-23-WEB-version.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.sportingwheelies.org.au/wp-content/uploads/SWDA0016-Annual-Report-2021-22_FA-WEB-004.pdf",
+      "quote": "He is Chairman of the Advisory Board of Orbitz Elevators and Executive Director of Kokoda Capital, and sits on the Advisory Boards of Black Sky Aerospace (BSA) and Grabba Technology Group.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "michael-johnson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Sporting Wheelies 2021-22 and 2022-23 annual reports say he 'sits on the Advisory Boards of Black Sky Aerospace (BSA) and Grabba Technology Group'. The same bio names him Executive Director of Kokoda Capital, born in Hong Kong with University of Queensland arts and law degrees, which matches the former Member for Ryan. Grabba's current and archived (2022) about pages do not list an advisory board, so this rests on the annual report bios."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Sporting Wheelies and Disabled Association",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://www.sportingwheelies.org.au/wp-content/uploads/Annual-Report-2018.pdf",
+      "https://www.sportingwheelies.org.au/wp-content/uploads/Annual-Report-2019.pdf",
+      "https://www.sportingwheelies.org.au/wp-content/uploads/SWDA0016-Annual-Report-2021-22_FA-WEB-004.pdf",
+      "https://www.sportingwheelies.org.au/wp-content/uploads/Annual-Report-2022-23-WEB-version.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.sportingwheelies.org.au/wp-content/uploads/Annual-Report-2018.pdf",
+      "quote": "Directors was increased to seven, and we welcomed Michael Johnson, Anna Littleboy, Charles Gregory and Sandie Angus to the Board.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "michael-johnson",
+    "start_date": "2018",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Sporting Wheelies' 2018 annual report says the number of directors 'was increased to seven, and we welcomed Michael Johnson, Anna Littleboy, Charles Gregory and Sandie Angus to the Board'. He appears as a board member in the 2019, 2020-21, 2021-22 and 2022-23 reports. The later bios (Kokoda Capital, born in Hong Kong, University of Queensland arts and law) identify him as the former Member for Ryan. The association is now part of Spinal Life Australia and governed by that board, so the role has probably ended, but no source gave an end date."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Harvard Club of Queensland",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://volleyball.org.au/wp-content/uploads/filr/14589/AnnualReport2024-2025.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://volleyball.org.au/wp-content/uploads/filr/14589/AnnualReport2024-2025.pdf",
+      "quote": "Michael is a Director of the Harvard Club of Queensland & sits on the Queensland Board of the Australia-Vietnam Business Council (AVBC).",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "michael-johnson"
+  },
+  {
+    "role": "Member, Queensland Board",
+    "organisation": "Australia-Vietnam Business Council",
+    "category": "Diplomacy & International Relations",
+    "sources": [
+      "https://volleyball.org.au/wp-content/uploads/filr/14589/AnnualReport2024-2025.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://volleyball.org.au/wp-content/uploads/filr/14589/AnnualReport2024-2025.pdf",
+      "quote": "Michael is a Director of the Harvard Club of Queensland & sits on the Queensland Board of the Australia-Vietnam Business Council (AVBC).",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "michael-johnson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Volleyball Australia's 2024-25 annual report says he 'sits on the Queensland Board of the Australia-Vietnam Business Council (AVBC)' and identifies him as a three-term Member of the Australian Parliament from 2001-2010. This is the only source: the AVBC site is offline, and searches found coverage of its Queensland body (president Simon White) but no board list to check him against."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "East Coast Forum",
+    "category": "Professional Services & Management Consulting",
+    "sources": [
+      "https://me.sh/profile/michael-a-johnson",
+      "https://www.linkedin.com/pulse/power-networking-michael-a-johnson"
+    ],
+    "role_evidence": {
+      "url": "https://me.sh/profile/michael-a-johnson",
+      "quote": "He served as Advisory Board Chairman at M-Elec, Member Of The Board Of Advisors at Grabba and Black Sky Aerospace, Non-Executive Director at Sporting Wheelies and Disabled Association, Board Member at Sporting Wheelies of Queensland and QB28, Director at East Coast Forum, Chairman at East Coast Forum, among others.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "michael-johnson"
+  },
+  {
+    "role": "President",
+    "organisation": "Australia-Asia Business Council",
+    "category": "Diplomacy & International Relations",
+    "sources": [
+      "https://web.archive.org/web/20140726095922/http://www.creativeinnovationglobal.com.au/ci2012/speakers/michael-johnson/"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20140726095922/http://www.creativeinnovationglobal.com.au/ci2012/speakers/michael-johnson/",
+      "quote": "Michael is President of the Australia-Asia Business Council and is also a former Member of the Australian Parliament rising to become Federal Parliamentary Whip in 2007.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "michael-johnson"
+  },
+  {
+    "role": "Member, Advisory Board",
+    "organisation": "World Chinese Economic Forum",
+    "category": "Diplomacy & International Relations",
+    "sources": [
+      "https://web.archive.org/web/20140726095922/http://www.creativeinnovationglobal.com.au/ci2012/speakers/michael-johnson/"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20140726095922/http://www.creativeinnovationglobal.com.au/ci2012/speakers/michael-johnson/",
+      "quote": "Michael sits on the Global Council of the Asia Society and is a Member of the World Chinese Economic Forum Advisory Board.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "michael-johnson"
+  },
+  {
+    "role": "Political Commentator",
+    "organisation": "Sky News Australia",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "https://web.archive.org/web/20140726095922/http://www.creativeinnovationglobal.com.au/ci2012/speakers/michael-johnson/"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20140726095922/http://www.creativeinnovationglobal.com.au/ci2012/speakers/michael-johnson/",
+      "quote": "He is a regular political commentator on Australia’s Sky News network.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "michael-johnson"
+  },
+  {
+    "role": "Business Operator",
+    "organisation": "Self-employed (alarm installation business)",
+    "category": "Defence & Military and Security",
+    "sources": [
+      "https://www.indailysa.com.au/news/archive/2013/07/26/the-outsider-probing-adelaides-obsessions-8"
+    ],
+    "role_evidence": {
+      "url": "https://www.indailysa.com.au/news/archive/2013/07/26/the-outsider-probing-adelaides-obsessions-8",
+      "quote": "These days, Pratt runs an alarm installation business.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "michael-pratt",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "InDaily, 26 Jul 2013 ('The Outsider'), states: 'These days, Pratt runs an alarm installation business.' The same item identifies him as the Michael Pratt who won the 1988 by-election for the federal seat of Adelaide and lost it in 1990, so there is no namesake risk, and the role is 23 years after he left parliament. The quote was checked against the page text. This is the only source found: searches for the business name and for a second report of it returned nothing, so the start date, end date and trading name are unknown."
+    }
+  },
+  {
+    "role": "Deputy Commissioner (Military Sexual Violence Inquiry)",
+    "organisation": "Defence and Veterans' Service Commission",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.minister.defence.gov.au/media-releases/2026-09-05/stott-despoja-lead-military-sexual-violence-inquiry",
+      "https://www.dvsc.gov.au/node/164"
+    ],
+    "role_evidence": {
+      "url": "https://www.minister.defence.gov.au/media-releases/2026-09-05/stott-despoja-lead-military-sexual-violence-inquiry",
+      "quote": "I am pleased to announce Natasha Stott Despoja AC has been appointed Deputy Commissioner of the independent Defence and Veteran Service Commission (DVSC) to lead the inquiry into Military Sexual Violence as recommended by the Royal Commission into Defence and Veteran Suicide.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "start_date": "2026-09",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Minister for Defence Personnel media release (5 Sep 2026): she 'has been appointed Deputy Commissioner of the independent Defence and Veteran Service Commission (DVSC) to lead the inquiry into Military Sexual Violence'. The DVSC's own news page confirms the appointment and identifies her as a current CEDAW member."
+    }
+  },
+  {
+    "role": "Advisory Board Chair",
+    "organisation": "Australian Centre for Child Protection, Adelaide University",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://adelaide.edu.au/about/news/2026/natasha-stott-despoja-ao-to-chair-board-of-national-centre-for-p/",
+      "https://accp.adelaide.edu.au/about-us/governance/accp-advisory-board/"
+    ],
+    "role_evidence": {
+      "url": "https://adelaide.edu.au/about/news/2026/natasha-stott-despoja-ao-to-chair-board-of-national-centre-for-p/",
+      "quote": "led Natasha Stott Despoja AO to accept the role of chair of the Advisory Board for the Australian Centre for Child Protection (ACCP) at Adelaide University.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "start_date": "2026-09",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Adelaide University news (2 Sep 2026): she accepted 'the role of chair of the Advisory Board for the Australian Centre for Child Protection (ACCP)'. The ACCP board page lists her as 'ACCP Advisory Board Chair'."
+    }
+  },
+  {
+    "role": "Principal",
+    "organisation": "Deloitte",
+    "category": "Professional Services & Management Consulting",
+    "sources": [
+      "https://www.saxton.com.au/speakers/natasha-stott-despoja",
+      "https://www.pmc.gov.au/sites/default/files/2023-12/cv-natasha-stott-despoja-ao.pdf",
+      "https://carriesbeanies4braincancer.com/team/natasha-stott-despoja",
+      "https://www.crikey.com.au/2023/07/11/revolving-door-list-big-four-politics-consultants/"
+    ],
+    "role_evidence": {
+      "url": "https://www.saxton.com.au/speakers/natasha-stott-despoja",
+      "quote": "Natasha is a Principal at Deloitte and currently serves as a non-executive Director of The Australian Ballet, Global Citizen and Carrie's Beanies for Brain Cancer.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "CV published by PM&C (Dec 2023) lists 'Principal, Deloitte' under current positions. Her Saxton profile and the Carrie's Beanies board page say the same, and Crikey (11 Jul 2023) reports that the former Democrats senator 'had joined Deloitte as of 2022'. No source found gives an exact start date or says whether the role has ended."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Global Citizen Australia",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.globalcitizen.org/enquiries/press/2020/hon-mary-wooldridge-chair-global-citizens-australian-board-direc/",
+      "https://www.globalcitizen.org/enquiries/press/2021/global-citizen-appoints-terence-jeyaretnam-and-anna-robson-austr/",
+      "https://www.pmc.gov.au/sites/default/files/2023-12/cv-natasha-stott-despoja-ao.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.globalcitizen.org/enquiries/press/2020/hon-mary-wooldridge-chair-global-citizens-australian-board-direc/",
+      "quote": "recent appointments of Directors, Professor Linda Kristjanson AO and Natasha Stott Despoja AO.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Global Citizen press release (25 Aug 2020) announces 'recent appointments of Directors, Professor Linda Kristjanson AO and Natasha Stott Despoja AO' to its Australian Board, with a bio identifying the former senator. The 2021 release lists her among existing directors. Start date left blank: the PM&C CV gives 'Board member, Global Citizen (2018)', which does not match the 2020 release."
+    }
+  },
+  {
+    "role": "Life Patron",
+    "organisation": "Our Watch",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://web.archive.org/web/20240624000642/https://www.ourwatch.org.au/news/our-watch-appoints-life-patron-natasha-stott-despoja-ao",
+      "https://www.gg.gov.au/sites/default/files/2026-06/KB26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AC%20Companion.pdf",
+      "https://www.royalcommissiondfsv.sa.gov.au/about/about-the-commissioner"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20240624000642/https://www.ourwatch.org.au/news/our-watch-appoints-life-patron-natasha-stott-despoja-ao",
+      "quote": "The Our Watch Board today announced the appointment of Inaugural Chair Natasha Stott Despoja AO as Life Patron.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "start_date": "2022-08",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Our Watch news (22 Aug 2022): 'The Our Watch Board today announced the appointment of Inaugural Chair Natasha Stott Despoja AO as Life Patron.' The Governor-General's 2026 honours notes list 'Life Patron, since 2022'. Separate from the existing Founding Chair entry."
+    }
+  },
+  {
+    "role": "Patron",
+    "organisation": "Burnet Institute",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://web.archive.org/web/20170420020901/http://www.burnet.edu.au/news/546_natasha_stott_despoja_returns_to_burnet",
+      "https://www.anu.edu.au/about/governance/committees/ms-natasha-stott-despoja-ao"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20170420020901/http://www.burnet.edu.au/news/546_natasha_stott_despoja_returns_to_burnet",
+      "quote": "Natasha Stott Despoja AM, is taking up a new role with Burnet Institute as a Patron.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "start_date": "2015-07",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Burnet Institute news (21 Jul 2015): she 'is taking up a new role with Burnet Institute as a Patron', distinguished there from her 2008-13 board membership, which is the existing entry."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "beyondblue",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://thirdsector.com.au/new-third-sector-appointments-3-2/",
+      "https://web.archive.org/web/20130421094454/http://ovariancancer.net.au/about-us/national-state-territory-ambassadors/natasha-stott-despoja/",
+      "https://web.archive.org/web/20170401060607/http://www.abc.net.au/profiles/content/s3297703.htm",
+      "https://web.archive.org/web/20190722203520/https://probonoaustralia.com.au/news/2013/04/new-deputy-chair-for-depression-not-for-profit/"
+    ],
+    "role_evidence": {
+      "url": "https://thirdsector.com.au/new-third-sector-appointments-3-2/",
+      "quote": "Stott Despoja, joined the organisation’s board in 2008 after a successful career in politics",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "start_date": "2008",
+    "end_date": "2013",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Pro Bono Australia (24 Apr 2013): beyondblue 'announced its board member, Natasha Stott Despoja, has been elevated to the position of Deputy Chair'; she 'joined the board in 2008 after a successful career in federal politics' and is quoted as having joined 'nearly five years ago', which puts the start after June 2008. Third Sector gives the same 2008 date. The board seat preceded the existing Deputy Chair entry and is a different position."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "United Nations High Level Working Group on the Health and Human Rights of Women, Children and Adolescents",
+    "category": "Diplomacy & International Relations",
+    "sources": [
+      "https://www.apln.network/members/australia/natasha-stott-despoja/bio",
+      "https://www.pmc.gov.au/sites/default/files/2023-12/cv-natasha-stott-despoja-ao.pdf",
+      "https://www.anu.edu.au/about/governance/committees/ms-natasha-stott-despoja-ao",
+      "https://www.royalcommissiondfsv.sa.gov.au/about/about-the-commissioner"
+    ],
+    "role_evidence": {
+      "url": "https://www.apln.network/members/australia/natasha-stott-despoja/bio",
+      "quote": "was a member of the 2017 UN High Level Working Group on the Health and Human Rights of Women, Children and Adolescents.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "start_date": "2017",
+    "end_date": "2017",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ANU Council bio: she 'served on the 2017 UN High Level Working Group on the Health and Human Rights of Women, Children and Adolescents'. The PM&C CV lists 'Member' of the group (2017), and the South Australian royal commission's site also confirms she served on it. The group was set up in 2016, but every source that dates her membership gives 2017, so the dates stand."
+    }
+  },
+  {
+    "role": "Leadership Council Member",
+    "organisation": "Global Women's Institute, George Washington University",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://wla.edu.au/award-winners/natasha-stott-despoja-ao",
+      "https://web.archive.org/web/20240228022257/https://globalwomensinstitute.gwu.edu/our-leadership-council",
+      "https://www.gg.gov.au/sites/default/files/2026-06/KB26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AC%20Companion.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://wla.edu.au/award-winners/natasha-stott-despoja-ao",
+      "quote": "a member of the Global Women’s Institute Leadership Council at George Washington University.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Global Women's Institute's own 'Our Leadership Council' page (archived Feb 2024) profiles her as a council member and identifies the former senator. The Governor-General's 2026 honours notes list the George Washington University council membership as current."
+    }
+  },
+  {
+    "role": "Advisory Panel Member",
+    "organisation": "Australian Privacy Foundation",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://web.archive.org/web/20170420020901/http://www.burnet.edu.au/news/546_natasha_stott_despoja_returns_to_burnet",
+      "https://privacy.org.au/about/contacts/advisorypanel/",
+      "https://web.archive.org/web/20180209090356/http://natashastottdespoja.com/about",
+      "https://www.gg.gov.au/sites/default/files/2026-06/KB26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AC%20Companion.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20170420020901/http://www.burnet.edu.au/news/546_natasha_stott_despoja_returns_to_burnet",
+      "quote": "Ms Stott Despoja sits on the Advisory Panel of the Australian Privacy Foundation",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Australian Privacy Foundation's own Advisory Panel page lists 'Natasha Stott Despoja AO, Senator 1995-2008'. Burnet's July 2015 article says she 'sits on the Advisory Panel of the Australian Privacy Foundation'. Start date left blank: the Governor-General's notes say 'since 2019', which the 2015 article contradicts."
+    }
+  },
+  {
+    "role": "Columnist",
+    "organisation": "The Advertiser",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "https://web.archive.org/web/20170401060607/http://www.abc.net.au/profiles/content/s3297703.htm",
+      "https://web.archive.org/web/20180209090356/http://natashastottdespoja.com/about",
+      "https://web.archive.org/web/20130421094454/http://ovariancancer.net.au/about-us/national-state-territory-ambassadors/natasha-stott-despoja/",
+      "https://www.gg.gov.au/sites/default/files/2026-06/KB26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AC%20Companion.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20170401060607/http://www.abc.net.au/profiles/content/s3297703.htm",
+      "quote": "She regularly writes a column for The Advertiser and previously wrote articles for The Business Spectator",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's 2026 honours notes list 'Columnist, The Advertiser, since 2019'. Her ABC Adelaide profile (Aug 2011) says 'She regularly writes a column for The Advertiser', so she held the role earlier than the 2019 date; start date left blank."
+    }
+  },
+  {
+    "role": "Columnist",
+    "organisation": "Business Spectator",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "https://web.archive.org/web/20130421094454/http://ovariancancer.net.au/about-us/national-state-territory-ambassadors/natasha-stott-despoja/",
+      "https://web.archive.org/web/20131116063242/http://secondbite.org/our-ambassadors",
+      "https://web.archive.org/web/20100921202610/http://www.businessspectator.com.au/bs.nsf/filterSpectatorsc?openview&restricttocategory=Natasha%20Stott%20Despoja"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20130421094454/http://ovariancancer.net.au/about-us/national-state-territory-ambassadors/natasha-stott-despoja/",
+      "quote": "is a columnist for The Adelaide Advertiser and The Business Spectator.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Business Spectator's own archived site (Sep 2010) lists her in the masthead section 'The Spectators' alongside Alan Kohler and Robert Gottliebsen, with an author page of 26 articles running at roughly weekly intervals in mid-2010. Ovarian Cancer Australia's bio calls her 'a columnist for The Adelaide Advertiser and The Business Spectator'. ABC Adelaide's Aug 2011 profile puts this role in the past ('previously wrote articles')."
+    }
+  },
+  {
+    "role": "Ambassador",
+    "organisation": "Fay Gale Centre for Research on Gender, University of Adelaide",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://adelaide.edu.au/about/news/2026/adelaide-university-community-recognised-in-king-s-birthday-hono/",
+      "https://www.gg.gov.au/sites/default/files/2026-06/KB26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AC%20Companion.pdf",
+      "https://carriesbeanies4braincancer.com/team/natasha-stott-despoja"
+    ],
+    "role_evidence": {
+      "url": "https://adelaide.edu.au/about/news/2026/adelaide-university-community-recognised-in-king-s-birthday-hono/",
+      "quote": "Ms Stott Despoja is an Ambassador for the Fay Gale Centre for Research on Gender",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Adelaide University news (2026 King's Birthday honours): 'Ms Stott Despoja is an Ambassador for the Fay Gale Centre for Research on Gender'. The Governor-General's notes list the same ambassadorship as current."
+    }
+  },
+  {
+    "role": "Ambassador",
+    "organisation": "The Orangutan Project",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "https://theorangutanproject.org/-6",
+      "https://www.anu.edu.au/about/governance/committees/ms-natasha-stott-despoja-ao",
+      "https://www.pmc.gov.au/sites/default/files/2023-12/cv-natasha-stott-despoja-ao.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://theorangutanproject.org/-6",
+      "quote": "Natasha Stott Despoja, former politician and Leader of the Australian Democrats and husband, Ian Smith, joined The Orangutan Project as ambassadors in early 2013",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "start_date": "2013",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Orangutan Project's own page: she and Ian Smith 'joined The Orangutan Project as ambassadors in early 2013'. The ANU Council bio and the PM&C CV also list the role."
+    }
+  },
+  {
+    "role": "Ambassador",
+    "organisation": "Ovarian Cancer Australia",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.anu.edu.au/about/governance/committees/ms-natasha-stott-despoja-ao",
+      "https://web.archive.org/web/20170420020901/http://www.burnet.edu.au/news/546_natasha_stott_despoja_returns_to_burnet",
+      "https://web.archive.org/web/20130421094454/http://ovariancancer.net.au/about-us/national-state-territory-ambassadors/natasha-stott-despoja/",
+      "https://www.pmc.gov.au/sites/default/files/2023-12/cv-natasha-stott-despoja-ao.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.anu.edu.au/about/governance/committees/ms-natasha-stott-despoja-ao",
+      "quote": "She was an Ambassador for Ovarian Cancer Australia",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ANU Council bio: 'She was an Ambassador for Ovarian Cancer Australia'. Ovarian Cancer Australia's own site (archived Apr 2013) profiles her in its national/state ambassadors section, and Burnet's 2015 article also names the role."
+    }
+  },
+  {
+    "role": "Ambassador",
+    "organisation": "ENUF (Living Positive Victoria)",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.anu.edu.au/about/governance/committees/ms-natasha-stott-despoja-ao",
+      "https://web.archive.org/web/20170420020901/http://www.burnet.edu.au/news/546_natasha_stott_despoja_returns_to_burnet",
+      "https://www.starobserver.com.au/news/new-lead-for-hiv-positive-women/98291",
+      "https://www.pmc.gov.au/sites/default/files/2023-12/cv-natasha-stott-despoja-ao.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.anu.edu.au/about/governance/committees/ms-natasha-stott-despoja-ao",
+      "quote": "is an Ambassador for The Orangutan Project and the HIV/AIDS anti-stigma campaign, ENUF.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Star Observer (21 Feb 2013) reports that she, Ian Smith and Deanna Blegg 'joined the Melbourne-based ENUF campaign as its newest ambassadors', describing it as Living Positive Victoria's campaign. The ANU Council bio says she 'is an Ambassador for ... the HIV/AIDS anti-stigma campaign, ENUF'. The Star Observer report supports a February 2013 start."
+    }
+  },
+  {
+    "role": "Arise Fund Ambassador",
+    "organisation": "ActionAid Australia",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://womensagenda.com.au/author/natashastottdespoja",
+      "https://womensagenda.com.au/?p=70833",
+      "https://actionaid.org.au/arisefund/",
+      "https://actionaid.org.au/wp-content/uploads/2025/12/Arise-Impact-Report-2025.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://womensagenda.com.au/author/natashastottdespoja",
+      "quote": "Natasha is ActionAid’s Arise Fund Ambassador",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ActionAid Australia's own Arise Fund page attributes a quote to 'Natasha Stott Despoja AO, Arise Fund Ambassador', and its 2025 Arise impact report lists her under 'Ambassadors'. Women's Agenda states the same role."
+    }
+  },
+  {
+    "role": "Arise Leadership Circle Member",
+    "organisation": "ActionAid Australia",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.globalcitizen.org/enquiries/press/2020/hon-mary-wooldridge-chair-global-citizens-australian-board-direc/",
+      "https://web.archive.org/web/20210120101711/https://actionaid.org.au/arisefund/",
+      "https://www.devex.com/news/calls-for-women-s-leadership-in-humanitarian-responses-92937"
+    ],
+    "role_evidence": {
+      "url": "https://www.globalcitizen.org/enquiries/press/2020/hon-mary-wooldridge-chair-global-citizens-australian-board-direc/",
+      "quote": "a member of the ANU Council, the ActionAid Arise Leadership Circle",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ActionAid Australia's own Arise Fund page (archived Jan 2021) credits her as 'Natasha Stott Despoja AO, Arise Leadership Circle Member' and profiles her in the Leadership Circle section. Devex (June 2018) names her in the circle that backed the fund's Australian launch, and the Global Citizen release (Aug 2020) lists the membership. ActionAid's 2021 impact report no longer lists her in the circle, and later ActionAid pages title her Ambassador, so this is a separate, earlier position from candidate 16."
+    }
+  },
+  {
+    "role": "Alumni Advisory Committee Member",
+    "organisation": "University of Adelaide",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://web.archive.org/web/20170401060607/http://www.abc.net.au/profiles/content/s3297703.htm"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20170401060607/http://www.abc.net.au/profiles/content/s3297703.htm",
+      "quote": "Natasha is a director of beyondblue, the Burnet Institute and the South Australian Museum, and is a member of the Advertising Standards board, the Museum of Australian Democracy advisory council, the Alumni advisory committee of the University of Adelaide, and the Big Issue's SA advisory committee.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ABC Adelaide's profile of her (19 Aug 2011) identifies the former senator and says she 'is a member of ... the Alumni advisory committee of the University of Adelaide', three years after she left parliament. This is the only source: searches for her with the university's alumni committee, Lumen and Adelaidean found no second one. The other roles in the same sentence are confirmed elsewhere."
+    }
+  },
+  {
+    "role": "South Australian Advisory Committee Member",
+    "organisation": "The Big Issue",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://web.archive.org/web/20170401060607/http://www.abc.net.au/profiles/content/s3297703.htm"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20170401060607/http://www.abc.net.au/profiles/content/s3297703.htm",
+      "quote": "Natasha is a director of beyondblue, the Burnet Institute and the South Australian Museum, and is a member of the Advertising Standards board, the Museum of Australian Democracy advisory council, the Alumni advisory committee of the University of Adelaide, and the Big Issue's SA advisory committee.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "natasha-stott-despoja",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ABC Adelaide's profile of her (19 Aug 2011) identifies the former senator and says she 'is a member of ... the Big Issue's SA advisory committee', three years after she left parliament. This is the only source: searches for her with The Big Issue and its South Australian committee found no second one. The other roles in the same sentence are confirmed elsewhere."
+    }
+  },
+  {
+    "role": "Council Member",
+    "organisation": "Southern Cross University",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://gazette.nsw.gov.au/gazette/2010/10/2010-122.pdf",
+      "https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/members-details?memberId=2077",
+      "https://www.scu.edu.au/media/scu-dep/about/documents/Southern-Cross-University-Annual-Report-2005.pdf",
+      "https://www.scu.edu.au/media/scu-dep/about/documents/Southern-Cross-University-Annual-Report-2014.pdf",
+      "https://www.scu.edu.au/about/leadership/university-council/awards-and-bursaries/honorary-fellows/"
+    ],
+    "role_evidence": {
+      "url": "https://gazette.nsw.gov.au/gazette/2010/10/2010-122.pdf",
+      "quote": "I, Verity Firth, Minister for Education and Training, in pursuance of sections 10(1)(b) and 10(4) of the Southern Cross University Act, 1993, appoint the following persons as members of the Council of Southern Cross University for terms of office commencing on 3 September 2010 and expiring on 2 September 2014: • The Hon Justice Terence Sheahan AO • Mr Warren Grimshaw AM • Ms Alison Page • Mr Neville Newell",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "neville-newell",
+    "start_date": "1999",
+    "end_date": "2014-09-02",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "NSW Government Gazette No. 122 (22 October 2010) has the quoted notice: the Minister for Education and Training appoints Mr Neville Newell to the Council of Southern Cross University from 3 September 2010 to 2 September 2014. Identity: the NSW Parliament page for the former Member for Tweed (pk 2077, read from a Wayback copy because the live page blocks automated access) lists him as 'Legislative Assembly Representative on the Council of Southern Cross University', ending 21 December 2004 when that office was abolished. SCU's 2005 annual report lists 'Neville Newell MLA' among external members elected by Council, the 2006, 2007 and 2010 reports list him as a member, and the 2014 report gives 'Ministerial appointment, Term expired 2 September 2014'. SCU's honorary fellows page gives his qualifications as DipAppSc(Ag)(HAC) and DipEd(Armidale CAE), matching the former MP. The start is left at year precision: the Parliament page says 3 March 1999, which is before his election to the Assembly on 27 March 1999."
+    }
+  },
+  {
+    "role": "Member for Bass",
+    "organisation": "Tasmanian House of Assembly",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.parliament.tas.gov.au/__data/assets/pdf_file/0022/43816/rae.pdf",
+      "https://www.parliament.tas.gov.au/resources/about-parliament/historyindex/members/raep664",
+      "https://biography.senate.gov.au/rae-peter-elliot/"
+    ],
+    "role_evidence": {
+      "url": "https://www.parliament.tas.gov.au/__data/assets/pdf_file/0022/43816/rae.pdf",
+      "quote": "I welcome the opportunity to speak as a newly-elected member for the State seat of Bass.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "peter-rae",
+    "start_date": "1986-02-08",
+    "end_date": "1989-05-13",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Parliament of Tasmania member record for Peter Elliot Rae: House of Assembly, electorate Bass, 8 February 1986 to 13 May 1989 (defeated), with the comment 'Senator 1968-86'. His inaugural speech contains the quoted words. The Senate biography also says he resigned from the Senate on 16 January 1986 and was elected for Bass in February."
+    }
+  },
+  {
+    "role": "Minister for Education and Technology",
+    "organisation": "Government of Tasmania",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.rosemaryarmitage.com/single-post/2016/08/23/peter-rae-ao-tribute",
+      "https://biography.senate.gov.au/rae-peter-elliot/",
+      "https://web.archive.org/web/20180505225823/http://www.wwindea.org/wwea-general-assembly-elects-peter-rae-as-wwea-president/"
+    ],
+    "role_evidence": {
+      "url": "https://www.rosemaryarmitage.com/single-post/2016/08/23/peter-rae-ao-tribute",
+      "quote": "Peter Rae is well known for his parliamentary career as Liberal Senator for Tasmania from 1968 to 1986 and as former Minister for Education and Technology in the Tasmanian Parliament from 1986 to 1989.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "peter-rae",
+    "start_date": "1986",
+    "end_date": "1989",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Rosemary Armitage MLC's tribute speech calls him 'former Minister for Education and Technology in the Tasmanian Parliament from 1986 to 1989', and the CV published by the World Wind Energy Association says 'Tasmanian Minister for Education and Technology'. The Senate biography confirms the Gray ministry appointment but lists the portfolios as education and the arts, industrial relations, deregulation and technology, then technology and youth affairs from February 1989, so this title is a condensed form."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Australian Education Council",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://web.archive.org/web/20080101094913/http://www.alumni.utas.edu.au/awards_archive.html",
+      "https://web.archive.org/web/20180505225823/http://www.wwindea.org/wwea-general-assembly-elects-peter-rae-as-wwea-president/"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20080101094913/http://www.alumni.utas.edu.au/awards_archive.html",
+      "quote": "In 1988 he was elected Chairman of the Australian Education Council, an office he held for two years.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "peter-rae",
+    "start_date": "1988",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "University of Tasmania 2005 Distinguished Alumni Award citation for the Hon Peter Elliott Rae: 'In 1988 he was elected Chairman of the Australian Education Council, an office he held for two years.' The CV published by the World Wind Energy Association also lists 'Chairman of the Australian Education Council'. The Council was made up of education ministers, which fits his Tasmanian portfolio. Searches for a Council record naming the chair found none."
+    }
+  },
+  {
+    "role": "Board Member",
+    "organisation": "Hydro-Electric Commission",
+    "category": "Energy (Renewables & Traditional)",
+    "sources": [
+      "https://web.archive.org/web/20070902140504/http://www.hydro.com.au/home/Corporate/Publications/Media+Releases/Announcement+regarding+Hydro+Electric+Corporation+Chairman+Peter+Rae.htm",
+      "https://web.archive.org/web/20080101094913/http://www.alumni.utas.edu.au/awards_archive.html",
+      "https://www.rosemaryarmitage.com/single-post/2016/08/23/peter-rae-ao-tribute"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20070902140504/http://www.hydro.com.au/home/Corporate/Publications/Media+Releases/Announcement+regarding+Hydro+Electric+Corporation+Chairman+Peter+Rae.htm",
+      "quote": "Mr Rae joined the Board in 1992 and in early 1993 was appointed chairman.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "peter-rae",
+    "start_date": "1992",
+    "end_date": "1993",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Hydro Tasmania media release, 15 September 2004: 'Mr Rae joined the Board in 1992 and in early 1993 was appointed chairman.' The University of Tasmania citation says 'In 1992 he was appointed to the Hydro-Electric Commission'. This is the board seat before the chairmanship already listed, so it is a separate position."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Ten Days on the Island",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://web.archive.org/web/20080101094913/http://www.alumni.utas.edu.au/awards_archive.html",
+      "https://biography.senate.gov.au/rae-peter-elliot/"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20080101094913/http://www.alumni.utas.edu.au/awards_archive.html",
+      "quote": "Peter is Director of number of businesses and community organisations including the 10 Days on the Island Festival.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "peter-rae",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "University of Tasmania 2005 Distinguished Alumni Award citation: 'Peter is Director of number of businesses and community organisations including the 10 Days on the Island Festival.' The Senate biography separately says he helped establish the festival. Searches of the festival's own pages found no historical board list, so the term dates are unknown."
+    }
+  },
+  {
+    "role": "Vice President",
+    "organisation": "World Wind Energy Association",
+    "category": "Energy (Renewables & Traditional)",
+    "sources": [
+      "https://w3.windfair.net/wind-energy/pr/5595-peter-rae-elected-as-vice-chairman-of-ren21",
+      "https://www.windtech-international.com/review/the-wwea-at-the-4th-wwec",
+      "https://web.archive.org/web/20180505225823/http://www.wwindea.org/wwea-general-assembly-elects-peter-rae-as-wwea-president/"
+    ],
+    "role_evidence": {
+      "url": "https://w3.windfair.net/wind-energy/pr/5595-peter-rae-elected-as-vice-chairman-of-ren21",
+      "quote": "Peter Rae has been Vice President of the World Wind Energy Association since 2003 and has been representing WWEA and the International Renewable Energy Alliance on the REN21 Steering Committee since its creation in 2005.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "peter-rae",
+    "start_date": "2003",
+    "end_date": "2005",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "World Wind Energy Association release of 2 December 2008, carried by windfair: 'Peter Rae has been Vice President of the World Wind Energy Association since 2003'. He became Senior Vice President at the November 2005 general assembly, which supports the 2005 end date."
+    }
+  },
+  {
+    "role": "President Emeritus",
+    "organisation": "World Wind Energy Association",
+    "category": "Energy (Renewables & Traditional)",
+    "sources": ["https://wwindea.org/organisation/board"],
+    "role_evidence": {
+      "url": "https://wwindea.org/organisation/board",
+      "quote": "Hon. Peter Rae AO WWEA President Emeritus",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "peter-rae",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The World Wind Energy Association's current board page lists 'Hon. Peter Rae AO, WWEA President Emeritus, Australia' under 'Presidents Emeritus'. The page does not say when the title was conferred; he stepped down as President in November 2023."
+    }
+  },
+  {
+    "role": "Board Member",
+    "organisation": "International Solar Energy Society",
+    "category": "Energy (Renewables & Traditional)",
+    "sources": [
+      "https://web.archive.org/web/20180505225823/http://www.wwindea.org/wwea-general-assembly-elects-peter-rae-as-wwea-president/",
+      "https://wwindea.org/wwea-general-assembly-elects-peter-rae-as-wwea-president/",
+      "https://www.ises.org/node/1200"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20180505225823/http://www.wwindea.org/wwea-general-assembly-elects-peter-rae-as-wwea-president/",
+      "quote": "Member of the board of the International Solar Energy Society 2005-2011 and awarded ISES Fellow 2015",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "peter-rae",
+    "start_date": "2005",
+    "end_date": "2011",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The CV published by the World Wind Energy Association with its October 2015 release on his election as President: 'Member of the board of the International Solar Energy Society 2005-2011 and awarded ISES Fellow 2015'. The society's own site confirms the 2015 fellowship, listing Mr Peter Rae AO among Fellows 'who previously held the ISES Honorary Director title'. A 2012 lecture biography also says he 'has served on the Board of several of the other Alliance partners', of which the society is one. No archived society board list for 2005-2011 could be found, so the exact dates rest on the CV."
+    }
+  },
+  {
+    "role": "Steering Committee Member",
+    "organisation": "REN21",
+    "category": "Energy (Renewables & Traditional)",
+    "sources": [
+      "https://web.archive.org/web/20180505225823/http://www.wwindea.org/wwea-general-assembly-elects-peter-rae-as-wwea-president/",
+      "https://wwindea.org/wwea-general-assembly-elects-peter-rae-as-wwea-president/",
+      "https://w3.windfair.net/wind-energy/pr/5595-peter-rae-elected-as-vice-chairman-of-ren21",
+      "https://opus.lib.uts.edu.au/bitstream/10453/117208/1/REN21_10yr.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20180505225823/http://www.wwindea.org/wwea-general-assembly-elects-peter-rae-as-wwea-president/",
+      "quote": "Member of the REN21 Steering Committee since 2004 and Vice Chairman 2008-2013",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "peter-rae",
+    "start_date": "2004",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "REN21's own report 'The First Decade: 2004-2014' lists 'Peter Rae, REN Alliance' among the Members at Large on its Steering Committee page. The CV published by the World Wind Energy Association says 'Member of the REN21 Steering Committee since 2004'; its 2008 release dates this to 2005. This is a separate position from the Vice Chair role already listed."
+    }
+  },
+  {
+    "role": "International Jury Member",
+    "organisation": "Energy Globe Awards",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "https://tasmaniantimes.com/wp-content/uploads/attachments/ATA_Peter_Rae_talk_15_October_2012.pdf",
+      "https://web.archive.org/web/20180505225823/http://www.wwindea.org/wwea-general-assembly-elects-peter-rae-as-wwea-president/",
+      "https://www.rosemaryarmitage.com/single-post/2016/08/23/peter-rae-ao-tribute"
+    ],
+    "role_evidence": {
+      "url": "https://tasmaniantimes.com/wp-content/uploads/attachments/ATA_Peter_Rae_talk_15_October_2012.pdf",
+      "quote": "He is also a Vice Chairman of REN21 and a member of the International Jury of the Energy Globe Sustainability Awards.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "peter-rae",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Rosemary Armitage MLC's tribute speech: 'a member of the five-person international jury, and founding member, for the Energy Globe Awards for sustainable development'. The 2012 lecture biography and the CV published by the World Wind Energy Association ('member of the International Awards Jury') agree. This is a separate position from the Energy Globe Foundation honorary board seat already listed."
+    }
+  },
+  {
+    "role": "Greens Candidate for Adelaide",
+    "organisation": "Greens South Australia",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.indailysa.com.au/news/archive/2018/03/27/need-make-changes-simms-challenges-hanson-young-senate-spot",
+      "https://www.indailysa.com.au/news/archive/2017/06/26/simms-launches-political-comeback-bid"
+    ],
+    "role_evidence": {
+      "url": "https://www.indailysa.com.au/news/archive/2018/03/27/need-make-changes-simms-challenges-hanson-young-senate-spot",
+      "quote": "Simms was most recently the Greens’ candidate for the state seat of Adelaide, which was retained at this month’s election by Liberal MP Rachel Sanderson.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "robert-simms",
+    "start_date": "2017-06-25",
+    "end_date": "2018-03-17",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "InDaily 27 Mar 2018, about the former Senator: 'Simms was most recently the Greens' candidate for the state seat of Adelaide'. InDaily 26 Jun 2017 reports the party chose him on the Sunday (25 June 2017) to contest the seat. Separate from his 2014 candidacy for the same seat."
+    }
+  },
+  {
+    "role": "Board Member",
+    "organisation": "Adelaide Park Lands Authority",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://meetings.cityofadelaide.com.au/Data/Council/201812111800/Agenda/Council%20Meeting%20-%20Minutes%20without%20conf%20-%2011%20December%202018.pdf",
+      "https://meetings.cityofadelaide.com.au/Data/Adelaide%20Park%20Lands%20Authority/201902211730/Agenda/Adelaide%20Park%20Lands%20Authority%20Board%20Meeting%20-%20Minutes%20without%20conf%20-%2021%20February%202019.pdf",
+      "https://www.indailysa.com.au/news/archive/2019/03/28/city-council-accused-of-rolling-over-on-changes-to-park-lands-authority"
+    ],
+    "role_evidence": {
+      "url": "https://meetings.cityofadelaide.com.au/Data/Council/201812111800/Agenda/Council%20Meeting%20-%20Minutes%20without%20conf%20-%2011%20December%202018.pdf",
+      "quote": "That Council appoints (contingent upon consultation with the Minister for Planning) Councillors Moran, Simms, Dr Donovan and Martin to the Board of the Adelaide Park Lands Authority for an interim period commencing 1 January 2019 and expiring 31 March 2019.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "robert-simms",
+    "start_date": "2019-01-01",
+    "end_date": "2019-03-31",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "City of Adelaide Council minutes 11 Dec 2018 appoint Councillors Moran, Simms, Dr Donovan and Martin to the Board of the Adelaide Park Lands Authority for 1 January to 31 March 2019. APLA minutes 21 Feb 2019 list Councillor Robert Simms among Board Members present, and InDaily 28 Mar 2019 names him as one of the interim representatives being replaced."
+    }
+  },
+  {
+    "role": "Member, Reconciliation Committee",
+    "organisation": "City of Adelaide",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://meetings.cityofadelaide.com.au/Data/Council/201812111800/Agenda/Council%20Meeting%20-%20Minutes%20without%20conf%20-%2011%20December%202018.pdf",
+      "https://meetings.cityofadelaide.com.au/Data/Reconciliation%20Committee/201902271430/Agenda/Reconciliation%20Committee%20Meeting%20-%20Minutes%20%20-%2027%20February%202019.pdf",
+      "https://meetings.cityofadelaide.com.au/Data/Reconciliation%20Committee/202009021430/Agenda/City%20of%20Adelaide%20Reconciliation%20Committee%20Meeting%20-%20Minutes%20-%202%20September%202020.pdf",
+      "https://meetings.cityofadelaide.com.au/Data/Council/202012151700/Agenda/Council%20Meeting%20-%20Minutes%20without%20conf%20-%2015%20December%202020.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://meetings.cityofadelaide.com.au/Data/Council/201812111800/Agenda/Council%20Meeting%20-%20Minutes%20without%20conf%20-%2011%20December%202018.pdf",
+      "quote": "That Council appoints Councillors Dr Donovan, Simms and Knoll to the City of Adelaide Reconciliation Committee for a two (2) year period.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "robert-simms",
+    "start_date": "2018-12-11",
+    "end_date": "2020-12",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "City of Adelaide Council minutes 11 Dec 2018 appoint Councillors Dr Donovan, Simms and Knoll to the Reconciliation Committee for a two-year period. Committee minutes of 27 Feb 2019 and 2 Sep 2020 list Councillor Robert Simms as a Council Member. Council minutes 15 Dec 2020 record him declining renomination, which supports the end date."
+    }
+  },
+  {
+    "role": "Chair, Select Committee on the Conduct of Real Estate Professionals in South Australia",
+    "organisation": "Parliament of South Australia",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.indailysa.com.au/news/just-in/2026/11/18/fomo-tactics-as-sa-home-sellers-use-warped-price-guides",
+      "https://www.parliament.sa.gov.au/Search/Member?type=member&id=6802"
+    ],
+    "role_evidence": {
+      "url": "https://www.indailysa.com.au/news/just-in/2026/11/18/fomo-tactics-as-sa-home-sellers-use-warped-price-guides",
+      "quote": "Her evidence comes as New South Wales and Victoria are reforming price-guide rules, and Greens leader Robert Simms, who chairs the real estate inquiry, said SA could follow suit.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "robert-simms",
+    "start_date": "2026-08-19",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "InDaily 18 Nov 2026: 'Greens leader Robert Simms, who chairs the real estate inquiry', named in the article as the Select Committee on the Conduct of Real Estate Professionals. SA Parliament's official member page for Hon Robert Simms (identified there as former Senator for South Australia) lists him as Chairperson from 19 Aug 2026 to current."
+    }
+  },
+  {
+    "role": "Chair, Joint Committee on Harmful Algal Blooms in South Australia",
+    "organisation": "Parliament of South Australia",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.robertsimms.org.au/committees",
+      "https://www.indailysa.com.au/news/just-in/2025/10/08/alglal-bloom-will-persist-for-decades-under-worst-case-scenario-modelling",
+      "https://www.indailysa.com.au/news/just-in/2026/02/19/regions-left-waiting-as-algal-bloom-ravaged-state-report-claims",
+      "https://www.parliament.sa.gov.au/Search/Member?type=member&id=6802"
+    ],
+    "role_evidence": {
+      "url": "https://www.robertsimms.org.au/committees",
+      "quote": "Joint Committee on Harmful Algal Blooms in South Australia (Chair)",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "robert-simms",
+    "start_date": "2025-09-04",
+    "end_date": "2026-02-23",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "SA Parliament's official member page for Hon Robert Simms (identified there as former Senator for South Australia) lists 'Joint Committee on Harmful Algal Blooms in South Australia - Chairperson', 4 Sep 2025 to 23 Feb 2026. His own committees page lists him as Chair, and InDaily (8 Oct 2025, 19 Feb 2026) calls him chair of the inquiry."
+    }
+  },
+  {
+    "role": "Chair, Select Committee on the Residential Tenancies (Minimum Standards) Amendment Bill",
+    "organisation": "Parliament of South Australia",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.parliament.sa.gov.au/Search/Member?type=member&id=6802",
+      "https://www.indailysa.com.au/news/just-in/2025/10/29/new-bills-bid-to-keep-renters-warm-in-winter"
+    ],
+    "role_evidence": {
+      "url": "https://www.parliament.sa.gov.au/Search/Member?type=member&id=6802",
+      "quote": "30 Apr 2025 - 28 Oct 2025 Residential Tenancies (Minimum Standards) Amendment Bill - Chairperson - 55th Parliament",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "robert-simms",
+    "start_date": "2025-04-30",
+    "end_date": "2025-10-28",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "SA Parliament's official member page for Hon Robert Simms (identified there as former Senator for South Australia) lists 'Residential Tenancies (Minimum Standards) Amendment Bill - Chairperson', 30 Apr 2025 to 28 Oct 2025. The page is the only source found that states the chair role; InDaily 29 Oct 2025 confirms the select committee and its report on his bill."
+    }
+  },
+  {
+    "role": "Chair, Select Committee on the Short Stay Accommodation Sector",
+    "organisation": "Parliament of South Australia",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.parliament.sa.gov.au/Search/Member?type=member&id=6802",
+      "https://www.indailysa.com.au/news/business/2025/09/17/holiday-homes-could-be-hit-in-move-to-ease-sa-rental-squeeze"
+    ],
+    "role_evidence": {
+      "url": "https://www.parliament.sa.gov.au/Search/Member?type=member&id=6802",
+      "quote": "05 Feb 2025 - 16 Sep 2025 Short Stay Accommodation Sector - Chairperson - 55th Parliament",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "robert-simms",
+    "start_date": "2025-02-05",
+    "end_date": "2025-09-16",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "SA Parliament's official member page for Hon Robert Simms (identified there as former Senator for South Australia) lists 'Short Stay Accommodation Sector - Chairperson', 5 Feb 2025 to 16 Sep 2025. InDaily 17 Sep 2025 on the committee's report: 'Committee chair Robert Simms MLC'."
+    }
+  },
+  {
+    "role": "Chair, Select Committee on Grocery Pricing in South Australia",
+    "organisation": "Parliament of South Australia",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.indailysa.com.au/news/business/2024/11/28/lack-of-competition-driving-up-grocery-prices-finds-sa-inquiry",
+      "https://www.parliament.sa.gov.au/Search/Member?type=member&id=6802",
+      "https://www.robertsimms.org.au/committees"
+    ],
+    "role_evidence": {
+      "url": "https://www.indailysa.com.au/news/business/2024/11/28/lack-of-competition-driving-up-grocery-prices-finds-sa-inquiry",
+      "quote": "Chaired by Greens MLC Robert Simms, the select committee was established in 2023 to inquire and report on grocery pricing in SA amid a 20 per cent rise in grocery prices over the five prior years.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "robert-simms",
+    "start_date": "2024-02-07",
+    "end_date": "2024-11-26",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "InDaily 28 Nov 2024: 'Chaired by Greens MLC Robert Simms, the select committee was established in 2023 to inquire and report on grocery pricing in SA'. SA Parliament's official member page for Hon Robert Simms (identified there as former Senator for South Australia) lists him as Chairperson, 7 Feb 2024 to 26 Nov 2024; his own committees page also lists him as Chair."
+    }
+  },
+  {
+    "role": "Chair, Select Committee on the Gig Economy",
+    "organisation": "Parliament of South Australia",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.parliament.sa.gov.au/Search/Member?type=member&id=6802",
+      "https://hansardsearch.parliament.sa.gov.au/daily/uh/2024-06-05/44",
+      "https://hansardsearch.parliament.sa.gov.au/daily/uh/2024-06-19/57"
+    ],
+    "role_evidence": {
+      "url": "https://www.parliament.sa.gov.au/Search/Member?type=member&id=6802",
+      "quote": "22 Feb 2023 - 04 Jun 2024 The Gig Economy - Chairperson - 55th Parliament",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "robert-simms",
+    "end_date": "2024-06-04",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "SA Parliament's official member page for Hon Robert Simms (identified there as former Senator for South Australia) lists 'The Gig Economy - Chairperson'. Hansard 5 Jun 2024, Simms: 'I was elected to take on the role of Chairperson after the Hon. Irene Pnevmatikos's resignation from this place'; Hansard 19 Jun 2024 says he 'succeeded her as Presiding Member'. The 22 Feb 2023 date on the member page covers his membership, not the chair, so start_date is left unset."
+    }
+  },
+  {
+    "role": "Chair, Select Committee on Public and Active Transport",
+    "organisation": "Parliament of South Australia",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://indaily.com.au/news/2023/02/09/regional-rail-on-the-agenda-but-on-demand-buses-look-more-likely",
+      "https://www.robertsimms.org.au/committees",
+      "https://www.parliament.sa.gov.au/Search/Member?type=member&id=6802"
+    ],
+    "role_evidence": {
+      "url": "https://indaily.com.au/news/2023/02/09/regional-rail-on-the-agenda-but-on-demand-buses-look-more-likely",
+      "quote": "The committee, chaired by Greens MLC Robert Simms, has recommended the development of a state-wide “strategic freight and passenger transport network plan”",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "robert-simms",
+    "start_date": "2022-06-01",
+    "end_date": "2023-02-07",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "InDaily 9 Feb 2023: 'The committee, chaired by Greens MLC Robert Simms', about the parliamentary inquiry into public and active transport. His own committees page lists 'Public and Active Transport (Chair)'. The SA Parliament member page gives the same dates (1 Jun 2022 to 7 Feb 2023) but records him as 'Member'; the two explicit chair sources are preferred."
+    }
+  },
+  {
+    "role": "Presiding Member, COVID-19 Direction Accountability and Oversight Committee",
+    "organisation": "Parliament of South Australia",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.parliament.sa.gov.au/Search/Member?type=member&id=6802",
+      "https://www.robertsimms.org.au/committees",
+      "https://www.indailysa.com.au/news/archive/2022/07/29/weve-gone-past-the-peak-or-have-we"
+    ],
+    "role_evidence": {
+      "url": "https://www.parliament.sa.gov.au/Search/Member?type=member&id=6802",
+      "quote": "31 May 2022 - 24 Nov 2022 COVID-19 Direction Accountability and Oversight Committee - Presiding Member - 55th Parliament",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "robert-simms",
+    "start_date": "2022-05-31",
+    "end_date": "2022-11-24",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "SA Parliament's official member page for Hon Robert Simms (identified there as former Senator for South Australia) lists 'COVID-19 Direction Accountability and Oversight Committee - Presiding Member', 31 May 2022 to 24 Nov 2022. InDaily 29 Jul 2022: the committee 'is chaired by Greens MLC Robert Simms'."
+    }
+  },
+  {
+    "role": "Chair, Select Committee on the Privatisation of Public Services in South Australia",
+    "organisation": "Parliament of South Australia",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.parliament.sa.gov.au/Search/Member?type=member&id=6802",
+      "https://www.robertsimms.org.au/committees",
+      "https://hansardsearch.parliament.sa.gov.au/daily/uh/2021-11-17/35"
+    ],
+    "role_evidence": {
+      "url": "https://www.parliament.sa.gov.au/Search/Member?type=member&id=6802",
+      "quote": "12 May 2021 - 16 Nov 2021 The Privatisation of Public Services in South Australia - Chairperson - 54th Parliament",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "robert-simms",
+    "start_date": "2021-05-12",
+    "end_date": "2021-11-16",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "SA Parliament's official member page for Hon Robert Simms (identified there as former Senator for South Australia) lists 'The Privatisation of Public Services in South Australia - Chairperson', 12 May 2021 to 16 Nov 2021. Hansard 17 Nov 2021 thanks 'the committee's Chairperson, the Hon. Robert Simms MLC'."
+    }
+  },
+  {
+    "role": "Board Member",
+    "organisation": "Old Parliament House (Museum of Australian Democracy)",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://www.mitchfifield.com/2016/12/old-parliament-house-board-reappointments/",
+      "https://www.pmc.gov.au/sites/default/files/resource/download/mar20-appointments.docx",
+      "https://loadb.live.moadoph.gov.au/sites/default/files/2023-09/moad-old-parliament-house-annual-report-2020-21.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.mitchfifield.com/2016/12/old-parliament-house-board-reappointments/",
+      "quote": "The Turnbull Government has reappointed the Hon Dr David Kemp as Chair, Mr Bernard Wright AO as Deputy Chair and the Hon Simon Crean as a member of the Old Parliament House Board for further three year terms.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "simon-crean",
+    "start_date": "2015-03-26",
+    "end_date": "2020-12-07",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Mitch Fifield's ministerial release (December 2016) carries the quote: the government 'reappointed ... the Hon Simon Crean as a member of the Old Parliament House Board', and identifies him as the former Labor leader. The PM&C appointments list gives an initial start date of 26/03/2015, and the 2020-21 annual report lists him as a member to 07/12/2020 and says he finished his term in late 2020."
+    }
+  },
+  {
+    "role": "Advisory Board Member",
+    "organisation": "National Drought and North Queensland Flood Response and Recovery Agency",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.pmc.gov.au/sites/default/files/resource/download/mar20-appointments.docx",
+      "https://nema.gov.au/sites/default/files/2024-09/2019-20%20Drought%20%26%20Flood%20Annual%20Report_0.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.pmc.gov.au/sites/default/files/resource/download/mar20-appointments.docx",
+      "quote": "Advisory Board to the National Drought and North Queensland Flood Response and Recovery Agency | Member | Simon | Crean | 13/01/2020",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "simon-crean",
+    "start_date": "2020-01-13",
+    "end_date": "2021-05",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "PM&C's Senate Order 15 appointments list has 'Advisory Board to the National Drought and North Queensland Flood Response and Recovery Agency | Member | Simon | Crean | 13/01/2020'. The agency's 2019-20 annual report names 'the Hon Simon Crean' in its Advisory Board photo caption. The list gave a nominal term end of 01/02/2021, but the NRRA 2020-21 annual report still lists him as an Advisory Board member with no departure noted, and says this agency was merged into the NRRA on 5 May 2021, so the end date is set to that merger."
+    }
+  },
+  {
+    "role": "Advisory Board Member",
+    "organisation": "National Recovery and Resilience Agency",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://web.archive.org/web/20220606015905/https://www.cgrp.com.au/our-people/",
+      "https://nema.gov.au/sites/default/files/2024-09/NRRA%20Annual%20Report%202020-21.pdf",
+      "https://event.medefinternational.fr/downloadDocument/2216/1150"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20220606015905/https://www.cgrp.com.au/our-people/",
+      "quote": "He is on the Advisory Board of GSEM (Greater South East Melbourne), the ATN group of Universities, the NRRA and Orygen.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "simon-crean",
+    "start_date": "2021-05",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The NRRA Annual Report 2020-21 lists 'The Hon Simon Crean' among its Advisory Board members, with a biography covering his time as Member for Hotham and Opposition Leader. An EABC business mission delegate list also has him as 'Member, National Recovery and Resilience Agency Advisory Board', and the archived Cornerstone page carries the quote. Not marked as a duplicate of candidate 1: the NRRA was a new executive agency formed on 5 May 2021 by merging the drought and flood agency with the National Bushfire Recovery Agency, so it is a successor body and not a simple rename. Start date narrowed to the agency's establishment."
+    }
+  },
+  {
+    "role": "Chair, Carbon Nexus Advisory Board",
+    "organisation": "Deakin University",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.deakin.edu.au/about-deakin/news-and-media-releases/articles/2013/simon-crean-appointed-to-deakin-university-carbon-fibre-board",
+      "https://web.archive.org/web/20230721014834/https://www.deakin.edu.au/about-deakin/news-and-media-releases/articles/2013/simon-crean-appointed-to-deakin-university-carbon-fibre-board",
+      "https://sarahhenderson.com.au/vale-the-the-hon-simon-crean-condolence-motion/"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20230721014834/https://www.deakin.edu.au/about-deakin/news-and-media-releases/articles/2013/simon-crean-appointed-to-deakin-university-carbon-fibre-board",
+      "quote": "Deakin University has appointed former Federal Minister the Honourable Simon Crean to Chair an Advisory Board overseeing a new carbon fibre research facility at its Geelong campus and broader industry development.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "simon-crean",
+    "start_date": "2013-12",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Deakin University media release, 13 December 2013: 'Deakin University has appointed former Federal Minister the Honourable Simon Crean to Chair an Advisory Board overseeing a new carbon fibre research facility'; it names the facility as Carbon Nexus. Senator Sarah Henderson's condolence speech confirms he served: 'when he chaired Deakin University's Carbon Nexus'. No source found for an end date."
+    }
+  },
+  {
+    "role": "Associate Professor",
+    "organisation": "Deakin University",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://thirdsector.com.au/new-board-members-patron-chief-strengthen-frrr/",
+      "https://web.archive.org/web/20230627135514/https://www.akbc.com.au/member/hon-simon-crean/",
+      "https://nema.gov.au/sites/default/files/2024-09/NRRA%20Annual%20Report%202020-21.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://thirdsector.com.au/new-board-members-patron-chief-strengthen-frrr/",
+      "quote": "He is a member of the Monash University Council and chairs the Deakin University Advanced Manufacturing Group, where he is an Associate Professor.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "simon-crean",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The NRRA Annual Report 2020-21 biography says he is 'Deputy Chancellor of Monash University and Associate Professor at Deakin University'. The Third Sector article on his FRRR appointment (2019) and his archived Australia-Korea Business Council page both say he chairs the Deakin University Advanced Manufacturing Group, 'where he is an Associate Professor'. The archived 2022 Cornerstone page instead says 'Adjunct Professor Deakin University'; no Deakin page settling the exact title was found."
+    }
+  },
+  {
+    "role": "Member, Industry Advisory Panel",
+    "organisation": "Australian Technology Network of Universities",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.atn.edu.au/news-media/atn-demonstrating-sector-leadership-by-elevating-industry-voice/",
+      "https://web.archive.org/web/20220606015905/https://www.cgrp.com.au/our-people/"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20220606015905/https://www.cgrp.com.au/our-people/",
+      "quote": "He is on the Advisory Board of GSEM (Greater South East Melbourne), the ATN group of Universities, the NRRA and Orygen.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "simon-crean",
+    "start_date": "2022-04",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ATN's own announcement of 7 April 2022 launches the ATN Industry Advisory Panel and lists 'Hon Simon Crean' first under 'Members of the panel include', with the panel to advise over a two-year period. The archived Cornerstone biography of the former Labor leader confirms identity: 'He is on the Advisory Board of ... the ATN group of Universities'."
+    }
+  },
+  {
+    "role": "Advisory Board Member",
+    "organisation": "Orygen",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://dandenong.starcommunity.com.au/news/2023-06-26/labor-giant-mourned",
+      "https://web.archive.org/web/20220606015905/https://www.cgrp.com.au/our-people/"
+    ],
+    "role_evidence": {
+      "url": "https://dandenong.starcommunity.com.au/news/2023-06-26/labor-giant-mourned",
+      "quote": "Post-politics, Mr Crean was active in an array of roles, including as chair of the European Australian Business Council, a Linfox director and on the advisory boards of GSEM and Orygen.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "simon-crean",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Dandenong Star Journal obituary (26 June 2023) of the former Hotham MP: 'Post-politics, Mr Crean was active in an array of roles, including ... on the advisory boards of GSEM and Orygen.' The archived June 2022 Cornerstone biography, published while he held the role, says the same. Corroboration from Orygen itself was not found: its 2021-22 annual report does not name him, and web searches for his name with Orygen found no Orygen page naming him (the 2020-21 report could not be fetched). The newspaper wording is close to the Cornerstone biography, so the two may not be independent."
+    }
+  },
+  {
+    "role": "Ambassador",
+    "organisation": "McKinnon Prize",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://web.archive.org/web/20241022023828/https://www.mckinnonprize.org.au/2023/07/11/vale-the-honourable-simon-crean/",
+      "https://web.archive.org/web/20231112014853/https://www.mckinnonprize.org.au/2020/10/11/amanda-vanstone-ao-and-the-hon-simon-crean-appointed-as-the-2020-ambassadors-for-the-mckinnon-prize-in-political-leadership/"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20241022023828/https://www.mckinnonprize.org.au/2023/07/11/vale-the-honourable-simon-crean/",
+      "quote": "As the Ambassador from 2020 to 2022, Simon championed the values of the McKinnon Prize and contributed to its ongoing success in recognising outstanding leaders in Australian politics.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "simon-crean",
+    "start_date": "2020-10",
+    "end_date": "2022",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The McKinnon Prize's own tribute (11 July 2023) says he 'was appointed as an Ambassador of the McKinnon Prize in 2020' and served 'As the Ambassador from 2020 to 2022'. Its October 2020 announcement confirms the appointment alongside Amanda Vanstone. Both describe the former Labor minister."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "National Indigenous Education Foundation",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://web.archive.org/web/20200312135516/https://www.cgrp.com.au/team/the-hon-simon-crean/"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20200312135516/https://www.cgrp.com.au/team/the-hon-simon-crean/",
+      "quote": "Simon sits on the Boards of Linfox International Group, Monash University Council, the National Indigenous Education Foundation, Melbourne Luna Park and the Advisory Board of SEM (South East Melbourne).",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "simon-crean"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Ministerial Standing Committee on Hearing, NSW Health",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://wayback.archive-it.org/22771/20240423201346/https://www.opengov.nsw.gov.au/download/10690",
+      "https://www.anglicare.com.au/wp-content/uploads/2017/11/Annual-Report-Design-2017-web-2.pdf",
+      "https://www.health.nsw.gov.au/publications/Publications/Annual-Report-2005-06/Annual-Report-2005-06.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://wayback.archive-it.org/22771/20240423201346/https://www.opengov.nsw.gov.au/download/10690",
+      "quote": "The Hon Peter Anderson and Sue West (each were Chairs for part of 2005/06)",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "sue-west",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ROLE: the NSW Department of Health Annual Report 2005/06 was read and its committee appendix lists, under 'Ministerial Standing Committee on Hearing', 'The Hon Peter Anderson and Sue West (each were Chairs for part of 2005/06)'. The same report on health.nsw.gov.au has identical text and is added as a source. IDENTITY: the health report does not call her a former senator. The Anglicare Annual Report 2017 does: its board profile of Sue West, 'Senator for NSW between 1987 and 2002', says she is a 'Former member of ... the Ministerial Advisory Committee on Hearing'. DATES: the exact months are not given, so none are set. The 2006/07 report names Jennie Brand-Miller as chair, so West's term as chair had ended by then."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "Greater Western Area Health Advisory Council",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.anglicare.com.au/wp-content/uploads/2017/11/Annual-Report-Design-2017-web-2.pdf",
+      "https://wayback.archive-it.org/22771/20240423201346/https://www.opengov.nsw.gov.au/download/12103",
+      "https://wayback.archive-it.org/22771/20240423201346/https://www.opengov.nsw.gov.au/download/11163",
+      "https://wayback.archive-it.org/22771/20240423201346/https://www.opengov.nsw.gov.au/download/12086"
+    ],
+    "role_evidence": {
+      "url": "https://www.anglicare.com.au/wp-content/uploads/2017/11/Annual-Report-Design-2017-web-2.pdf",
+      "quote": "Former member of the Greater Western Health Advisory Health Council, the Ministerial Advisory Committee on Hearing, and the Regional Communities Consultative Council",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "sue-west",
+    "start_date": "2005",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Greater Western Area Health Service annual reports for 2004/05, 2006/07 and 2007/08 were read and all list 'Ms Suzanne West' as an Area Health Advisory Council member. The 2006/07 report's 'Profile of GWAHAC Members June 2007' describes her as 'Former NSW Senator 1987-2002, Deputy President of the Senate 1997-2002 ... Resides in Bathurst'. The role_evidence quote is in the Anglicare Annual Report 2017. The 2005 start is supported: the area health service began on 1 January 2005 and she is in its 2004/05 report. No end date was found."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "Regional Communities Consultative Council",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.anglicare.com.au/wp-content/uploads/2017/11/Annual-Report-Design-2017-web-2.pdf",
+      "https://web.archive.org/web/20260214200819/https://www.parliament.nsw.gov.au/lcdocs/submissions/52853/Submission%2058.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.anglicare.com.au/wp-content/uploads/2017/11/Annual-Report-Design-2017-web-2.pdf",
+      "quote": "Former member of the Greater Western Health Advisory Health Council, the Ministerial Advisory Committee on Hearing, and the Regional Communities Consultative Council",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "sue-west",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Anglicare Annual Report 2017 board profile of Sue West, 'Senator for NSW between 1987 and 2002', says she is a 'Former member of ... the Regional Communities Consultative Council'. The council's own February 2008 submission to the NSW Standing Committee on Social Issues lists 'Sue West, Bathurst, Health, Area Health Advisory Councils' among its members. Start and end dates were not found."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Bathurst Health Council",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.westernadvocate.com.au/story/5665985/bathurst-health-council-seeking-new-community-members/"
+    ],
+    "role_evidence": {
+      "url": "https://www.westernadvocate.com.au/story/5665985/bathurst-health-council-seeking-new-community-members/",
+      "quote": "Chair Sue West said the health council provided an opportunity to bring health issues to the attention of Western NSW Local Health District and to help with future planning.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "sue-west"
+  },
+  {
+    "role": "Member",
+    "organisation": "Anglican Provincial Community Services Commission (NSW)",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.anglicare.com.au/wp-content/uploads/2017/11/Annual-Report-Design-2017-web-2.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.anglicare.com.au/wp-content/uploads/2017/11/Annual-Report-Design-2017-web-2.pdf",
+      "quote": "Member of the Bathurst Diocese’s Bishop in Council and the Anglican Provincial Community Services Commission (NSW)",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "sue-west",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Anglicare Annual Report 2017 board profile of Sue West identifies her as 'Senator for NSW between 1987 and 2002' and says she is a 'Member of the Bathurst Diocese's Bishop in Council and the Anglican Provincial Community Services Commission (NSW)'. It is an official report by an organisation whose board she sat on. No second source naming the commission's members was found, and no dates were found."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "Administrative Committee, Australian Labor Party (New South Wales Branch)",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://web.archive.org/web/20180315140720/http://www.nswlabor.org.au/sue_west",
+      "https://web.archive.org/web/20231204104135/https://www.nswlabor.org.au/sue_west",
+      "https://www.nswlabor.org.au/governance_committees"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20180315140720/http://www.nswlabor.org.au/sue_west",
+      "quote": "Sue is currently a member of the ALP International Party Development Committee (IPDC), the NSW ALP Administrative Committee and the NSW ALP Finance and Compliance Committee.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "sue-west",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "NSW Labor's own profile of Sue West, archived 15 March 2018, says she served in the Senate in 1987 and 1990-2002 and 'is currently a member of ... the NSW ALP Administrative Committee'. The same wording is in the March 2017 and December 2023 captures. The party's live governance page still lists 'Sue West' under Administrative Committee, so no end date applies. The start date was not found."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "Finance and Compliance Committee, Australian Labor Party (New South Wales Branch)",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://web.archive.org/web/20180315140720/http://www.nswlabor.org.au/sue_west",
+      "https://web.archive.org/web/20231204104135/https://www.nswlabor.org.au/sue_west"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20180315140720/http://www.nswlabor.org.au/sue_west",
+      "quote": "Sue is currently a member of the ALP International Party Development Committee (IPDC), the NSW ALP Administrative Committee and the NSW ALP Finance and Compliance Committee.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "sue-west",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "NSW Labor's own profile of Sue West, archived 15 March 2018, says she served in the Senate in 1987 and 1990-2002 and 'is currently a member of ... the NSW ALP Finance and Compliance Committee'. The same wording is in the March 2017 capture. The role has probably ended, but no end date was found: the Lavarch interim report of 2019 recommended dissolving this committee, and the party's current governance page lists an Audit and Risk Committee without her. The December 2023 capture repeats the old text and is weak evidence that she was still a member then."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "International Party Development Committee, Australian Labor Party",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://web.archive.org/web/20180315140720/http://www.nswlabor.org.au/sue_west",
+      "https://web.archive.org/web/20231204104135/https://www.nswlabor.org.au/sue_west",
+      "https://web.archive.org/web/20150912090108/http://www.sourcewatch.org/index.php/Australian_Political_Parties_for_Democracy"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20180315140720/http://www.nswlabor.org.au/sue_west",
+      "quote": "Sue is currently a member of the ALP International Party Development Committee (IPDC), the NSW ALP Administrative Committee and the NSW ALP Finance and Compliance Committee.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "sue-west",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "NSW Labor's own profile of Sue West, archived 15 March 2018, says she served in the Senate in 1987 and 1990-2002 and 'is currently a member of the ALP International Party Development Committee (IPDC)'. A 2006 Senate speech by the committee's chair, reproduced on SourceWatch, independently lists 'former Senator Sue West, who is the Socialist International Women's Vice President and a former International Secretary of the ALP' among the committee's members. The archived SourceWatch page is added as a source; the original Hansard was not located. She was a member by 2006, but the exact start date was not found."
+    }
+  },
+  {
+    "role": "Trustee",
+    "organisation": "Australian Labor Party (New South Wales Branch)",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.nswlabor.org.au/governance_committees",
+      "https://web.archive.org/web/20231020134602/https://www.nswlabor.org.au/governance_committees",
+      "https://web.archive.org/web/20231204104135/https://www.nswlabor.org.au/sue_west"
+    ],
+    "role_evidence": {
+      "url": "https://www.nswlabor.org.au/governance_committees",
+      "quote": "Trustee Ombusdman Mark Lennon Chris Hayes Suzanne West Emma Maiden Jan Primrose",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "sue-west",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "NSW Labor's live governance page has a table with 'Trustee' and 'Ombudsman' columns. The Trustee column lists Mark Lennon, Suzanne West and Jan Primrose; Chris Hayes and Emma Maiden are the ombudsmen. The October 2023 capture also lists her as a trustee, and the party's rules provide for three elected trustees. The role_evidence quote is the table's text read across both columns. IDENTITY: the October 2023 page lists 'Suzanne West' on the Administrative Committee as well, and the party's profile of that committee member names her as Suzanne (Sue) Margaret West, senator in 1987 and 1990-2002. That profile is added as a source. She was a trustee by October 2023; the start date was not found."
+    }
+  },
+  {
+    "role": "Deputy Chair",
+    "organisation": "European Australian Business Council",
+    "category": "Diplomacy & International Relations",
+    "sources": [
+      "https://www.internationalaffairs.org.au/aiia-authors/simon-crean/",
+      "https://thirdsector.com.au/new-board-members-patron-chief-strengthen-frrr/",
+      "https://web.archive.org/web/20200312135516/https://www.cgrp.com.au/team/the-hon-simon-crean/"
+    ],
+    "role_evidence": {
+      "url": "https://www.internationalaffairs.org.au/aiia-authors/simon-crean/",
+      "quote": "The Hon Simon Crean is Deputy Chair of the European Australian Business Council, as well as the Chair of the Australian Livestock Exporters’ Council, a Member of the Council of Monash University, and a Director of Linfox.",
+      "accessed": "2026-12-20"
+    },
+    "pollie_slug": "simon-crean",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Australian Institute of International Affairs author page (2018) says 'The Hon Simon Crean is Deputy Chair of the European Australian Business Council' and identifies him as the former Labor leader. The Third Sector article of September 2019 lists him as 'Deputy Chair EABC', and the archived March 2020 Cornerstone biography has 'Vice Chair of the European Australian Business Council'. This is a separate, earlier position from the existing Chairman entry. No source found for the dates of the change."
+    }
   }
 ]
