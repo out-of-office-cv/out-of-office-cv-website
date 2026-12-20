@@ -32,7 +32,7 @@ function endDateSortKey(endDate: string | undefined): number {
 }
 
 export function sortGigsForDisplay(gigs: Gig[]): Gig[] {
-  return [...gigs].sort((a, b) => {
+  return gigs.toSorted((a, b) => {
     const aVerified = a.verification?.decision === "verified" ? 1 : 0;
     const bVerified = b.verification?.decision === "verified" ? 1 : 0;
     if (aVerified !== bVerified) return bVerified - aVerified;
@@ -49,7 +49,7 @@ function hostnameOf(url: string): string {
 }
 
 export function sortGigsForVerification<T extends Gig>(gigs: T[]): T[] {
-  return [...gigs].sort((a, b) => {
+  return gigs.toSorted((a, b) => {
     const slugCmp = a.pollie_slug.localeCompare(b.pollie_slug);
     if (slugCmp !== 0) return slugCmp;
     const aHost = a.sources.length > 0 ? hostnameOf(a.sources[0]) : "";

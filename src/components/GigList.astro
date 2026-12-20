@@ -30,8 +30,8 @@ function getHostname(url: string): string {
 }
 ---
 
-<section class="gig-section" aria-labelledby="post-office-heading">
-  <h2 id="post-office-heading">Post-office roles</h2>
+<section class="gig-section">
+  <h2>Post-office roles</h2>
 
   {sortedGigs.length === 0 ? (
     <p class="no-gigs">
@@ -40,7 +40,7 @@ function getHostname(url: string): string {
       <a href="/contribute/">Know of one? Help us add it.</a>
     </p>
   ) : (
-    <ol class="gig-list">
+    <ol class="gig-list" role="list">
       {sortedGigs.map((gig) => <li
         class:list={["gig", gig.verification?.decision !== "verified" && "gig-unverified"]}
       >
@@ -48,10 +48,7 @@ function getHostname(url: string): string {
           <span class="gig-role">{gig.role}</span>
           <span class="gig-at">at</span>
           <span class="gig-org">{gig.organisation}</span>
-          {gig.verification?.decision !== "verified" && <span
-            class="unverified-tag"
-            title="This role has not been human-verified yet"
-          >
+          {gig.verification?.decision !== "verified" && <span class="unverified-tag">
             · unverified
           </span>}
         </div>
@@ -67,6 +64,7 @@ function getHostname(url: string): string {
             {gig.sources.map((source, i) => <>
               <a href={source} target="_blank" rel="noopener" class="source-link">
                 {getHostname(source)}
+                {gig.sources.length > 1 && <span class="visually-hidden">(source {i + 1})</span>}
               </a>
               {i < gig.sources.length - 1 && <span class="source-sep">·</span>}
             </>)}
