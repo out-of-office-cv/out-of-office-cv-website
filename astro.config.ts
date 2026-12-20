@@ -1,4 +1,5 @@
 import { defineConfig, fontProviders } from "astro/config";
+import sitemap from "@astrojs/sitemap";
 import svelte from "@astrojs/svelte";
 import { unified } from "@astrojs/markdown-remark";
 import remarkSmartypants from "remark-smartypants";
@@ -10,7 +11,7 @@ export default defineConfig({
   // slashless form, so links carry the slash.
   trailingSlash: "always",
   compressHTML: true,
-  integrations: [svelte(), plausible("outofoffice.cv")],
+  integrations: [svelte(), sitemap(), plausible("outofoffice.cv")],
   markdown: {
     processor: unified({
       remarkPlugins: [[remarkSmartypants as never, { dashes: "oldschool" }]],
