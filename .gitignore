@@ -12,6 +12,9 @@ mise.local.toml
 # worktree, mirrored to the cron-state branch rather than merged via PR.
 data/find-state.json
 data/verify-state.json
+
+# Which cited pages the Wayback Machine has been asked to keep
+data/archive-state.json
 data/*.bak
 
 # Per-pollie find-gigs results, banked before the orchestrator merges them

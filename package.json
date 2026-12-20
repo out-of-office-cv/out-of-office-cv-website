@@ -17,7 +17,8 @@
     "test": "vitest run",
     "format": "oxfmt .",
     "format:check": "oxfmt --check .",
-    "fetch-pollies": "tsx scripts/fetch-pollies.ts"
+    "fetch-pollies": "tsx scripts/fetch-pollies.ts",
+    "archive-sources": "tsx scripts/archive-sources.ts"
   },
   "dependencies": {
     "@plausible-analytics/tracker": "^0.4.7",

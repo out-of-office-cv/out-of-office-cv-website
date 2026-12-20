@@ -28,6 +28,8 @@ and throws on a shallow clone.
   - `--since YYYY` --- fetch pollies who left since year (default 1980)
   - `--dry-run` --- preview without writing file
   - `--output <path>` --- custom output path (default `data/pollies.csv`)
+- `pnpm archive-sources` --- ask the Wayback Machine to keep a copy of every
+  page the gigs cite; its header comment has the options and the state file
 
 ## Scheduled jobs
 
