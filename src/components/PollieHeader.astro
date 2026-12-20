@@ -34,12 +34,8 @@ const { name, division, state, party, house, leftOfficeDate, leftOfficeAgo, phot
     <div class="info">
       <h1 class="pollie-name">{name}</h1>
       <div class="markers">
-        <PollieBadge variant="party" party={party}>
-          {party}
-        </PollieBadge>
-        <PollieBadge variant="house" house={house}>
-          {house === "senate" ? "Senator" : "MP"}
-        </PollieBadge>
+        <PollieBadge party={party}>{party}</PollieBadge>
+        <PollieBadge house={house}>{house === "senate" ? "Senator" : "MP"}</PollieBadge>
       </div>
       <dl class="meta">
         {division && <div class="meta-row">
@@ -82,10 +78,6 @@ const { name, division, state, party, house, leftOfficeDate, leftOfficeAgo, phot
     }
   }
 
-  .portrait-frame {
-    /* Reserve slot; behaves well when photo missing */
-  }
-
   .portrait {
     width: 100%;
     max-width: 9rem;
@@ -103,7 +95,6 @@ const { name, division, state, party, house, leftOfficeDate, leftOfficeAgo, phot
 
   .pollie-name {
     margin: 0 0 var(--space-sm);
-    font-feature-settings: "kern", "liga", "lnum";
   }
 
   .markers {
@@ -139,7 +130,7 @@ const { name, division, state, party, house, leftOfficeDate, leftOfficeAgo, phot
     margin: 0;
     font-size: var(--text-body);
     color: var(--color-ink);
-    font-feature-settings: "kern", "liga", "lnum", "tnum";
+    font-variant-numeric: lining-nums tabular-nums;
   }
 
   .meta-qualifier {

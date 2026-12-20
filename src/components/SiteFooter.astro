@@ -99,17 +99,16 @@ const year = new Date().getFullYear();
 
   .footer-links a {
     color: var(--color-ink-2);
-    text-decoration: none;
-    border-bottom: 1px solid transparent;
-    padding-bottom: 2px;
+    text-decoration: underline 1px transparent;
+    text-underline-offset: 0.45em;
     transition:
       color var(--dur-fast) var(--ease-out),
-      border-color var(--dur-fast) var(--ease-out);
+      text-decoration-color var(--dur-fast) var(--ease-out);
   }
 
   .footer-links a:hover {
     color: var(--color-accent);
-    border-bottom-color: var(--color-accent);
+    text-decoration-color: var(--color-accent);
   }
 
   .footer-date {
@@ -118,7 +117,7 @@ const year = new Date().getFullYear();
     font-size: var(--text-caps);
     color: var(--color-ink-3);
     letter-spacing: 0.08em;
-    font-feature-settings: "tnum";
+    font-variant-numeric: tabular-nums;
   }
 
   .footer-date .caps {

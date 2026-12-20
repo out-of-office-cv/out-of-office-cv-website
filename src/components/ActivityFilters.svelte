@@ -151,7 +151,6 @@
   }
 
   .search:focus {
-    outline: none;
     border-bottom-color: var(--color-accent);
   }
 

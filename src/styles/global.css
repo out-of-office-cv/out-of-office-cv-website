@@ -113,9 +113,6 @@
   --ease-out: cubic-bezier(0.25, 1, 0.5, 1);
   --dur-fast: 120ms;
   --dur-base: 200ms;
-
-  /* --- Focus ring --- */
-  --focus-ring: 0 0 0 2px var(--color-paper), 0 0 0 4px var(--color-accent);
 }
 
 /* ============================================================
@@ -130,14 +127,13 @@
 
 html {
   font-family: var(--font-serif-stack);
-  font-size: 17px; /* slightly bumped reading size */
+  font-size: 106.25%; /* 17px at the default size, and it follows the reader's setting */
   line-height: var(--lh-body);
   color: var(--color-ink);
   background: var(--color-paper);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizeLegibility;
-  font-feature-settings: "kern", "liga", "onum"; /* old-style numerals in body */
+  font-variant-numeric: oldstyle-nums;
   hanging-punctuation: first last;
 }
 
@@ -164,7 +160,7 @@ h6 {
   color: var(--color-ink);
   margin: 0;
   text-wrap: balance;
-  font-feature-settings: "kern", "liga", "lnum"; /* lining figures in headings */
+  font-variant-numeric: lining-nums;
 }
 
 h1 {
@@ -255,11 +251,6 @@ b {
   font-weight: 600;
 }
 
-em,
-i {
-  font-style: italic;
-}
-
 img {
   max-width: 100%;
   height: auto;
@@ -274,7 +265,6 @@ button,
 input,
 select,
 textarea,
-.meta,
 .caps {
   font-family: var(--font-sans-stack);
 }
@@ -289,20 +279,77 @@ textarea,
   color: var(--color-ink-3);
 }
 
-.meta {
+/* ============================================================
+   Markers: party and chamber badges
+   ============================================================ */
+
+.marker {
+  display: inline-block;
   font-family: var(--font-sans-stack);
-  font-size: var(--text-meta);
-  color: var(--color-ink-3);
-  font-feature-settings: "kern", "liga", "tnum"; /* tabular figures in metadata */
+  font-size: var(--text-caps);
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 0.1rem 0.5rem 0.125rem;
+  border: 1px solid var(--marker-default-rule);
+  border-radius: var(--radius-sm);
+  background: var(--marker-default-bg);
+  color: var(--marker-default-ink);
+  white-space: nowrap;
+  line-height: 1.3;
+}
+
+.marker-senate {
+  background: var(--marker-senate-bg);
+  color: var(--marker-senate-ink);
+  border-color: var(--marker-senate-rule);
+}
+
+.marker-reps {
+  background: var(--marker-reps-bg);
+  color: var(--marker-reps-ink);
+  border-color: var(--marker-reps-rule);
+}
+
+.marker-red {
+  background: var(--marker-red-bg);
+  color: var(--marker-red-ink);
+  border-color: var(--marker-red-rule);
+}
+
+.marker-blue {
+  background: var(--marker-blue-bg);
+  color: var(--marker-blue-ink);
+  border-color: var(--marker-blue-rule);
+}
+
+.marker-green {
+  background: var(--marker-green-bg);
+  color: var(--marker-green-ink);
+  border-color: var(--marker-green-rule);
+}
+
+.marker-grey {
+  background: var(--marker-grey-bg);
+  color: var(--marker-grey-ink);
+  border-color: var(--marker-grey-rule);
+}
+
+.marker-orange {
+  background: var(--marker-orange-bg);
+  color: var(--marker-orange-ink);
+  border-color: var(--marker-orange-rule);
+}
+
+.marker-purple {
+  background: var(--marker-purple-bg);
+  color: var(--marker-purple-ink);
+  border-color: var(--marker-purple-rule);
 }
 
 /* ============================================================
    Focus — consistent ring across all interactive surfaces
    ============================================================ */
-
-:focus {
-  outline: none;
-}
 
 :focus-visible {
   outline: 2px solid var(--color-accent);
@@ -428,7 +475,6 @@ textarea,
    Form controls — unified
    ============================================================ */
 
-.field-input,
 input[type="text"],
 input[type="url"],
 input[type="password"],
@@ -452,10 +498,12 @@ textarea::placeholder {
   font-style: italic;
 }
 
+/* The border carries the focus state. The outline stays, transparent, because
+   forced-colours mode drops box-shadow and repaints borders, and shows it. */
 input:focus,
 select:focus,
 textarea:focus {
-  outline: none;
+  outline: 2px solid transparent;
   border-color: var(--color-accent);
   box-shadow: inset 0 0 0 1px var(--color-accent);
 }
@@ -488,20 +536,6 @@ select {
   clip-path: inset(50%);
   white-space: nowrap;
   border: 0;
-}
-
-/* ============================================================
-   Motion: honour reduced-motion
-   ============================================================ */
-
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    transition-duration: 0.001ms !important;
-    animation-duration: 0.001ms !important;
-    animation-iteration-count: 1 !important;
-  }
 }
 
 /* ============================================================

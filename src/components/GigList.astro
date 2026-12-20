@@ -56,7 +56,7 @@ function getHostname(url: string): string {
           </span>}
         </div>
         <div class="gig-meta">
-          <PollieBadge variant="category">{gig.category}</PollieBadge>
+          <PollieBadge category>{gig.category}</PollieBadge>
           {getDateRange(gig) && <span class="gig-dates">{getDateRange(gig)}</span>}
         </div>
         <div class="gig-sources">
@@ -160,7 +160,6 @@ function getHostname(url: string): string {
   .gig-dates {
     color: var(--color-ink-2);
     font-variant-numeric: tabular-nums lining-nums;
-    font-feature-settings: "tnum", "lnum";
   }
 
   .gig-sources {

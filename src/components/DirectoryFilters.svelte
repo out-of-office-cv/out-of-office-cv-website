@@ -314,7 +314,6 @@
   }
 
   .search-input:focus {
-    outline: none;
     border-bottom-color: var(--color-accent);
     box-shadow: 0 1px 0 0 var(--color-accent);
   }
@@ -419,7 +418,6 @@
   }
 
   .filter-select:focus {
-    outline: none;
     border-color: var(--color-accent);
     color: var(--color-ink);
   }
@@ -431,84 +429,5 @@
     font-weight: 600;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-  }
-
-  .marker {
-    display: inline-block;
-    font-family: var(--font-sans-stack);
-    font-size: var(--text-caps);
-    font-weight: 600;
-    letter-spacing: 0.07em;
-    text-transform: uppercase;
-    padding: 0.1rem 0.5rem 0.125rem;
-    border-radius: var(--radius-sm);
-    white-space: nowrap;
-    line-height: 1.3;
-  }
-
-  .marker-senate {
-    background: var(--marker-senate-bg);
-    color: var(--marker-senate-ink);
-    border: 1px solid var(--marker-senate-rule);
-  }
-
-  .marker-reps {
-    background: var(--marker-reps-bg);
-    color: var(--marker-reps-ink);
-    border: 1px solid var(--marker-reps-rule);
-  }
-
-  .marker-red {
-    background: var(--marker-red-bg);
-    color: var(--marker-red-ink);
-    border: 1px solid var(--marker-red-rule);
-  }
-
-  .marker-blue {
-    background: var(--marker-blue-bg);
-    color: var(--marker-blue-ink);
-    border: 1px solid var(--marker-blue-rule);
-  }
-
-  .marker-green {
-    background: var(--marker-green-bg);
-    color: var(--marker-green-ink);
-    border: 1px solid var(--marker-green-rule);
-  }
-
-  .marker-grey {
-    background: var(--marker-grey-bg);
-    color: var(--marker-grey-ink);
-    border: 1px solid var(--marker-grey-rule);
-  }
-
-  .marker-orange {
-    background: var(--marker-orange-bg);
-    color: var(--marker-orange-ink);
-    border: 1px solid var(--marker-orange-rule);
-  }
-
-  .marker-purple {
-    background: var(--marker-purple-bg);
-    color: var(--marker-purple-ink);
-    border: 1px solid var(--marker-purple-rule);
-  }
-
-  .marker-default {
-    background: var(--marker-default-bg);
-    color: var(--marker-default-ink);
-    border: 1px solid var(--marker-default-rule);
-  }
-
-  .visually-hidden {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-    border: 0;
   }
 </style>

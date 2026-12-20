@@ -85,8 +85,13 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     font-weight: 600;
     text-decoration: none;
     transform: translateY(-150%);
-    transition: transform var(--dur-fast) var(--ease-out);
     z-index: 1000;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .skip-link {
+      transition: transform var(--dur-fast) var(--ease-out);
+    }
   }
 
   .skip-link:focus {
