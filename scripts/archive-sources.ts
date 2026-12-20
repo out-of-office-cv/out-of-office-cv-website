@@ -6,8 +6,14 @@
 //
 // Best effort. Pages behind a login or a paywall, and sites that block the
 // archive's crawler, cannot be saved; they are recorded as failed and left.
-// Rerunnable: `data/archive-state.json` (untracked) records each URL's outcome,
-// and only URLs without one are attempted.
+// Rerunnable: `data/archive-state.json` (untracked) records each URL's outcome.
+// A saved URL is done; a failed one is tried again on later runs, three times
+// in all.
+//
+// The archive throttles anonymous saves after a couple of hundred, answering
+// HTTP 520 within a second, the same status it gives for a page it could not
+// capture. A run of failures is therefore read as throttling: the run stops and
+// forgets that streak, so a later run tries those URLs again.
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -16,13 +22,20 @@ import { setTimeout as sleep } from "node:timers/promises";
 import { loadGigs } from "../src/loaders";
 import type { Gig } from "../src/types";
 
-export type ArchiveOutcome = { at: string; snapshot: string } | { at: string; error: string };
+export type ArchiveOutcome =
+  | { at: string; snapshot: string }
+  | { at: string; error: string; attempts: number };
 export type ArchiveState = Record<string, ArchiveOutcome>;
 
 const USER_AGENT = "source-archiver/1.0";
 // A copy this recent is as good as a new one, and far quicker to confirm.
 const FRESH_DAYS = 30;
 const DAY_MS = 24 * 60 * 60 * 1000;
+const MAX_ATTEMPTS = 3;
+const THROTTLED_STREAK = 10;
+
+const settled = (o: ArchiveOutcome | undefined) =>
+  o !== undefined && ("snapshot" in o || o.attempts >= MAX_ATTEMPTS);
 
 const isArchiveUrl = (url: string) => /^https?:\/\/(web\.)?archive\.org\//.test(url);
 
@@ -31,7 +44,9 @@ const isArchiveUrl = (url: string) => /^https?:\/\/(web\.)?archive\.org\//.test(
 export function pendingUrls(gigs: Gig[], state: ArchiveState): string[] {
   const evidence = gigs.flatMap((g) => (g.role_evidence ? [g.role_evidence.url] : []));
   const sources = gigs.flatMap((g) => g.sources);
-  return [...new Set([...evidence, ...sources])].filter((u) => !isArchiveUrl(u) && !state[u]);
+  return [...new Set([...evidence, ...sources])].filter(
+    (u) => !isArchiveUrl(u) && !settled(state[u]),
+  );
 }
 
 function snapshotDate(timestamp: string): Date {
@@ -67,14 +82,17 @@ async function save(url: string): Promise<{ snapshot: string } | { error: string
   return { error: "HTTP 429" };
 }
 
-async function archive(url: string): Promise<ArchiveOutcome> {
+async function archive(url: string, before: ArchiveOutcome | undefined): Promise<ArchiveOutcome> {
   const now = new Date();
   const at = now.toISOString();
+  const attempts = (before && "attempts" in before ? before.attempts : 0) + 1;
   try {
     const fresh = await freshSnapshot(url, now);
-    return fresh ? { at, snapshot: fresh } : { at, ...(await save(url)) };
+    if (fresh) return { at, snapshot: fresh };
+    const saved = await save(url);
+    return "snapshot" in saved ? { at, ...saved } : { at, ...saved, attempts };
   } catch (err) {
-    return { at, error: err instanceof Error ? err.message : String(err) };
+    return { at, error: err instanceof Error ? err.message : String(err), attempts };
   }
 }
 
@@ -95,18 +113,39 @@ async function main() {
 
   let saved = 0;
   let failed = 0;
+  // The failures since the last save, each with the outcome it replaced.
+  let streak: [string, ArchiveOutcome | undefined][] = [];
+  const throttled = () => streak.length >= THROTTLED_STREAK;
+  const write = () => writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n");
   const worker = async () => {
-    for (let url = queue.shift(); url; url = queue.shift()) {
-      const outcome = await archive(url);
+    while (!throttled()) {
+      const url = queue.shift();
+      if (!url) break;
+      const before = state[url];
+      const outcome = await archive(url, before);
       state[url] = outcome;
-      writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n");
-      if ("snapshot" in outcome) saved++;
-      else failed++;
+      write();
+      if ("snapshot" in outcome) {
+        saved++;
+        streak = [];
+      } else {
+        failed++;
+        streak.push([url, before]);
+      }
       console.log(`${"snapshot" in outcome ? "saved " : `failed (${outcome.error})`} ${url}`);
     }
   };
   await Promise.all(Array.from({ length: Number(values.concurrency) }, worker));
-  console.log(`Done: ${saved} archived, ${failed} failed`);
+  if (throttled()) {
+    for (const [url, before] of streak) {
+      if (before) state[url] = before;
+      else delete state[url];
+    }
+    write();
+    failed -= streak.length;
+    console.log(`Stopped: ${streak.length} failures in a row, the archive is throttling`);
+  }
+  console.log(`Done: ${saved} archived, ${failed} failed, ${queue.length + streak.length} left`);
 }
 
 if (import.meta.main) await main();

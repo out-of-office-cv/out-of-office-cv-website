@@ -28,22 +28,25 @@ describe("pendingUrls", () => {
     ]);
   });
 
-  it("leaves out pages already attempted and pages that are archive copies", () => {
+  it("leaves out saved pages, pages that failed three times and archive copies", () => {
+    const at = "2026-12-20T00:00:00Z";
     const gigs = [
       gig([
         "https://a.example/saved",
-        "https://b.example/failed",
+        "https://b.example/failed-for-good",
+        "https://c.example/failed-once",
         "https://web.archive.org/web/2020/https://d.example/",
         "https://e.example/new",
       ]),
     ];
     const state = {
-      "https://a.example/saved": {
-        at: "2026-12-20T00:00:00Z",
-        snapshot: "https://web.archive.org/web/1/x",
-      },
-      "https://b.example/failed": { at: "2026-12-20T00:00:00Z", error: "HTTP 403" },
+      "https://a.example/saved": { at, snapshot: "https://web.archive.org/web/1/x" },
+      "https://b.example/failed-for-good": { at, error: "HTTP 520", attempts: 3 },
+      "https://c.example/failed-once": { at, error: "HTTP 520", attempts: 1 },
     };
-    expect(pendingUrls(gigs, state)).toEqual(["https://e.example/new"]);
+    expect(pendingUrls(gigs, state)).toEqual([
+      "https://c.example/failed-once",
+      "https://e.example/new",
+    ]);
   });
 });
