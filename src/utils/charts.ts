@@ -1,7 +1,7 @@
 import * as vega from "vega";
 import { compile, type Config, type TopLevelSpec } from "vega-lite";
 import type { GigCategory } from "../types";
-import type { CategoryTotal, ColumnCell } from "./analytics";
+import type { CategoryTotal } from "./analytics";
 import { categoryColourArray } from "./categoryColours";
 
 // The charts are drawn at build time, where Vega has no canvas to measure text
@@ -10,7 +10,6 @@ import { categoryColourArray } from "./categoryColours";
 // the label lengths and this average glyph width (in em) for the sans face.
 const GLYPH_WIDTH = 0.5;
 const TICK_AND_GAP = 12;
-const LEGEND_WIDTH = 84;
 // `labelLimit: 0` turns off truncation, which would cut labels at the over-wide
 // estimate of their length.
 const CATEGORY_AXIS = { title: null, labelLimit: 0 };
@@ -21,7 +20,7 @@ export interface ChartLayout {
   /** Height of one category band. */
   step: number;
   fontSize: number;
-  /** Break long category labels over two lines, and angle the column labels. */
+  /** Break long category labels over two lines. */
   compact: boolean;
 }
 
@@ -81,20 +80,10 @@ function config({ fontSize }: ChartLayout): Config {
       gridColor: rule,
       gridOpacity: 0.5,
     },
-    legend: {
-      labelColor: ink2,
-      labelFont: sans,
-      labelFontSize: fontSize,
-      titleColor: ink,
-      titleFont: sans,
-      titleFontSize: fontSize,
-      titleFontWeight: 600,
-    },
     view: { stroke: "transparent" },
     style: {
       "guide-label": { fill: ink2, lineBreak: "\n" },
       "guide-title": { fill: ink },
-      cell: { stroke: rule },
     },
   };
 }
@@ -123,58 +112,6 @@ export function distributionSpec(data: CategoryTotal[], layout: ChartLayout): To
         type: "nominal",
         scale: { domain: categories, range: categories.map((_, i) => categoryColourArray[i]) },
         legend: null,
-      },
-    },
-    width: layout.width - padding.left - padding.right,
-    height: { step: layout.step },
-    autosize: "none",
-    padding,
-    config: config(layout),
-  };
-}
-
-export function comparisonSpec<Col extends string>(
-  cells: ColumnCell<Col>[],
-  categoryOrder: GigCategory[],
-  columnTitle: string,
-  layout: ChartLayout,
-): TopLevelSpec {
-  const y = categoryAxis(categoryOrder, layout);
-  const columnLabel = textWidth(longest(cells.map((c) => c.column)), layout.fontSize);
-  const padding = {
-    left: y.margin,
-    right: LEGEND_WIDTH,
-    top: 5,
-    // Angled column labels need their height; level ones need a line, and
-    // leave room for the axis title.
-    bottom: layout.compact
-      ? Math.ceil(columnLabel * Math.sin((40 * Math.PI) / 180)) + layout.fontSize + TICK_AND_GAP
-      : 3 * layout.fontSize + 12,
-  };
-  return {
-    $schema: "https://vega.github.io/schema/vega-lite/v6.json",
-    data: { values: cells.map((cell) => ({ ...cell, category: y.label(cell.category) })) },
-    mark: "rect",
-    encoding: {
-      y: {
-        field: "category",
-        type: "nominal",
-        scale: { domain: categoryOrder.map(y.label) },
-        sort: null,
-        axis: CATEGORY_AXIS,
-      },
-      x: {
-        field: "column",
-        type: "nominal",
-        axis: layout.compact
-          ? { title: null, labelAngle: -40, labelAlign: "right", labelBaseline: "middle" }
-          : { title: columnTitle, labelAngle: 0 },
-      },
-      color: {
-        field: "proportion",
-        type: "quantitative",
-        scale: { scheme: "greens", domain: [0, 1] },
-        legend: { title: "Share", format: ".0%" },
       },
     },
     width: layout.width - padding.left - padding.right,

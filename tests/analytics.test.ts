@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { computeAnalytics } from "../src/utils/analytics";
+import { computeAnalytics, toMatrix, trends, type AnalyticsRow } from "../src/utils/analytics";
 
 describe("computeAnalytics", () => {
   it("returns empty totals for empty input", () => {
@@ -137,5 +137,44 @@ describe("computeAnalytics", () => {
     const decadeColumns = new Set(result.byDecade.map((c) => c.column));
     expect(partyColumns).toEqual(new Set(["ALP"]));
     expect(decadeColumns).toEqual(new Set(["2010s"]));
+  });
+});
+
+describe("toMatrix and trends", () => {
+  const row = (category: AnalyticsRow["category"], decade: string): AnalyticsRow => ({
+    category,
+    partyGroup: "ALP",
+    decade,
+  });
+  // Legal: 3 of 4 gigs in the 1980s, 1 of 4 in the 2020s. Retired: the reverse.
+  const rows = [
+    ...Array.from({ length: 3 }, () => row("Legal & Judicial", "1980s")),
+    row("Retired", "1980s"),
+    row("Legal & Judicial", "2020s"),
+    ...Array.from({ length: 3 }, () => row("Retired", "2020s")),
+    row("Retired", "2000s"),
+  ];
+  const matrix = toMatrix(computeAnalytics(rows).byDecade);
+
+  it("lists the columns in order with their totals", () => {
+    expect(matrix.columns).toEqual([
+      { name: "1980s", total: 4 },
+      { name: "2000s", total: 1 },
+      { name: "2020s", total: 4 },
+    ]);
+  });
+
+  it("gives a share of zero where a column has no gigs in a category", () => {
+    expect(matrix.share("Legal & Judicial", "1980s")).toBe(0.75);
+    expect(matrix.share("Legal & Judicial", "2000s")).toBe(0);
+    expect(matrix.cell("Legal & Judicial", "2000s")).toBeUndefined();
+  });
+
+  it("orders trends from the biggest rise to the biggest fall", () => {
+    const result = trends(["Legal & Judicial", "Retired"], matrix);
+    expect(result.map((t) => t.category)).toEqual(["Retired", "Legal & Judicial"]);
+    expect(result[0].shares).toEqual([0.25, 1, 0.75]);
+    expect(result[0].change).toBe(0.5);
+    expect(result[1].change).toBe(-0.5);
   });
 });

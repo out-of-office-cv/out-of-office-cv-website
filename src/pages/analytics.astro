@@ -1,13 +1,14 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Chart from "../components/Chart.astro";
+import DifferenceChart from "../components/DifferenceChart.astro";
+import TrendChart from "../components/TrendChart.astro";
 import { getCollection } from "astro:content";
-import { groupParty, type PartyGroup } from "../utils/pollie";
+import { groupParty } from "../utils/pollie";
 import { getDecade, isDecade1980sOrLater } from "../utils/decade";
 import { parseDate } from "../utils/date";
-import { computeAnalytics, type AnalyticsRow, type ColumnCell } from "../utils/analytics";
-import { comparisonSpec, distributionSpec } from "../utils/charts";
-import type { GigCategory } from "../types";
+import { computeAnalytics, toMatrix, trends, type AnalyticsRow } from "../utils/analytics";
+import { distributionSpec } from "../utils/charts";
 
 const pollies = await getCollection("pollies");
 
@@ -29,28 +30,9 @@ const data = computeAnalytics(rows);
 const totalGigs = data.categoryTotals.reduce((acc, t) => acc + t.count, 0);
 const topCategory = data.categoryTotals[0];
 const categoryOrder = data.categoryTotals.map((t) => t.category);
-// Cells are already in sorted column order (see buildColumnCells in analytics.ts).
-const partyColumns = Array.from(new Set(data.byParty.map((c) => c.column))) as PartyGroup[];
-const decadeColumns = Array.from(new Set(data.byDecade.map((c) => c.column)));
-
-function cellsToMatrix<Col extends string>(
-  cells: ColumnCell<Col>[],
-  rowOrder: GigCategory[],
-  colOrder: Col[],
-) {
-  const lookup = new Map<string, { count: number; columnTotal: number; proportion: number }>();
-  for (const c of cells) {
-    lookup.set(`${c.category}|${c.column}`, {
-      count: c.count,
-      columnTotal: c.columnTotal,
-      proportion: c.proportion,
-    });
-  }
-  return { lookup, rowOrder, colOrder };
-}
-
-const partyMatrix = cellsToMatrix(data.byParty, categoryOrder, partyColumns);
-const decadeMatrix = cellsToMatrix(data.byDecade, categoryOrder, decadeColumns);
+const partyMatrix = toMatrix<string>(data.byParty);
+const decadeMatrix = toMatrix(data.byDecade);
+const decades = decadeMatrix.columns.map((c) => c.name);
 
 function fmtPct(p: number): string {
   return `${(p * 100).toFixed(1)}%`;
@@ -104,17 +86,26 @@ function fmtPct(p: number): string {
 
   <section class="chart-section">
     <h2>Comparison: party and decade</h2>
-    <p class="chart-note">
-      Each cell shows what share of a column's gigs fall in each category. Darker cells mean a
-      larger share; empty cells mean zero gigs in that group.
-    </p>
     <figure>
-      <figcaption class="chart-title">By party</figcaption>
-      <Chart spec={(layout) => comparisonSpec(data.byParty, categoryOrder, "Party", layout)} />
+      <figcaption class="chart-title">By party: difference from the overall share</figcaption>
+      <DifferenceChart
+        totals={data.categoryTotals}
+        matrix={partyMatrix}
+        caption="Each party group's share of gigs by category, as a difference from the overall share"
+      />
+      <figcaption>
+        The first column is each category's share of all gigs. The others show how far a party
+        group's share sits above it (green, to the right) or below it (ochre, to the left), in
+        percentage points, with gaps of three points or more labelled. Groups with few gigs swing
+        furthest.
+      </figcaption>
     </figure>
     <figure>
-      <figcaption class="chart-title">By decade</figcaption>
-      <Chart spec={(layout) => comparisonSpec(data.byDecade, categoryOrder, "Decade", layout)} />
+      <figcaption class="chart-title">By decade: how each category's share has moved</figcaption>
+      <TrendChart trends={trends(categoryOrder, decadeMatrix)} matrix={decadeMatrix} />
+      <figcaption>
+        {`Each line follows a category's share of gigs from the politicians who left office in the ${decades[0]} to those who left in the ${decades.at(-1)}, all on one scale and ordered from the biggest rise to the biggest fall. The ${decades.at(-1)} group is the smallest and still growing.`}
+      </figcaption>
     </figure>
     <details class="data-table">
       <summary>Data table: share by party and by decade</summary>
@@ -127,14 +118,14 @@ function fmtPct(p: number): string {
           <thead>
             <tr>
               <th scope="col">Category</th>
-              {partyMatrix.colOrder.map((col) => <th scope="col">{col}</th>)}
+              {partyMatrix.columns.map((col) => <th scope="col">{col.name}</th>)}
             </tr>
           </thead>
           <tbody>
-            {partyMatrix.rowOrder.map((cat) => <tr>
+            {categoryOrder.map((cat) => <tr>
               <th scope="row">{cat}</th>
-              {partyMatrix.colOrder.map((col) => {
-                const cell = partyMatrix.lookup.get(`${cat}|${col}`);
+              {partyMatrix.columns.map((col) => {
+                const cell = partyMatrix.cell(cat, col.name);
                 return <td>
                   {cell ? `${cell.count} (${fmtPct(cell.proportion)})` : "—"}
                 </td>;
@@ -152,14 +143,14 @@ function fmtPct(p: number): string {
           <thead>
             <tr>
               <th scope="col">Category</th>
-              {decadeMatrix.colOrder.map((col) => <th scope="col">{col}</th>)}
+              {decadeMatrix.columns.map((col) => <th scope="col">{col.name}</th>)}
             </tr>
           </thead>
           <tbody>
-            {decadeMatrix.rowOrder.map((cat) => <tr>
+            {categoryOrder.map((cat) => <tr>
               <th scope="row">{cat}</th>
-              {decadeMatrix.colOrder.map((col) => {
-                const cell = decadeMatrix.lookup.get(`${cat}|${col}`);
+              {decadeMatrix.columns.map((col) => {
+                const cell = decadeMatrix.cell(cat, col.name);
                 return <td>
                   {cell ? `${cell.count} (${fmtPct(cell.proportion)})` : "—"}
                 </td>;
@@ -193,12 +184,6 @@ function fmtPct(p: number): string {
 
   figure {
     margin: 0 0 var(--space-md);
-  }
-
-  .chart-note {
-    font-family: var(--font-serif-stack);
-    color: var(--color-ink-2);
-    max-width: var(--measure-reading);
   }
 
   .chart-title {

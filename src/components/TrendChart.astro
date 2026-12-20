@@ -1,0 +1,138 @@
+---
+import type { ShareMatrix, Trend } from "../utils/analytics";
+
+interface Props {
+  trends: Trend[];
+  matrix: ShareMatrix<string>;
+}
+
+const { trends, matrix } = Astro.props;
+const names = matrix.columns.map((column) => column.name);
+
+// Every line is drawn on the same scale, which ends at the largest share.
+const WIDTH = 160;
+const HEIGHT = 56;
+const PAD = 6;
+const top = Math.max(...trends.flatMap((t) => t.shares));
+const x = (i: number) => PAD + (i * (WIDTH - 2 * PAD)) / Math.max(1, names.length - 1);
+const y = (share: number) => HEIGHT - PAD - (share / top) * (HEIGHT - 2 * PAD);
+const percent = (share: number, digits = 0) => `${(share * 100).toFixed(digits)}%`;
+---
+
+<ul class="trends" role="list">
+  {trends.map(({ category, shares }) => <li>
+    <span class="name">{category}</span>
+    <svg
+      viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
+      role="img"
+      aria-label={names.map((name, i) => `${name} ${percent(shares[i], 1)}`).join(", ")}
+    >
+      <line class="base" x1="0" x2={WIDTH} y1={y(0)} y2={y(0)} />
+      <polyline class="line" points={shares.map((share, i) => `${x(i)},${y(share)}`).join(" ")} />
+      <circle class="dot" cx={x(0)} cy={y(shares[0])} r="3" />
+      <circle class="dot end" cx={x(shares.length - 1)} cy={y(shares.at(-1)!)} r="4" />
+    </svg>
+    <span class="ends">
+      <span>{names[0]} <b>{percent(shares[0])}</b></span>
+      <span>{names.at(-1)} <b>{percent(shares.at(-1)!)}</b></span>
+    </span>
+  </li>)}
+</ul>
+
+<style>
+  .trends {
+    --mark: oklch(52% 0.1 155deg);
+
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr));
+    gap: var(--space-lg) var(--space-md);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: var(--font-sans-stack);
+    font-size: var(--text-caps);
+  }
+
+  @media (width >= 40rem) {
+    .trends {
+      grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+      column-gap: var(--space-xl);
+    }
+  }
+
+  /* The name takes the spare height, so the lines in a row share a baseline. */
+  li {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .name {
+    flex: 1;
+    font-size: var(--text-meta);
+    font-weight: 600;
+    line-height: 1.25;
+    color: var(--color-ink);
+  }
+
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: var(--space-2xs);
+  }
+
+  .base {
+    stroke: var(--color-rule);
+  }
+
+  .line {
+    fill: none;
+    stroke: var(--mark);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .dot {
+    fill: var(--color-ink-3);
+    stroke: var(--color-paper);
+    stroke-width: 2;
+  }
+
+  .dot.end {
+    fill: var(--mark);
+  }
+
+  .ends {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.6rem;
+    color: var(--color-ink-3);
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+
+  .ends span {
+    white-space: nowrap;
+  }
+
+  .ends b {
+    color: var(--color-ink);
+  }
+
+  @media (width >= 40rem) {
+    .ends {
+      font-size: inherit;
+    }
+  }
+
+  @media (forced-colors: active) {
+    .line {
+      stroke: CanvasText;
+    }
+
+    .dot {
+      fill: CanvasText;
+      stroke: Canvas;
+    }
+  }
+</style>

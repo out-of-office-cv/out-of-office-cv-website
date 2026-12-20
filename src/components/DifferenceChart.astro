@@ -1,0 +1,294 @@
+---
+import type { GigCategory } from "../types";
+import type { CategoryTotal, ShareMatrix } from "../utils/analytics";
+
+interface Props {
+  /** Categories in display order, with their counts across every group. */
+  totals: CategoryTotal[];
+  matrix: ShareMatrix<string>;
+  caption: string;
+}
+
+// Gaps this large, in share, get their number printed beside the bar.
+const LABEL_FROM = 0.03;
+
+const { totals, matrix, caption } = Astro.props;
+const totalGigs = totals.reduce((sum, t) => sum + t.count, 0);
+const overall = new Map<GigCategory, number>(totals.map((t) => [t.category, t.count / totalGigs]));
+const gap = (category: GigCategory, column: string) =>
+  matrix.share(category, column) - overall.get(category)!;
+
+// Both scales end at the largest value they have to show.
+const largestShare = Math.max(...overall.values());
+const largestGap = Math.max(
+  ...totals.flatMap((t) => matrix.columns.map((c) => Math.abs(gap(t.category, c.name)))),
+);
+
+const percent = (share: number, digits = 0) => `${(share * 100).toFixed(digits)}%`;
+const points = (difference: number, digits = 0) =>
+  `${difference < 0 ? "−" : "+"}${Math.abs(difference * 100).toFixed(digits)}`;
+const gigs = (count: number) => `${count.toLocaleString("en-AU")} gigs`;
+
+const rows = totals.map(({ category }) => {
+  const share = overall.get(category)!;
+  return {
+    category,
+    share: percent(share),
+    size: share / largestShare,
+    cells: matrix.columns.map((column) => {
+      const difference = gap(category, column.name);
+      return {
+        side: difference < 0 ? "below" : "above",
+        size: Math.abs(difference) / largestGap,
+        label: Math.abs(difference) >= LABEL_FROM ? points(difference) : undefined,
+        text: `${points(difference, 1)} points`,
+        title: `${column.name}: ${percent(matrix.share(category, column.name), 1)}, against ${percent(share, 1)} overall`,
+      };
+    }),
+  };
+});
+---
+
+<!-- The ARIA roles keep this a table for assistive technology where the narrow
+     layout turns its rows into grids. -->
+<div class="difference">
+  <table role="table" style={`--groups:${matrix.columns.length}`}>
+    <caption class="visually-hidden">
+      {caption}
+    </caption>
+    <thead role="rowgroup">
+      <tr role="row">
+        <th role="columnheader" scope="col" class="corner">
+          <span class="visually-hidden">Category</span>
+        </th>
+        <th role="columnheader" scope="col">
+          All
+          <span class="n">{gigs(totalGigs)}</span>
+        </th>
+        {matrix.columns.map((column) => <th role="columnheader" scope="col">
+          {column.name}
+          <span class="n">{gigs(column.total)}</span>
+        </th>)}
+      </tr>
+    </thead>
+    <tbody role="rowgroup">
+      {rows.map((row) => <tr role="row">
+        <th role="rowheader" scope="row">{row.category}</th>
+        <td role="cell" class="overall">
+          <span class="track">
+            <span class="bar" style={`--size:${row.size}`} />
+          </span>
+          <span class="value">{row.share}</span>
+        </td>
+        {row.cells.map((cell) => <td role="cell" title={cell.title}>
+          <span class="zero" aria-hidden="true">
+            <span class:list={["bar", cell.side]} style={`--size:${cell.size}`} />
+            {cell.label && <span class:list={["label", cell.side]}>{cell.label}</span>}
+          </span>
+          <span class="visually-hidden">{cell.text}</span>
+        </td>)}
+      </tr>)}
+    </tbody>
+  </table>
+</div>
+
+<style>
+  .difference {
+    container-type: inline-size;
+
+    --above: oklch(52% 0.1 155deg);
+    --below: oklch(66% 0.11 65deg);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-family: var(--font-sans-stack);
+    font-size: var(--text-meta);
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+
+  .corner {
+    width: 20rem;
+  }
+
+  thead th {
+    padding: 0 var(--space-xs) var(--space-xs);
+    text-align: left;
+    vertical-align: bottom;
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+
+  .n {
+    display: block;
+    font-size: var(--text-caps);
+    font-weight: 400;
+    color: var(--color-ink-3);
+  }
+
+  tbody th {
+    padding-right: var(--space-sm);
+    text-align: right;
+    font-weight: 400;
+    color: var(--color-ink-2);
+  }
+
+  td {
+    height: 1.5rem;
+    padding: 0 var(--space-xs);
+  }
+
+  .bar {
+    display: block;
+    height: 0.7rem;
+  }
+
+  /* The overall share: a bar from the left, then its figure. */
+  .overall {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+  }
+
+  .track {
+    flex: 1;
+  }
+
+  .overall .bar {
+    width: calc(var(--size) * 100%);
+    background: var(--color-ink-3);
+    border-radius: 0 4px 4px 0;
+  }
+
+  .value {
+    width: 2.2rem;
+    text-align: right;
+    color: var(--color-ink-2);
+  }
+
+  /* A group's gap: a bar out from a centre line, right for above and left for
+     below, with its figure on the other side of the line. */
+  .zero {
+    position: relative;
+    display: block;
+    height: 0.7rem;
+  }
+
+  .zero::before {
+    content: "";
+    position: absolute;
+    inset-block: -0.4rem;
+    left: 50%;
+    border-left: 1px solid var(--color-rule-strong);
+  }
+
+  .zero .bar {
+    position: absolute;
+    width: calc(var(--size) * 50%);
+  }
+
+  .bar.above {
+    left: 50%;
+    background: var(--above);
+    border-radius: 0 4px 4px 0;
+  }
+
+  .bar.below {
+    right: 50%;
+    background: var(--below);
+    border-radius: 4px 0 0 4px;
+  }
+
+  .label {
+    position: absolute;
+    top: 50%;
+    translate: 0 -50%;
+    font-size: var(--text-caps);
+    line-height: 1;
+    color: var(--color-ink-2);
+  }
+
+  .label.above {
+    right: calc(50% + 4px);
+  }
+
+  .label.below {
+    left: calc(50% + 4px);
+  }
+
+  /* Narrow: each category's name sits on its own line above its row of bars. */
+  @container (width < 46rem) {
+    table,
+    thead,
+    tbody {
+      display: block;
+    }
+
+    tr {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) repeat(var(--groups), minmax(0, 1fr));
+    }
+
+    .corner {
+      display: none;
+    }
+
+    thead {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      padding-top: var(--space-xs);
+      background: var(--color-paper);
+      border-bottom: 1px solid var(--color-rule);
+    }
+
+    thead th {
+      padding-inline: 1px 3px;
+      font-size: 0.62rem;
+      letter-spacing: -0.01em;
+    }
+
+    .n {
+      font-size: inherit;
+    }
+
+    tbody th {
+      grid-column: 1 / -1;
+      padding: var(--space-sm) 0 2px;
+      text-align: left;
+      color: var(--color-ink);
+    }
+
+    td {
+      height: auto;
+      padding-inline: 1px;
+    }
+
+    .zero::before {
+      inset-block: -2px;
+    }
+
+    .label {
+      font-size: 0.65rem;
+    }
+
+    .overall {
+      gap: 2px;
+    }
+
+    .value {
+      width: auto;
+      font-size: 0.65rem;
+    }
+  }
+
+  /* Forced colours drop backgrounds, which is all a bar is. */
+  @media (forced-colors: active) {
+    .bar {
+      forced-color-adjust: none;
+      background: CanvasText;
+    }
+  }
+</style>

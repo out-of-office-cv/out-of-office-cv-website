@@ -85,3 +85,44 @@ export function computeAnalytics(rows: AnalyticsRow[]): AnalyticsData {
     byDecade: buildColumnCells(rows, (r) => r.decade, categoryOrder),
   };
 }
+
+export interface ShareMatrix<Col extends string> {
+  /** In the order the cells list them. */
+  columns: { name: Col; total: number }[];
+  cell(category: GigCategory, column: Col): ColumnCell<Col> | undefined;
+  /** The column's share for a category; 0 where it has no gigs. */
+  share(category: GigCategory, column: Col): number;
+}
+
+/** Indexes a list of cells for lookup by category and column. */
+export function toMatrix<Col extends string>(cells: ColumnCell<Col>[]): ShareMatrix<Col> {
+  const totals = new Map(cells.map((c) => [c.column, c.columnTotal]));
+  const lookup = new Map(cells.map((c) => [`${c.category}|${c.column}`, c]));
+  const cell = (category: GigCategory, column: Col) => lookup.get(`${category}|${column}`);
+  return {
+    columns: Array.from(totals, ([name, total]) => ({ name, total })),
+    cell,
+    share: (category, column) => cell(category, column)?.proportion ?? 0,
+  };
+}
+
+export interface Trend {
+  category: GigCategory;
+  /** One share per column, in column order. */
+  shares: number[];
+  /** Last share minus first. */
+  change: number;
+}
+
+/** Each category's share across the columns, from the biggest rise to the biggest fall. */
+export function trends<Col extends string>(
+  categories: GigCategory[],
+  matrix: ShareMatrix<Col>,
+): Trend[] {
+  return categories
+    .map((category) => {
+      const shares = matrix.columns.map((column) => matrix.share(category, column.name));
+      return { category, shares, change: (shares.at(-1) ?? 0) - (shares[0] ?? 0) };
+    })
+    .toSorted((a, b) => b.change - a.change);
+}
