@@ -3,28 +3,11 @@ import { z } from "astro/zod";
 import { resolve } from "node:path";
 import { loadPollies, loadGigs } from "./loaders";
 import { countGigsByPollie } from "./utils/gigs";
-import { GIG_CATEGORIES } from "./types";
 import type { Gig } from "./types";
+import { GigSchema } from "../data/gigs-schema";
 import { loadActivityEvents } from "../scripts/build-activity";
 
 const dataDir = resolve(process.cwd(), "data");
-
-const verificationSchema = z.object({
-  decision: z.enum(["verified", "rejected"]),
-  by: z.string(),
-  note: z.string().optional(),
-});
-
-const gigSchema = z.object({
-  role: z.string().min(1),
-  organisation: z.string().min(1),
-  category: z.enum(GIG_CATEGORIES),
-  sources: z.array(z.url()).min(1),
-  verification: verificationSchema.optional(),
-  pollie_slug: z.string().min(1),
-  start_date: z.string().optional(),
-  end_date: z.string().optional(),
-});
 
 const pollies = defineCollection({
   loader: async () => {
@@ -63,7 +46,7 @@ const pollies = defineCollection({
       unverified: z.number(),
       rejected: z.number(),
     }),
-    gigs: z.array(gigSchema),
+    gigs: z.array(GigSchema),
   }),
 });
 

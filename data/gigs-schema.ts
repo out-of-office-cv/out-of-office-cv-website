@@ -11,8 +11,10 @@ export const GigSchema = z.object({
   role: z.string().min(1),
   organisation: z.string().min(1),
   category: z.enum(GIG_CATEGORIES),
+  // Sources are rendered as links, so only web URLs: `z.url()` alone would
+  // accept `javascript:` and `data:`.
   sources: z
-    .array(z.url())
+    .array(z.url({ protocol: /^https?$/ }))
     .min(1)
     .refine((urls) => new Set(urls).size === urls.length, {
       message: "sources must not contain duplicate URLs",
