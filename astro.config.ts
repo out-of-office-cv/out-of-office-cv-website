@@ -6,10 +6,11 @@ import plausible from "./src/plausible";
 
 export default defineConfig({
   site: "https://www.outofoffice.cv",
-  trailingSlash: "never",
+  // GitHub Pages serves each page at its directory URL and redirects the
+  // slashless form, so links carry the slash.
+  trailingSlash: "always",
   compressHTML: true,
   integrations: [svelte(), plausible("outofoffice.cv")],
-  vite: {},
   markdown: {
     processor: unified({
       remarkPlugins: [[remarkSmartypants as never, { dashes: "oldschool" }]],

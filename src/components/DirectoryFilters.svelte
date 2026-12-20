@@ -39,7 +39,7 @@
     sectionEls = Array.from(document.querySelectorAll<HTMLElement>(".decade-section"));
     searchIndex = entryEls.map((el) => {
       const a = el.querySelector("a");
-      const slug = a?.getAttribute("href")?.replace(/^\/pollies\//, "") || "";
+      const slug = a?.getAttribute("href")?.split("/")[2] ?? "";
       const name = el.querySelector(".entry-name")?.textContent?.trim() || "";
       const party = el.dataset.party || "";
       const house = (el.dataset.house || "reps") as House;
@@ -114,7 +114,7 @@
       highlightedIndex = Math.max(highlightedIndex - 1, 0);
     } else if (e.key === "Enter" && highlightedIndex >= 0) {
       e.preventDefault();
-      window.location.href = `/pollies/${searchResults[highlightedIndex].slug}`;
+      window.location.href = `/pollies/${searchResults[highlightedIndex].slug}/`;
     } else if (e.key === "Escape") {
       searchOpen = false;
     }
@@ -193,7 +193,7 @@
             class:highlighted={i === highlightedIndex}
             aria-selected={i === highlightedIndex}
             onmousedown={() => {
-              window.location.href = `/pollies/${pollie.slug}`;
+              window.location.href = `/pollies/${pollie.slug}/`;
             }}
             onmouseenter={() => {
               highlightedIndex = i;

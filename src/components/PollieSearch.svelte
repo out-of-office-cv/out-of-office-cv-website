@@ -61,7 +61,7 @@
       highlightedIndex = Math.max(highlightedIndex - 1, 0);
     } else if (e.key === "Enter" && highlightedIndex >= 0) {
       e.preventDefault();
-      window.location.href = `/pollies/${filtered[highlightedIndex].slug}`;
+      window.location.href = `/pollies/${filtered[highlightedIndex].slug}/`;
     } else if (e.key === "Escape") {
       open = false;
     }
@@ -122,7 +122,7 @@
               class:highlighted={i === highlightedIndex}
               aria-selected={i === highlightedIndex}
               onmousedown={() => {
-                window.location.href = `/pollies/${pollie.slug}`;
+                window.location.href = `/pollies/${pollie.slug}/`;
               }}
               onmouseenter={() => {
                 highlightedIndex = i;

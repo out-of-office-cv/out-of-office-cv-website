@@ -1,51 +1,24 @@
 ---
+const links = [
+  { href: "/", label: "Directory" },
+  { href: "/analytics/", label: "Analytics" },
+  { href: "/about/", label: "About" },
+  { href: "/contribute/", label: "Contribute" },
+];
 const currentPath = Astro.url.pathname;
 ---
 
 <header class="masthead">
   <div class="masthead-inner">
-    <a href="/" class="wordmark-link" aria-label="Out of Office CV — home">
+    <a href="/" class="wordmark-link">
       <span class="wordmark">Out of Office CV</span>
-      <span class="tagline"> A record of what Australian ex-parliamentarians do next </span>
+      <span class="tagline">A record of what Australian ex-parliamentarians do next</span>
     </a>
     <nav aria-label="Primary">
       <ul class="nav-links">
-        <li>
-          <a
-            href="/"
-            class:list={[{ active: currentPath === "/" }]}
-            aria-current={currentPath === "/" ? "page" : undefined}
-          >
-            Directory
-          </a>
-        </li>
-        <li>
-          <a
-            href="/analytics"
-            class:list={[{ active: currentPath === "/analytics" }]}
-            aria-current={currentPath === "/analytics" ? "page" : undefined}
-          >
-            Analytics
-          </a>
-        </li>
-        <li>
-          <a
-            href="/about"
-            class:list={[{ active: currentPath === "/about" }]}
-            aria-current={currentPath === "/about" ? "page" : undefined}
-          >
-            About
-          </a>
-        </li>
-        <li>
-          <a
-            href="/contribute"
-            class:list={[{ active: currentPath === "/contribute" }]}
-            aria-current={currentPath === "/contribute" ? "page" : undefined}
-          >
-            Contribute
-          </a>
-        </li>
+        {links.map(({ href, label }) => <li>
+          <a href={href} aria-current={currentPath === href ? "page" : undefined}>{label}</a>
+        </li>)}
       </ul>
     </nav>
   </div>
@@ -134,21 +107,21 @@ const currentPath = Astro.url.pathname;
     letter-spacing: 0.09em;
     text-transform: uppercase;
     color: var(--color-ink-2);
-    text-decoration: none;
+    text-decoration: underline 1px transparent;
+    text-underline-offset: 0.6em;
     padding-block: var(--space-2xs);
-    border-bottom: 1px solid transparent;
     transition:
       color var(--dur-fast) var(--ease-out),
-      border-color var(--dur-fast) var(--ease-out);
+      text-decoration-color var(--dur-fast) var(--ease-out);
   }
 
   .nav-links a:hover {
     color: var(--color-ink);
-    border-bottom-color: var(--color-ink-2);
+    text-decoration-color: var(--color-ink-2);
   }
 
-  .nav-links a.active {
+  .nav-links a[aria-current="page"] {
     color: var(--color-accent);
-    border-bottom-color: var(--color-accent);
+    text-decoration-color: var(--color-accent);
   }
 </style>

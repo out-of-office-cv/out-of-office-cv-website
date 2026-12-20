@@ -29,7 +29,7 @@ const sorted = [...events].sort((a, b) => b.date.localeCompare(a.date));
     data-date={e.date}
   >
     <time class="event-date">{e.date.slice(0, 10)}</time>
-    <a class="event-pollie" href={`/pollies/${e.pollie_slug}`}>{e.pollie_name}</a>
+    <a class="event-pollie" href={`/pollies/${e.pollie_slug}/`}>{e.pollie_name}</a>
     <span class="event-gig">{e.role} @ {e.organisation}</span>
     <span class={`event-action action-${e.action}`}>{e.action}</span>
     <span class="event-by">{e.by}</span>
