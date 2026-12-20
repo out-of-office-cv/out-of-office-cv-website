@@ -122,7 +122,13 @@
 
 <div class="chart-scroll">
   <div class="chart-min">
-    <div id="comparison-chart" class="chart" bind:this={chartDiv} aria-hidden="true"></div>
+    <div
+      id="comparison-chart"
+      class="chart"
+      bind:this={chartDiv}
+      style:--rows={categoryOrder.length}
+      aria-hidden="true"
+    ></div>
   </div>
 </div>
 
@@ -176,8 +182,17 @@
     min-width: 22rem;
   }
 
+  /* The height Vega will draw at (one band per category, plus axes), reserved
+     so the page does not jump when the chart arrives. The band heights match
+     the spec's `height.step`. */
   .chart {
     width: 100%;
-    min-height: 22rem;
+    min-height: calc(var(--rows) * 22px + 3rem);
+  }
+
+  @media (width <= 36rem) {
+    .chart {
+      min-height: calc(var(--rows) * 32px + 4rem);
+    }
   }
 </style>

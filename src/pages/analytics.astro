@@ -70,8 +70,8 @@ function fmtPct(p: number): string {
     </p>
   </section>
 
-  <section class="chart-section" aria-labelledby="distribution-heading">
-    <h2 id="distribution-heading">Distribution by category</h2>
+  <section class="chart-section">
+    <h2>Distribution by category</h2>
     <figure>
       <CategoryDistributionChart data={data.categoryTotals} client:load />
       <figcaption>
@@ -79,8 +79,8 @@ function fmtPct(p: number): string {
       </figcaption>
     </figure>
     <details class="data-table">
-      <summary>Data table</summary>
-      <div class="table-scroll">
+      <summary>Data table: gigs by category</summary>
+      <div class="table-scroll" role="region" tabindex="0" aria-label="Gig counts by category">
         <table>
           <caption class="visually-hidden">
             Gig counts by category
@@ -102,8 +102,8 @@ function fmtPct(p: number): string {
     </details>
   </section>
 
-  <section class="chart-section" aria-labelledby="comparison-heading">
-    <h2 id="comparison-heading">Comparison: party and decade</h2>
+  <section class="chart-section">
+    <h2>Comparison: party and decade</h2>
     <figure>
       <CategoryComparisonChart
         byParty={data.byParty}
@@ -118,9 +118,9 @@ function fmtPct(p: number): string {
       </figcaption>
     </figure>
     <details class="data-table">
-      <summary>Data table</summary>
+      <summary>Data table: share by party and by decade</summary>
       <h3>By party</h3>
-      <div class="table-scroll">
+      <div class="table-scroll" role="region" tabindex="0" aria-label="Share by party group">
         <table>
           <caption class="visually-hidden">
             Share by party group
@@ -145,7 +145,7 @@ function fmtPct(p: number): string {
         </table>
       </div>
       <h3>By decade</h3>
-      <div class="table-scroll">
+      <div class="table-scroll" role="region" tabindex="0" aria-label="Share by decade">
         <table>
           <caption class="visually-hidden">
             Share by decade
