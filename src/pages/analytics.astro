@@ -1,12 +1,12 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import CategoryDistributionChart from "../components/CategoryDistributionChart.svelte";
-import CategoryComparisonChart from "../components/CategoryComparisonChart.svelte";
+import Chart from "../components/Chart.astro";
 import { getCollection } from "astro:content";
 import { groupParty, type PartyGroup } from "../utils/pollie";
 import { getDecade, isDecade1980sOrLater } from "../utils/decade";
 import { parseDate } from "../utils/date";
 import { computeAnalytics, type AnalyticsRow, type ColumnCell } from "../utils/analytics";
+import { comparisonSpec, distributionSpec } from "../utils/charts";
 import type { GigCategory } from "../types";
 
 const pollies = await getCollection("pollies");
@@ -73,7 +73,7 @@ function fmtPct(p: number): string {
   <section class="chart-section">
     <h2>Distribution by category</h2>
     <figure>
-      <CategoryDistributionChart data={data.categoryTotals} client:load />
+      <Chart spec={(layout) => distributionSpec(data.categoryTotals, layout)} />
       <figcaption>
         {`${totalGigs.toLocaleString()} post-parliament gigs across ${data.categoryTotals.length} categories${topCategory ? `; ${topCategory.category} leads with ${topCategory.count}` : ""}.`}
       </figcaption>
@@ -104,18 +104,17 @@ function fmtPct(p: number): string {
 
   <section class="chart-section">
     <h2>Comparison: party and decade</h2>
+    <p class="chart-note">
+      Each cell shows what share of a column's gigs fall in each category. Darker cells mean a
+      larger share; empty cells mean zero gigs in that group.
+    </p>
     <figure>
-      <CategoryComparisonChart
-        byParty={data.byParty}
-        byDecade={data.byDecade}
-        categoryOrder={categoryOrder}
-        client:load
-      />
-      <figcaption>
-        Each cell shows what share of a column's gigs fall in each category. Brighter cells mean a
-        larger share; empty cells mean zero gigs in that group. Toggle between party and decade to
-        compare.
-      </figcaption>
+      <figcaption class="chart-title">By party</figcaption>
+      <Chart spec={(layout) => comparisonSpec(data.byParty, categoryOrder, "Party", layout)} />
+    </figure>
+    <figure>
+      <figcaption class="chart-title">By decade</figcaption>
+      <Chart spec={(layout) => comparisonSpec(data.byDecade, categoryOrder, "Decade", layout)} />
     </figure>
     <details class="data-table">
       <summary>Data table: share by party and by decade</summary>
@@ -194,6 +193,20 @@ function fmtPct(p: number): string {
 
   figure {
     margin: 0 0 var(--space-md);
+  }
+
+  .chart-note {
+    font-family: var(--font-serif-stack);
+    color: var(--color-ink-2);
+    max-width: var(--measure-reading);
+  }
+
+  .chart-title {
+    margin: var(--space-lg) 0 var(--space-sm);
+    font-family: var(--font-sans-stack);
+    font-style: normal;
+    font-weight: 600;
+    color: var(--color-ink);
   }
 
   figcaption {

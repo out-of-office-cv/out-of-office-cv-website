@@ -1,0 +1,53 @@
+---
+import type { TopLevelSpec } from "vega-lite";
+import { CHART_LAYOUTS, renderSvg, type ChartLayout } from "../utils/charts";
+
+interface Props {
+  spec: (layout: ChartLayout) => TopLevelSpec;
+}
+
+const { spec } = Astro.props;
+const [wide, narrow] = await Promise.all([
+  renderSvg(spec(CHART_LAYOUTS.wide)),
+  renderSvg(spec(CHART_LAYOUTS.narrow)),
+]);
+---
+
+<div class="chart" aria-hidden="true">
+  <div class="chart-wide" set:html={wide} />
+  <div class="chart-narrow" set:html={narrow} />
+</div>
+
+<!-- Global, because the drawings are inserted as HTML and scoped rules would miss them. -->
+<style is:global>
+  .chart {
+    container-type: inline-size;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+
+    svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  .chart-wide {
+    display: none;
+  }
+
+  .chart-narrow {
+    min-width: 18rem;
+    max-width: 26rem;
+  }
+
+  @container (width >= 46rem) {
+    .chart-wide {
+      display: block;
+    }
+
+    .chart-narrow {
+      display: none;
+    }
+  }
+</style>

@@ -22,7 +22,6 @@
   "dependencies": {
     "@plausible-analytics/tracker": "^0.4.7",
     "vega": "^6.4.3",
-    "vega-embed": "^7.5.0",
     "vega-lite": "^6.5.0",
     "zod": "^4.6.7"
   },
