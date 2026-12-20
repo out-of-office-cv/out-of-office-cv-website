@@ -56,9 +56,9 @@
           (log in if prompted).
         </li>
         <li>
-          The form should be pre-filled. If not, add a note like "Out of Office CV" and tick <code
-            >public_repo</code
-          > under scopes (the minimum permission needed).
+          The form should be pre-filled. If not, add a note like "Out of Office CV" and tick <code>
+            public_repo
+          </code> under scopes (the minimum permission needed).
         </li>
         <li>Scroll down and click <strong>Generate token</strong>.</li>
         <li>

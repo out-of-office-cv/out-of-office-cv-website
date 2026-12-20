@@ -64,14 +64,12 @@ function getHostname(url: string): string {
             {gig.sources.length === 1 ? "Source" : "Sources"}
           </span>
           <span class="sources-list">
-            {gig.sources.map((source, i) => (
-              <>
-                <a href={source} target="_blank" rel="noopener" class="source-link">
-                  {getHostname(source)}
-                </a>
-                {i < gig.sources.length - 1 && <span class="source-sep">·</span>}
-              </>
-            ))}
+            {gig.sources.map((source, i) => <>
+              <a href={source} target="_blank" rel="noopener" class="source-link">
+                {getHostname(source)}
+              </a>
+              {i < gig.sources.length - 1 && <span class="source-sep">·</span>}
+            </>)}
           </span>
         </div>
       </li>)}

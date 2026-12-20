@@ -169,9 +169,9 @@
     }}
   >
     <div class="form-group">
-      <label for="pollie-search" class="field-label"
-        >Politician <span class="required" aria-hidden="true">·</span></label
-      >
+      <label for="pollie-search" class="field-label">
+        Politician <span class="required" aria-hidden="true">·</span>
+      </label>
       <div class="autocomplete-wrapper">
         <!-- svelte-ignore a11y_role_supports_aria_props -->
         <input
@@ -226,9 +226,9 @@
 
     <div class="form-grid-two">
       <div class="form-group">
-        <label for="role" class="field-label"
-          >Role <span class="required" aria-hidden="true">·</span></label
-        >
+        <label for="role" class="field-label">
+          Role <span class="required" aria-hidden="true">·</span>
+        </label>
         <input
           id="role"
           bind:value={role}
@@ -241,9 +241,9 @@
         {/if}
       </div>
       <div class="form-group">
-        <label for="organisation" class="field-label"
-          >Organisation <span class="required" aria-hidden="true">·</span></label
-        >
+        <label for="organisation" class="field-label">
+          Organisation <span class="required" aria-hidden="true">·</span>
+        </label>
         <input
           id="organisation"
           bind:value={organisation}
@@ -258,9 +258,9 @@
     </div>
 
     <div class="form-group">
-      <label for="category" class="field-label"
-        >Category <span class="required" aria-hidden="true">·</span></label
-      >
+      <label for="category" class="field-label">
+        Category <span class="required" aria-hidden="true">·</span>
+      </label>
       <select id="category" bind:value={category} required>
         <option value="">Select a category…</option>
         {#each GIG_CATEGORIES as cat}
@@ -308,8 +308,9 @@
     </div>
 
     <div class="form-group">
-      <span class="field-label">Source URLs <span class="required" aria-hidden="true">·</span></span
-      >
+      <span class="field-label">
+        Source URLs <span class="required" aria-hidden="true">·</span>
+      </span>
       <div class="sources-list">
         {#each sources as _, index}
           <div class="source-row">

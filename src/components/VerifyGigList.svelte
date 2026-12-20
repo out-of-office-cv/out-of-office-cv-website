@@ -195,9 +195,9 @@
 
 <div class="verify-section">
   <p class="verify-intro">
-    Select gigs you've confirmed are accurate, then open a pull request to mark them as verified by <strong
-      >{verifierId}</strong
-    >. Expand a gig to edit its details before verifying.
+    Select gigs you've confirmed are accurate, then open a pull request to mark them as verified by <strong>
+      {verifierId}
+    </strong>. Expand a gig to edit its details before verifying.
   </p>
 
   <div class="verify-controls">
@@ -284,8 +284,10 @@
                           type="button"
                           class="btn-revert"
                           title="Revert"
-                          onclick={() => revertField(gig.index, "role")}>↩ revert</button
+                          onclick={() => revertField(gig.index, "role")}
                         >
+                          ↩ revert
+                        </button>
                       {/if}
                     </div>
                     <input
@@ -310,8 +312,10 @@
                           type="button"
                           class="btn-revert"
                           title="Revert"
-                          onclick={() => revertField(gig.index, "organisation")}>↩ revert</button
+                          onclick={() => revertField(gig.index, "organisation")}
                         >
+                          ↩ revert
+                        </button>
                       {/if}
                     </div>
                     <input
@@ -343,8 +347,10 @@
                         type="button"
                         class="btn-revert"
                         title="Revert"
-                        onclick={() => revertField(gig.index, "category")}>↩ revert</button
+                        onclick={() => revertField(gig.index, "category")}
                       >
+                        ↩ revert
+                      </button>
                     {/if}
                   </div>
                   <select
@@ -373,8 +379,10 @@
                           type="button"
                           class="btn-revert"
                           title="Revert"
-                          onclick={() => revertField(gig.index, "start_date")}>↩ revert</button
+                          onclick={() => revertField(gig.index, "start_date")}
                         >
+                          ↩ revert
+                        </button>
                       {/if}
                     </div>
                     <input
@@ -411,8 +419,10 @@
                           type="button"
                           class="btn-revert"
                           title="Revert"
-                          onclick={() => revertField(gig.index, "end_date")}>↩ revert</button
+                          onclick={() => revertField(gig.index, "end_date")}
                         >
+                          ↩ revert
+                        </button>
                       {/if}
                     </div>
                     <input
@@ -451,8 +461,10 @@
                         type="button"
                         class="btn-revert"
                         title="Revert"
-                        onclick={() => revertField(gig.index, "sources")}>↩ revert</button
+                        onclick={() => revertField(gig.index, "sources")}
                       >
+                        ↩ revert
+                      </button>
                     {/if}
                   </div>
                   <div class="sources-list">
@@ -486,9 +498,9 @@
                     + Add source
                   </button>
                   {#if isFieldModified(gig.index, "sources")}
-                    <span class="was-text"
-                      >was: {gig.sources.map((s) => getHostname(s)).join(", ")}</span
-                    >
+                    <span class="was-text">
+                      was: {gig.sources.map((s) => getHostname(s)).join(", ")}
+                    </span>
                   {/if}
                 </div>
               </div>

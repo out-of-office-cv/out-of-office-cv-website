@@ -45,7 +45,15 @@ function partyColourClass(party: string): string {
             class="entry-portrait"
             loading="lazy"
             decoding="async"
-            onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'entry-portrait entry-portrait-placeholder',ariaHidden:'true',textContent:this.dataset.initials||''}))"
+            onerror="
+              this.replaceWith(
+                Object.assign(document.createElement('span'), {
+                  className: 'entry-portrait entry-portrait-placeholder',
+                  ariaHidden: 'true',
+                  textContent: this.dataset.initials || '',
+                }),
+              )
+            "
             data-initials={pollie.name
               .split(/\s+/)
               .slice(0, 2)
