@@ -54647,8 +54647,17 @@
     "role": "Chair",
     "organisation": "Commonwealth Consultative Committee on Firearms",
     "category": "Government, Public Administration & Civil Service",
-    "sources": ["https://littledarwin.blogspot.com/2024/08/pete-steedmans-last-ride-latest.html"],
-    "pollie_slug": "alan-steedman"
+    "sources": [
+      "https://littledarwin.blogspot.com/2024/08/pete-steedmans-last-ride-latest.html",
+      "https://www.aph.gov.au/~/media/Committees/legcon_ctte/estimates/add_1617/AGD/QoNs/AE17-125.pdf"
+    ],
+    "pollie_slug": "alan-steedman",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Attorney-General's Department answer to Senate Legal and Constitutional Affairs estimates question AE17/125 (hearing of 28 February 2017) says: 'The Government abolished the Commonwealth Firearms Advisory Council on 8 November 2013. Members of that Council were: Chair – Mr Pete Steedman'. 'Commonwealth Firearms Advisory Council' is the official name of the body this record calls the Commonwealth Consultative Committee on Firearms. The blog says that body 'survived until Tony Abbott became Prime Minister', which matches the abolition date. The distinctive name and the blog's account of his firearms work identify him as the former Member for Casey. The council was formed under Home Affairs Minister Brendan O'Connor (c. 2009–10), well after he left parliament in 1984. No start date was found, so none is set. The aph.gov.au PDF blocks automated fetches; it was read from an archived copy."
+    },
+    "end_date": "2013-11-08"
   },
   {
     "role": "Adviser",
@@ -59423,10 +59432,16 @@
     "category": "Politics, Campaigning & Party Operations",
     "sources": [
       "https://www.canberratimes.com.au/story/9397689/canberra-liberals-elect-howard-era-insider-as-branch-president/",
-      "https://citynews.com.au/2026/former-howard-adviser-to-lead-canberra-liberal-executive/"
+      "https://citynews.com.au/2026/former-howard-adviser-to-lead-canberra-liberal-executive/",
+      "https://region.com.au/party-veteran-says-he-can-rev-up-complacent-canberra-liberals-after-morris-bows-out-of-presidency/1017327/"
     ],
     "pollie_slug": "gary-humphries",
-    "start_date": "2026-11"
+    "start_date": "2026-11",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "CityNews (26 November 2026), 'Former Howard adviser to lead Canberra Liberal executive': 'Former ACT chief minister Gary Humphries is taking on the role of policy committee chair in Canberra Liberals new executive.' The words 'former ACT chief minister' identify him. Region Canberra's pre-AGM report says he had nominated for Policy Committee Chair against Joshua Osborne-Goldsbrough, with the AGM held on 24 November. The Canberra Times source returned HTTP 403 and could not be checked, so it is kept."
+    }
   },
   {
     "role": "President",
@@ -59437,11 +59452,17 @@
       "https://history.cass.anu.edu.au/events/historian-mirror-writing-first-person-history-and-other-issues-contemporary",
       "https://web.archive.org/web/20210226011726/http://www.aial.org.au/about/national-executive",
       "https://web.archive.org/web/20190228091232id_/http://www.aial.org.au/_literature_195525/National_Executive_2018-19",
-      "https://web.archive.org/web/20210226012755id_/http://www.aial.org.au/_literature_208960/President's_annual_report_2020"
+      "https://web.archive.org/web/20210226012755id_/http://www.aial.org.au/_literature_208960/President's_annual_report_2020",
+      "https://web.archive.org/web/20220124025103/https://aial.org.au/about/national-executive/"
     ],
     "pollie_slug": "gary-humphries",
     "start_date": "2018-11",
-    "end_date": "2020-11"
+    "end_date": "2020-11",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The AIAL '2018-19 National Executive Committee' document, dated 14 November 2018, lists 'Gary Humphries, President, Deputy President, Administrative Appeals Tribunal'. The AIAL President's report to the AGM on 11 November 2020 says 'The 2019-20 national executive committee comprised Gary Humphries as president' and is signed 'Gary Humphries AO, President, 11 November 2020'. The next executive list on aial.org.au (labelled December 2020) shows Geoffrey McCarthy as President and Humphries as an Officer, which supports the 2020-11 end date. The NLA Canberra Day Oration bio and the ANU bio both say he was 'at various times President of the Australian Institute of Administrative Law'. Dates checked against the AIAL documents."
+    }
   },
   {
     "role": "Vice President",
@@ -59453,17 +59474,28 @@
     ],
     "pollie_slug": "gary-humphries",
     "start_date": "2017",
-    "end_date": "2018-11"
+    "end_date": "2018-11",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The AIAL 'National Executive 2017-18' PDF lists 'Vice President, Gary Humphries, Deputy President, Administrative Appeals Tribunal'. The AAT 2017-18 annual report (appendix 6) lists Deputy President Gary Humphries under 'Australian Institute of Administrative Law – National Executive'. The 2018-19 executive dated 14 November 2018 shows him as President, which is consistent with the 2018-11 end date. The AAT post (2015 to 2021) identifies him as the former senator, and the NLA bio confirms that identity."
+    }
   },
   {
     "role": "Treasurer",
     "organisation": "Australian Institute of Administrative Law",
     "category": "Legal & Judicial",
     "sources": [
-      "https://web.archive.org/web/20221130230546/https://aial.org.au/about/national-executive/"
+      "https://web.archive.org/web/20221130230546/https://aial.org.au/about/national-executive/",
+      "https://web.archive.org/web/20220807151828/https://aial.org.au/about/national-executive/"
     ],
     "pollie_slug": "gary-humphries",
-    "start_date": "2021"
+    "start_date": "2021",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Archived aial.org.au national executive pages from August and November 2022 list 'Gary Humphries AO, Treasurer'. The same page archived in January 2022 (list labelled December 2020) shows Paul Pfitzner as Treasurer and Humphries as an Officer. He therefore became Treasurer some time between the November 2020 AGM and August 2022, most likely at the November 2021 AGM. The updated list carries the label 'January 2021', which looks stale, so the 2021 start is plausible but not confirmed and has been left unchanged. The current executive page (aial.org.au) timed out, so no end date could be confirmed. The NLA and ANU bios link him to AIAL, which settles identity."
+    }
   },
   {
     "role": "Acting Member",
@@ -59474,14 +59506,24 @@
       "https://www.ipea.gov.au/sites/default/files/2022-09/ipea_annual_report_2017-18-web.pdf"
     ],
     "pollie_slug": "nick-minchin",
-    "start_date": "2017-11"
+    "start_date": "2017-11",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Both cited sources are live and confirm the role. Finance Minister Cormann's media release of 30 November 2017 (it returns 403 to some automated fetchers but serves the page normally) says 'The Hon. Nick Minchin has been temporarily appointed to the Independent Parliamentary Expenses Authority following a six month leave of absence by The Hon. Gary Gray' and names him as Senator for South Australia 1993-2011. The IPEA 2017-18 annual report says 'During 2017–18, the Minister for Finance appointed the Hon Nick Minchin as an acting Member, while the Hon Gary Gray AO was on leave'. Its member profile lists him as 'Acting Member' and records his Senate service and his term as Consul-General in New York (2014-2017). A search snippet of the Department of Finance appointments list (February 2018) gives the acting term as 27/11/2017 to 26/05/2018. That PDF could not be fetched to confirm it, so no end date has been added. The start date of 2017-11 is consistent with all sources."
+    }
   },
   {
     "role": "Vice-President",
     "organisation": "Samuel Griffith Society",
     "category": "Legal & Judicial",
     "sources": ["https://www.qic.com/About-QIC/Who-we-are/Board-Members"],
-    "pollie_slug": "nick-minchin"
+    "pollie_slug": "nick-minchin",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The cited QIC board page is the board of the Queensland Government's investment corporation, an authoritative source. It lists 'The Hon. Nick Minchin AO', a non-executive director appointed 18 September 2025, says he 'served in the Australian Senate for nearly two decades', and names 'Vice-President, The Samuel Griffith Society' among his current appointments. This establishes both his identity and the role. The Society's own about page (samuelgriffith.org/about) lists no office-holders, so it neither confirms nor contradicts the role. A web search found no other source. The role is current and no start date is known."
+    }
   },
   {
     "role": "Board Member",
@@ -59495,7 +59537,12 @@
     ],
     "pollie_slug": "kay-patterson",
     "start_date": "2014-04-29",
-    "end_date": "2016-05-08"
+    "end_date": "2016-05-08",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Foundation's own board profile page (archived March 2015) lists 'Kay Patterson' among 'Our board members'. Its bio names her as the former Senator and Cabinet minister who was responsible for the Federal Government's response to gambling. The board tenure tables in the VRGF annual reports give the exact dates. The 2014-15 report says 'The Hon. Dr Kay Paterson — Current (since 29 April 2014)' (with a misspelt surname), and the 2015-16 report says '29 April 2014 – 8 May 2016' and 'Kay resigned from the Victorian Responsible Gambling Foundation Board, effective 8 May 2016.' The recorded dates match."
+    }
   },
   {
     "role": "Chair",
@@ -59507,7 +59554,12 @@
     ],
     "pollie_slug": "kay-patterson",
     "start_date": "2011",
-    "end_date": "2013"
+    "end_date": "2013",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The National Mental Health Commission Annual Report 2014-15 (commissioner bio) says 'Dr Patterson Chaired (2011-2013) the Victorian Ministerial Advisory Council on Homelessness.' The archived VRGF board profile gives the same: 'She Chaired the Victorian Ministerial Council on Homelessness 2011-2013.' Both sources identify her as the former Senator and federal minister. Dates match."
+    }
   },
   {
     "role": "Member",
@@ -59519,7 +59571,12 @@
       "https://auspost.com.au/content/dam/auspost/documents/publications/2026-annual-report.pdf"
     ],
     "pollie_slug": "kay-patterson",
-    "end_date": "2026"
+    "end_date": "2026",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Australia Post 2020 Annual Report, in its 'Our Stakeholder Council' section, lists 'Dr Kay Patterson AO – Age Discrimination Commissioner, Australian Human Rights Commission' as a member of the Australia Post Stakeholder Council. The 2026 Annual Report lists 'The Hon Dr Kay Patterson AO, Former Age Discrimination Commissioner' as a member of the Stakeholder Council at 30 June 2026. EveryAGE Counts calls the body the 'Australian Post Office Advisory Council'. The start date is still not established: she is listed at 30 June 2020, but no earlier report was checked."
+    }
   },
   {
     "role": "Member",
@@ -59532,7 +59589,12 @@
     ],
     "pollie_slug": "kay-patterson",
     "start_date": "2021-12",
-    "end_date": "2023"
+    "end_date": "2023",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ministerial media release from Greg Hunt dated 24 December 2021 announces the 14 members of the new Council of Elders. The members it names include 'Age Discrimination Commissioner Kay Patterson AO', and it says all members were 'appointed for two-year terms'. The Department of Health Aged Care Engagement Hub profile (17 August 2023) describes her as 'The Hon Dr Kay Patterson AO, member of the Council of Elders'. EveryAGE Counts says she 'served for two years on the first iteration of the Council of Elders'. The 2021-12 to 2023 dates are consistent with these sources."
+    }
   },
   {
     "role": "Deputy Chair",
@@ -59544,7 +59606,12 @@
     ],
     "pollie_slug": "kay-patterson",
     "start_date": "2009",
-    "end_date": "2018"
+    "end_date": "2018",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Monash University's May 2019 graduation speaker profile (archived) says 'she was deputy chair of the Australian Regenerative Medicine Institute's advisory board at Monash from 2008 to 2018'. The ARMI profile confirms her board service but not the deputy chair title: 'Dr Patterson served on the ARMI Board from to 2009–2019'. The two sources give slightly different years (2008-2018 and 2009-2019), so the recorded 2009-2018 range has been left unchanged."
+    }
   },
   {
     "role": "Ambassador",
@@ -59556,7 +59623,12 @@
       "https://www.armi.org.au/wp-content/uploads/2023/06/ARMI-2021_Annual-Report_FINAL.pdf"
     ],
     "pollie_slug": "kay-patterson",
-    "start_date": "2021"
+    "start_date": "2021",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ARMI 2021 Annual Report says 'in 2021, we formally recognised four emeritus Board members as ARMI Ambassadors – Hon. John Brumby AO, Dr Janine Kirk AO, Dr Kay Patterson AO and Dr Zita Unger.' The ARMI profile page says she 'became an Ambassador in 2021'. The ARMI Ambassador Program page lists her bio as 'a Senator for Victoria for 21 years'."
+    }
   },
   {
     "role": "Honorary Professorial Fellow, Faculty of Medicine, Nursing and Health Sciences",
@@ -59567,7 +59639,12 @@
       "https://web.archive.org/web/20230216025019/https://www.monash.edu/alumni/alumni-events/graduation/speaker-profiles/may-2019/the-honourable-dr-kay-patterson-ao"
     ],
     "pollie_slug": "kay-patterson",
-    "start_date": "2016"
+    "start_date": "2016",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Monash University's May 2019 graduation speaker profile (archived) describes 'The Hon Dr Kay Patterson AO' as 'an honorary professorial fellow in Monash's Faculty of Medicine, Nursing and Health Sciences'. The ARMI profile gives the start date: she has been a Professorial Fellow in the Monash Faculty of Medicine from 2016. This is consistent with the NMHC 2014-15 report, which says her earlier Vice-Chancellor's Professorial Fellowship was held in an honorary capacity until 2015."
+    }
   },
   {
     "role": "Strategic Council Member",
@@ -59576,7 +59653,12 @@
     "sources": [
       "https://reneweconomy.com.au/new-think-tank-backed-by-ex-lnp-ministers-calls-for-post-covid-focus-on-renewables-climate-86987/"
     ],
-    "pollie_slug": "robert-hill"
+    "pollie_slug": "robert-hill",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The cited RenewEconomy article on the launch of the Blueprint Institute says its 'strategic council' includes Robert Hill, alongside Christopher Pyne and Bruce Baird. It identifies him as the minister who 'negotiated the notorious \"Australia clause\" when environment minister at the Kyoto climate summit', which rules out a namesake. The think tank was launched after he left parliament (the article focuses on post-COVID policy). Blueprint Institute's own about page names no individuals, and its people page returned 404. LittleSis repeats the same council membership."
+    }
   },
   {
     "role": "Member, High Level Group on Governance of the Commonwealth Secretariat",
@@ -59585,7 +59667,13 @@
     "sources": [
       "https://thecommonwealth.org/news/high-level-group-governance-commonwealth-secretariat"
     ],
-    "pollie_slug": "robert-hill"
+    "pollie_slug": "robert-hill",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The cited Commonwealth Secretariat news release, dated 13 February 2018, reports the first meeting of the High Level Group on Governance of the Commonwealth Secretariat at Marlborough House. Its member list includes 'Robert Hill: Former Australian defence minister', with Anote Tong as chair. That description establishes identity and the role, and the date is well after he left parliament in 2006. The start date is set to 2018-02 from this release."
+    },
+    "start_date": "2018-02"
   },
   {
     "role": "Deputy Chief Executive",
@@ -59595,11 +59683,17 @@
       "https://www.annualreports.com/HostedData/AnnualReportArchive/c/ASX_CGL_2007.pdf",
       "https://www.annualreports.com/HostedData/AnnualReportArchive/c/ASX_CGL_2002.pdf",
       "https://nla.gov.au/nla.obj-1469856718/view",
-      "https://www.wa.gov.au/government/media-statements/Court%20Coalition%20Government/Council-set-up-to-promote-trade-with-Asia-19930702"
+      "https://www.wa.gov.au/government/media-statements/Court%20Coalition%20Government/Council-set-up-to-promote-trade-with-Asia-19930702",
+      "https://scoop.co.nz/stories/AU9908/S00060.htm"
     ],
     "pollie_slug": "ross-mclean",
     "start_date": "1992",
-    "end_date": "2007-06-29"
+    "end_date": "2007-06-29",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Senator Alston's August 1999 media release on ABC Board appointments (republished by Scoop) ties the role to the former MP: 'Mr McLean is the Deputy Chief Executive of the Chamber of Commerce and Industry of Western Australia ... He had a distinguished parliamentary career ... as the Member for Perth from 1975 to 1983'. The Coventry Group 2007 annual report bio of Ross Malcolm McLean AM says he 'was Deputy Chief Executive of the Chamber of Commerce and Industry of Western Australia for 15 years until his retirement on 29 June 2007', which fits the 1992 start. The 1993 WA Government media statement also lists him as Deputy Chief Executive Officer, WA Chamber of Commerce and Industry. The NLA links are Trove catalogue records for ABC annual reports with no OCR text, so they don't substantiate the role on their own."
+    }
   },
   {
     "role": "Non-Executive Director",
@@ -59609,11 +59703,17 @@
       "https://www.annualreports.com/HostedData/AnnualReportArchive/c/ASX_CGL_2007.pdf",
       "https://www.annualreports.com/HostedData/AnnualReportArchive/c/ASX_CGL_2009.pdf",
       "https://www.annualreports.com/HostedData/AnnualReportArchive/c/ASX_CGL_2002.pdf",
-      "https://nla.gov.au/nla.obj-1469856718/view"
+      "https://nla.gov.au/nla.obj-1469856718/view",
+      "https://scoop.co.nz/stories/AU9908/S00060.htm"
     ],
     "pollie_slug": "ross-mclean",
     "start_date": "1995",
-    "end_date": "2007-11-05"
+    "end_date": "2007-11-05",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "In the Coventry Group annual reports, the director bios of Ross Malcolm McLean state 'Mr McLean was appointed a director in 1995' and list him as a non-executive director and chairman of the remuneration committee. He is the former MP: the 2002 and 2003 reports give his ABC Board directorship, and the 2005 to 2007 reports give his West Australian Cricket Association board seat, both matching the Member for Perth (the 1999 ministerial release and Wikipedia). The 2007 report says he 'retires at the 2007 AGM after serving on the Board for 12 years'. The 2009 report's remuneration table marks 'RM McLean' as 'Resigned 5 November 2007'."
+    }
   },
   {
     "role": "Director",
@@ -59625,7 +59725,12 @@
       "https://www.annualreports.com/HostedData/AnnualReportArchive/c/ASX_CGL_2005.pdf",
       "https://www.annualreports.com/HostedData/AnnualReportArchive/c/ASX_CGL_2006.pdf"
     ],
-    "pollie_slug": "ross-mclean"
+    "pollie_slug": "ross-mclean",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Coventry Group annual report bios of Ross Malcolm McLean say he 'is also a director of ... Westscheme Pty Ltd'. That wording appears in 2004 (alongside his ABC directorship), 2005 and 2006, and again in 2007. Identity as the former Member for Perth rests on his ABC directorship and full name, confirmed by Senator Alston's 1999 ABC Board appointment release. None of these sources gives start or end dates."
+    }
   },
   {
     "role": "Director",
@@ -59637,7 +59742,12 @@
       "https://www.annualreports.com/HostedData/AnnualReportArchive/c/ASX_CGL_2005.pdf",
       "https://www.annualreports.com/HostedData/AnnualReportArchive/c/ASX_CGL_2006.pdf"
     ],
-    "pollie_slug": "ross-mclean"
+    "pollie_slug": "ross-mclean",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Coventry Group annual report bios of Ross Malcolm McLean from 2003 to 2006 say he is 'also a director of the Australian Broadcasting Corporation and CCI Training Services Pty Ltd' (2003) and 'a director of Westscheme Pty Ltd, CCI Training Services Pty Ltd' (2005, 2006). CCI Training Services no longer appears in the 2007 bio. Identity as the former MP is confirmed through the ABC directorship and the 1999 ministerial release."
+    }
   },
   {
     "role": "Chair",
@@ -59646,9 +59756,15 @@
     "sources": [
       "https://www.annualreports.com/HostedData/AnnualReportArchive/c/ASX_CGL_2003.pdf",
       "https://www.annualreports.com/HostedData/AnnualReportArchive/c/ASX_CGL_2007.pdf",
-      "https://nla.gov.au/nla.obj-2221815740/view"
+      "https://nla.gov.au/nla.obj-2221815740/view",
+      "https://scoop.co.nz/stories/AU9908/S00060.htm"
     ],
-    "pollie_slug": "ross-mclean"
+    "pollie_slug": "ross-mclean",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Senator Alston's August 1999 media release (republished by Scoop) describes Mr McLean, 'Member for Perth from 1975 to 1983', as 'Chairman of the WA Government's Trade Advisory Council'. The Coventry Group 2003 and 2007 annual reports list 'Chairman of the WA Government's Trade Advisory Council' as past experience. The NLA link is a Trove catalogue record for an ABC annual report with no OCR text."
+    }
   },
   {
     "role": "Member of the Board of Management",
@@ -59658,17 +59774,28 @@
       "https://www.annualreports.com/HostedData/AnnualReportArchive/c/ASX_CGL_2002.pdf",
       "https://nla.gov.au/nla.obj-1469856718/view"
     ],
-    "pollie_slug": "ross-mclean"
+    "pollie_slug": "ross-mclean",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Coventry Group 2002 annual report bio of Ross Malcolm McLean (then also an ABC director, which identifies him as the former Member for Perth) says he is 'a member of the Board of Management of the WA Municipal Workcare & Municipal Liability Self Insurance Schemes'. The NLA link is a Trove catalogue record for an ABC annual report with no OCR text. No dates are given."
+    }
   },
   {
     "role": "Member",
     "organisation": "Asia Business Council",
     "category": "Government, Public Administration & Civil Service",
     "sources": [
-      "https://www.wa.gov.au/government/media-statements/Court%20Coalition%20Government/Council-set-up-to-promote-trade-with-Asia-19930702"
+      "https://www.wa.gov.au/government/media-statements/Court%20Coalition%20Government/Council-set-up-to-promote-trade-with-Asia-19930702",
+      "https://scoop.co.nz/stories/AU9908/S00060.htm"
     ],
     "pollie_slug": "ross-mclean",
-    "start_date": "1993"
+    "start_date": "1993",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The 2 July 1993 WA Government media statement 'Council set up to promote trade with Asia' names 'Mr Ross McLean, Deputy Chief Executive Officer, WA Chamber of Commerce and Industry' as a member of the new Asia Business Council. Senator Alston's 1999 ministerial release confirms that the CCIWA Deputy Chief Executive Ross McLean is the former Member for Perth (1975 to 1983)."
+    }
   },
   {
     "role": "Board Member",
@@ -59677,10 +59804,16 @@
     "sources": [
       "https://ministryofsport.com/foxtel-reveals-new-board-after-news-corp-sale-to-dazn/",
       "https://www.mediaweek.com.au/conroy-and-oconnell-join-foxtel-board-as-dazn-signals-next-chapter",
-      "https://www.soccerscene.com.au/apl-chair-stephen-conroy-joins-foxtel-board-as-media-and-sport-worlds-converge/"
+      "https://www.soccerscene.com.au/apl-chair-stephen-conroy-joins-foxtel-board-as-media-and-sport-worlds-converge/",
+      "https://www.bandt.com.au/former-comms-minister-stephen-conroy-amaysims-peter-oconnell-join-foxtel-board/"
     ],
     "pollie_slug": "stephen-conroy",
-    "start_date": "2025"
+    "start_date": "2025-11",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "All three cited sources confirm the role. Mediaweek (3 Nov 2025) reports 'former Communications Minister Stephen Conroy and Amaysim founder Peter O'Connell joining the board' of Foxtel after DAZN's acquisition, and notes that Conroy chairs TG Public Affairs and the Australian Professional Leagues, which places him as the former senator. Ministry of Sport (5 Nov 2025) says 'Stephen Conroy, and Amaysim co-founder Peter O'Connell, have been appointed to the Foxtel board'. Soccerscene (4 Nov 2025) says the APL chair 'has joined the Foxtel Group board'. B&T (3 Nov 2025) also reports it, citing the AFR for the wider board line-up. These are trade outlets, but four of them agree. Start date narrowed from 2025 to 2025-11 from the publication dates."
+    }
   },
   {
     "role": "Advisory Board Member",
@@ -59692,7 +59825,12 @@
       "https://asiapacificdefencereporter.com/qinetiq-names-australia-sector-advisory-board/"
     ],
     "pollie_slug": "stephen-conroy",
-    "start_date": "2024-09"
+    "start_date": "2024-09",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "QinetiQ's own announcement (qinetiq.com, 10 Sep 2024) names 'The Hon. Stephen Conroy' among the inaugural members of the Australia Sector Advisory Board and describes him as 'a former Labor Party Senator with a 20-year career (1996-2016)'. That establishes both his identity and the role. Australian Defence Magazine (10 Sep 2024) and Asia Pacific Defence Reporter (11 Sep 2024) say the same. The start date of 2024-09 matches."
+    }
   },
   {
     "role": "Chair",
@@ -59707,10 +59845,16 @@
     "category": "Government, Public Administration & Civil Service",
     "sources": [
       "https://michellelandry.com.au/advisory-group-on-northern-australia-announced/",
-      "https://economicplan.gov.au/sites/default/files/2021-05/171663_advisory_group_on_the_northern_australia_agenda.pdf"
+      "https://economicplan.gov.au/sites/default/files/2021-05/171663_advisory_group_on_the_northern_australia_agenda.pdf",
+      "https://treasury.gov.au/sites/default/files/2021-05/171663_advisory_group_on_the_northern_australia_agenda.pdf"
     ],
     "pollie_slug": "ian-macfarlane",
-    "start_date": "2020-03"
+    "start_date": "2020-03",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Advisory Group's own 2021-22 pre-budget submission to the Treasurer, hosted on treasury.gov.au, says its members were 'appointed in March 2020 by the Hon Keith Pitt MP, Minister for Resources, Water and Northern Australia'. Its list of 'Members of the Advisory Group on the Northern Australia Agenda' includes 'The Hon Ian Macfarlane'. The cited joint Pitt/Landry media release of 19 March 2020, on michellelandry.com.au, names Ian Macfarlane, head of the Queensland Resources Council, as one of the eight members. That identifies him as the former Groom MP, and the appointment comes after he left parliament in 2016. The economicplan.gov.au PDF URL now redirects with a 301 to the same file on treasury.gov.au, so I added the direct Treasury URL. A search also found the release on minister.industry.gov.au, but the site timed out when fetched, so I did not add it. The start date of 2020-03 matches both sources."
+    }
   },
   {
     "role": "Advisory Board Member",
@@ -59719,10 +59863,16 @@
     "sources": [
       "https://quadinvestorsnetwork.org/blog/the-quad-investors-network-launches-with-advisory-board-expert-groups",
       "https://www.bondipartners.com/quad-launches-investor-group-with-andy-penn-joe-hockey-on-board/",
-      "https://www.ibtimes.com.au/press-release/20230521/the-quad-investors-network-launches-with-advisory-board-expert-groups"
+      "https://www.ibtimes.com.au/press-release/20230521/the-quad-investors-network-launches-with-advisory-board-expert-groups",
+      "https://www.businesswire.com/news/home/20230520005025/en"
     ],
     "pollie_slug": "joe-hockey",
-    "start_date": "2023-05-20"
+    "start_date": "2023-05-20",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Quad Investors Network's own launch announcement (quadinvestorsnetwork.org, dated 20 May 2023) lists 'Hon. Joe Hockey, Founding Partner and President of Bondi Partners' on its inaugural Advisory Board. The Bondi Partners Founding Partner and President is the former Treasurer, so the identity is clear. The Bondi Partners page republishes the AFR's 21 May 2023 report, which names Hockey as a 'former Liberal treasurer' among the 19 advisory board members. The IBTimes and Business Wire copies of the press release carry the same list. The start date of 2023-05-20 matches the launch announcement and falls well after he left parliament in 2015. Any later end date is unknown."
+    }
   },
   {
     "role": "Adjunct Professor",
@@ -59736,7 +59886,12 @@
       "https://www.investmentmagazine.com.au/2018/10/nicola-roxon-to-chair-hesta/"
     ],
     "pollie_slug": "nicola-roxon",
-    "start_date": "2014"
+    "start_date": "2014",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Victoria University's own media release of 1 February 2014 (archived) says 'The Honourable Nicola Roxon will become an Adjunct Professor within the College of Law and Justice at Victoria University', with her main role being Chair of the Sir Zelman Cowen Centre Advisory Board. SBS (27 February 2014) and the APESB Annual Report 2018 bio ('Nicola is an Adjunct Professor within the College of Law and Justice at Victoria University') also confirm it. Investment Magazine (31 October 2018) reports she would step down from the role to focus on chairing HESTA. The Lifestyle Communities 2021 annual report lists it as a previous role. No exact end date was found, so end_date is left unset."
+    }
   },
   {
     "role": "Chair",
@@ -59748,8 +59903,13 @@
       "https://www.accountantsdaily.com.au/business/7462-apesb-names-new-chair"
     ],
     "pollie_slug": "nicola-roxon",
-    "start_date": "2014-06",
-    "end_date": "2018-12-31"
+    "start_date": "2014-06-01",
+    "end_date": "2018-12-31",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The APESB Annual Report 2018 directors' report says 'The Honorable Nicola Roxon was appointed Chairman of APESB in June 2014' and gives 'Date of Appointment: 1 June 2014'. The APESB board meeting highlights of 3 December 2018 thank 'The Hon. Ms Roxon' as outgoing Chairman, with her tenure ending on 31 December 2018 and Nancy Milne taking over from 1 January 2019. Accountants Daily (5 June 2014) reported the appointment. Start date refined to 1 June 2014."
+    }
   },
   {
     "role": "Chair",
@@ -59761,7 +59921,12 @@
       "https://announcements.asx.com.au/asxpdf/20210818/pdf/44zf5y3jsq6kr6.pdf"
     ],
     "pollie_slug": "nicola-roxon",
-    "start_date": "2015"
+    "start_date": "2015-06",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Victoria University's media release of 1 June 2015 (archived, cited) says 'The Honourable Nicola Roxon has been named the first independent, external chair of Cancer Council Australia's board', replacing Stephen Foster, for a three-year term. The Bupa release of November 2017 and the APESB Annual Report 2018 both describe her as Chair of Cancer Council Australia. The Lifestyle Communities 2021 annual report (ASX) lists it as a previous role. Start date refined to June 2015. No end date was found; a search for her successor turned up only later chairs (Hugh Harley, then Maxine Morand in 2025)."
+    }
   },
   {
     "role": "Non-Executive Director",
@@ -59769,10 +59934,17 @@
     "category": "Health, Medical & Aged Care",
     "sources": [
       "https://media.bupa.com.au/new-bupa-australia--new-zealand-chairman-appointed/",
-      "https://www.theweeklysource.com.au/ex-labor-health-minister-nicola-roxon-appointed-chair-bupa/"
+      "https://www.theweeklysource.com.au/ex-labor-health-minister-nicola-roxon-appointed-chair-bupa/",
+      "https://media.bupa.com.au/bryan-mogridge-appointed-as-chairman-of-bupa-australia-new-zealand/"
     ],
     "pollie_slug": "nicola-roxon",
-    "end_date": "2018-03"
+    "end_date": "2018-03",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Bupa's media release of 8 November 2017 lists her as 'Non-Executive Director of Bupa Australia & New Zealand' and says she would become Chairman from 6 March 2018. That fits the end_date of 2018-03 for the non-executive director role. Bupa's release of 12 June 2019 (Bryan Mogridge appointed Chairman) says she 'joined the Bupa Australia and New Zealand Board as a non-executive director in 2014 and became chairman in March 2018'. That release is added as a source and the start date is set to 2014."
+    },
+    "start_date": "2014"
   },
   {
     "role": "Non-Executive Director",
@@ -59782,7 +59954,12 @@
       "https://media.bupa.com.au/new-bupa-australia--new-zealand-chairman-appointed/",
       "https://read.e-brochures.com.au/bupa-foundation/report-2017/Bupa-Foundation-Report-2017.pdf"
     ],
-    "pollie_slug": "nicola-roxon"
+    "pollie_slug": "nicola-roxon",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Bupa's media release of 8 November 2017 says she is a 'Non-Executive Director of Bupa Australia & New Zealand, the Bupa Health Foundation'. The Bupa Health Foundation Report 2017 lists 'The Honourable Nicola Roxon' under 'Foundation Board', chaired by John Conde AO. No dates were found beyond her being on the board in 2017."
+    }
   },
   {
     "role": "Director",
@@ -59794,7 +59971,12 @@
       "https://communitiesincontrol.com.au/speakers/the-honourable-nicola-roxon"
     ],
     "pollie_slug": "nicola-roxon",
-    "start_date": "2020-04"
+    "start_date": "2020-04",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Health Justice Australia's own news post of 29 April 2020 says 'the Hon. Nicola Roxon has joined the Health Justice Australia Board' and identifies her as former Attorney-General and Health Minister. HESTA's registers of interests from March 2020 to November 2021 list 'Health Justice Australia Limited' under her directorships. The Lifestyle Communities 2021 annual report also lists her as a Director of Health Justice Australia. The start date of 2020-04 is consistent with these sources."
+    }
   },
   {
     "role": "Non-Executive Director",
@@ -59802,9 +59984,15 @@
     "category": "Financial Services and Banking",
     "sources": [
       "https://healthjustice.org.au/news-ideas/news/welcoming-the-hon-nicola-roxon-to-the-health-justice-australia-board/",
-      "https://web.archive.org/web/20200331085338/https://www.hesta.com.au/content/dam/hesta/Documents/Responsible-persons-register-of-interests-duties-and-qualifications.pdf"
+      "https://web.archive.org/web/20200331085338/https://www.hesta.com.au/content/dam/hesta/Documents/Responsible-persons-register-of-interests-duties-and-qualifications.pdf",
+      "https://www.uta.com.au/about/governance-and-fund-structure/"
     ],
-    "pollie_slug": "nicola-roxon"
+    "pollie_slug": "nicola-roxon",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Health Justice Australia's 29 April 2020 post describes her as a 'non-executive director of the infrastructure fund UTA'. HESTA's archived Responsible Persons Register (March 2020) lists 'Utilities of Australia Pty Ltd' under Nicola Roxon's directorships. UTA's governance page says 'UoA is the Trustee of Utilities Trust of Australia', and that page is added as a source. She is not listed in the March 2019 HESTA register, and by November 2021 the UoA directorship sits with a different HESTA director (Catherine Smith). That suggests a tenure of about 2019 to 2021, but no explicit dates were found, so none are set."
+    }
   },
   {
     "role": "Patron",
@@ -59814,7 +60002,12 @@
       "https://www.hesta.com.au/content/dam/hesta/Documents/Responsible-persons-register-of-interests-duties-and-qualifications.pdf",
       "https://web.archive.org/web/20190317053549/https://www.hesta.com.au/content/dam/hesta/Documents/Responsible-persons-register-of-interests-duties-and-qualifications.pdf"
     ],
-    "pollie_slug": "nicola-roxon"
+    "pollie_slug": "nicola-roxon",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "HESTA's Responsible Persons Register of Interests lists 'Patron, BreastWest Foundation' under Nicola Roxon's memberships. This appears in the archived March 2019 version and in every later version checked (March 2020, November 2021, October 2022, February 2023, April 2024), and in the current October 2026 register. HESTA is the trustee's statutory register, so it is an authoritative source. No start date was found."
+    }
   },
   {
     "role": "Chair",
@@ -59825,7 +60018,13 @@
       "https://yoursaysa.engagementhq.com/preventivehealthsabill2024",
       "https://web.archive.org/web/20240329230648/https://www.hesta.com.au/content/dam/hesta/Documents/Responsible-persons-register-of-interests-duties-and-qualifications.pdf"
     ],
-    "pollie_slug": "nicola-roxon"
+    "pollie_slug": "nicola-roxon",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The SA Government's YourSAy consultation page for the Preventive Health SA Bill 2024 says the Preventive Health SA Establishment Advisory Council is 'Chaired by the Hon Nicola Roxon'. A PHAA media release on Medianet (September 2024) says Minister Picton 'created the Preventive Health Establishment Advisory Council, chaired by former federal health minister the Hon. Nicola Roxon'. HESTA's April 2024 register lists 'Chair, Advisory Council, Preventive Health SA'. The council was set up after the SA Government approved drafting the Bill in February 2024, so the start date is set to 2024."
+    },
+    "start_date": "2024"
   },
   {
     "role": "Advisory Council Member",
@@ -59836,7 +60035,12 @@
       "https://web.archive.org/web/20230308071147/https://www.hesta.com.au/content/dam/hesta/Documents/Responsible-persons-register-of-interests-duties-and-qualifications.pdf",
       "https://web.archive.org/web/20211120051348/https://www.hesta.com.au/content/dam/hesta/Documents/Responsible-persons-register-of-interests-duties-and-qualifications.pdf"
     ],
-    "pollie_slug": "nicola-roxon"
+    "pollie_slug": "nicola-roxon",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "HESTA's archived Responsible Persons Registers for November 2021, October 2022 and February 2023 (all cited) list 'Member, ISA Advisory Council' under Nicola Roxon's memberships. ISA is Industry Super Australia, which HESTA's register names in full elsewhere. The entry does not appear in the March 2020 register or in the April 2024 or October 2026 registers. That suggests membership from about 2021 to 2023, but no explicit dates were found, so none are set."
+    }
   },
   {
     "role": "Trustee",
@@ -59850,7 +60054,12 @@
     ],
     "pollie_slug": "rod-kemp",
     "start_date": "2010-08-31",
-    "end_date": "2020-11-26"
+    "end_date": "2020-11-26",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The archived HMS Trust news item 'Appointment of Additional Trustees' (dated 31.08.2010) confirms 'the appointment of three new trustees from 31 August, namely The Hon Rod Kemp, Ms Winsome McCaughey and Dr Philip Moors'. Its bio identifies him as the former Senator for Victoria, Minister for the Arts and Sport and Assistant Treasurer. The HMS Trust 2021 Annual Report 'Our Team' page lists 'The Hon Rod Kemp AM (retired 26 November 2020)' among the trustees, and the Governor-General's AD2020 AM media notes list 'Helen Macpherson Smith Trust --- Trustee, since 2010'. The start and end dates match the sources. The gg.gov.au PDF returns 403 to some automated fetchers but downloads fine with a browser user agent."
+    }
   },
   {
     "role": "Council Member",
@@ -59863,7 +60072,12 @@
       "https://treasury.gov.au/sites/default/files/2019-03/The-Helen-Macpherson-Smith-Trust.pdf"
     ],
     "pollie_slug": "rod-kemp",
-    "start_date": "2009"
+    "start_date": "2009",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's AD2020 media notes (AM, A-L) entry for 'The Honourable Charles Roderick KEMP, VIC' (Senator for Victoria 1990-2008) lists 'Melbourne Scots --- Council Member, since 2009'. Other sources support it: the archived HMS Trust news item of 31.08.2010 calls him 'Vice President, Melbourne Scots', the archived HMS Trust trustees page (2013) calls him 'a board member ... of Melbourne Scots', and the Treasury-hosted HMS Trust PDF calls him 'Board Member, Melbourne Scots'. The 2009 start date comes after he left the Senate in 2008."
+    }
   },
   {
     "role": "Director",
@@ -60405,7 +60619,12 @@
     "organisation": "Tom Uren Memorial Fund",
     "category": "Nonprofit, NGO and Charity",
     "sources": ["https://icanw.org.au/who-we-are/", "https://icanw.org.au/tumf/"],
-    "pollie_slug": "robert-tickner"
+    "pollie_slug": "robert-tickner",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ICAN Australia's own Tom Uren Memorial Fund page (icanw.org.au/tumf/) lists four people under 'PATRONS', among them 'Robert Tickner AO ICAN Ambassador, former CEO of Australian Red Cross and former Labor Minister'. The page names his Red Cross and Labor ministerial career, so it is clearly the former Member for Hughes. ICAN's 'Who we are' page backs this up in his ambassador entry: 'Robert is a patron of the Tom Uren Memorial Fund.' The fund is named after Tom Uren, who died in 2015, so the role falls well after Tickner left parliament in 1996. Neither page gives a start date, so I have not added any dates."
+    }
   },
   {
     "role": "Member, Standing Committee",
@@ -60413,19 +60632,31 @@
     "category": "Nonprofit, NGO and Charity",
     "sources": [
       "https://anglican.org.au/wp-content/uploads/2026/07/Book-2-Standing-Committee-Report-for-Portal.pdf",
-      "https://anglican.org.au/wp-content/uploads/2022/05/Book-2-Standing-Committee-Report-2.pdf"
+      "https://anglican.org.au/wp-content/uploads/2022/05/Book-2-Standing-Committee-Report-2.pdf",
+      "https://anglican.org.au/wp-content/uploads/2019/05/Proceedings.pdf"
     ],
     "pollie_slug": "karin-sowada",
-    "start_date": "2017"
+    "start_date": "2017",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Anglican Church of Australia's 2017 General Synod Proceedings book (Elections section) lists 'Karin Sowada' as elected (58 votes) among the '9 Members of the House of Laity to be elected by the House of Laity' to the Standing Committee. That confirms the 2017 start: the 2017 Standing Committee report's membership lists for 2014-17 don't name her. The 2022 Standing Committee Report (Book 2) lists 'Dr Karin Sowada (Sydney)' under House of Laity, with 13/13 meetings attended, and she sits on the Nomination and Appointments Committee. The 2026 report (Nineteenth Session) still lists her under House of Laity and as Chair of the Nomination and Appointments Committee. Identity: the name is distinctive and she is a Sydney Anglican layperson with a doctorate. Her Macquarie University profile (which names her as the former Democrats Senator for NSW) and her Senate biography both record her as CEO of Anglican Deaconess Ministries (2008-2015)."
+    }
   },
   {
     "role": "Corporate Trustee",
     "organisation": "Anglican Church of Australia Trust Corporation",
     "category": "Nonprofit, NGO and Charity",
     "sources": [
-      "https://anglican.org.au/wp-content/uploads/2022/05/Book-2-Standing-Committee-Report-2.pdf"
+      "https://anglican.org.au/wp-content/uploads/2022/05/Book-2-Standing-Committee-Report-2.pdf",
+      "https://anglican.org.au/wp-content/uploads/2019/05/Book-2-Standing-Committee-Reports-v090817-MASTER.pdf"
     ],
-    "pollie_slug": "karin-sowada"
+    "pollie_slug": "karin-sowada",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The 2022 General Synod Standing Committee Report (Book 2), section 'Trust Corporation of the Anglican Church of Australia', says the Trust Corporation's 'members are known as the Corporate Trustees' and lists 'Dr Karin Sowada' among 'The current corporate trustees'. The 2017 Standing Committee report (Book 2, v090817) also lists her as a current corporate trustee, so she held the role from at least 2017. The 2026 report's trustee list omits her, so the role ended between 2022 and mid-2026. Neither date can be pinned to a specific year, so no dates are set. Identity is established as for gig 0 (Dr Karin Sowada, Sydney Anglican layperson, former CEO of Anglican Deaconess Ministries)."
+    }
   },
   {
     "role": "Honorary Associate, Department of Archaeology",
@@ -60437,7 +60668,12 @@
     ],
     "pollie_slug": "karin-sowada",
     "start_date": "2004",
-    "end_date": "2011"
+    "end_date": "2011",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Her Macquarie University researcher profile (the archived Dec 2025 copy; the live page serves a Cloudflare bot challenge to automated fetches but is not dead) lists under External positions: 'Honorary Associate, Department of Archeaology, University of Sydney 2004 → 2011'. The same profile identifies her as the former Senator: 'In the early 1990s, Karin served as an Australian Democrats Senator for NSW in the Parliament of Australia' and 'Senator for NSW, Commonwealth Parliament of Australia Sept 1991 → Jun 1993'. The dates fall after she left parliament. A search for a University of Sydney page confirming the appointment found none, so this rests on the university profile alone."
+    }
   },
   {
     "role": "Member",
@@ -60446,6 +60682,11 @@
     "sources": ["https://biography.senate.gov.au/sowada-karin-nicole/"],
     "pollie_slug": "karin-sowada",
     "start_date": "1999",
-    "end_date": "1999"
+    "end_date": "1999",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Biographical Dictionary of the Australian Senate entry for Sowada, Karin Nicole says that after the 1998 Constitutional Convention she served on 'the official committee for the unsuccessful \"Yes\" case in the 1999 referendum on the republic'. Wikipedia adds, citing Warhurst and Mackerras, Constitutional Politics: The Republic Referendum and the Future (2002), p. 50, that she was on the three-person committee directing the official Yes campaign with Andrew Robb and Peter Barron. The 1999 date is after she left the Senate in 1993."
+    }
   }
 ]
