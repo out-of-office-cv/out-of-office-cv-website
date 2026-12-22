@@ -1,0 +1,11 @@
+[Unit]
+Description=Trigger OOC archive-sources daily, 13:00 local
+
+[Timer]
+OnCalendar=*-*-* 13:00:00
+RandomizedDelaySec=30min
+Persistent=true
+Unit=ooc-archive-sources.service
+
+[Install]
+WantedBy=timers.target

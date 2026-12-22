@@ -1,0 +1,16 @@
+[Unit]
+Description=Out of Office CV: ask the Wayback Machine to keep the pages the gigs cite
+Documentation=file:///home/ben/projects/out-of-office-cv-website/scripts/archive-sources.ts
+
+[Service]
+Type=oneshot
+ExecStartPre=/home/ben/.dotfiles/bin/wait-for-network
+# The main checkout, not the cron worktree: the job only reads data/gigs.json
+# and keeps its untracked state file beside it, so it needs none of the cron
+# jobs' locking or syncing.
+WorkingDirectory=/home/ben/projects/out-of-office-cv-website
+Environment=PATH=/home/ben/.local/share/mise/shims:/home/ben/.local/bin:/usr/local/bin:/usr/bin:/bin
+# The archive stops answering an anonymous client after about 190 saves, so
+# each run stays under that.
+ExecStart=/home/ben/.local/share/mise/shims/pnpm archive-sources --limit 150
+TimeoutStartSec=3h
