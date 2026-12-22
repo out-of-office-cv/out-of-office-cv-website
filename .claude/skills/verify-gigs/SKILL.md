@@ -62,7 +62,8 @@ Each subagent prompt must include:
 >   authoritative source clearly refers to this specific former MP/Senator, not
 >   a namesake; (2) that same source substantiates THIS role at THIS
 >   organisation --- not merely that the person exists or had some other career;
->   (3) dates plausible (after they left parliament). In the `note`, name the
+>   (3) dates plausible (after they left parliament, or in a gap between two
+>   stints in it). In the `note`, name the
 >   confirming source and quote or paraphrase the words that establish the role.
 >   A bio that proves the person but never mentions this role is NOT enough ---
 >   that is `"unverified"`.

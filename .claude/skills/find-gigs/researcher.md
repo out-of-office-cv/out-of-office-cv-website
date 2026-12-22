@@ -70,7 +70,8 @@ Look for ALL types of post-parliamentary roles:
 For each potential gig, open the source page and confirm:
 
 - The person is indeed the former politician (not a namesake).
-- The role was taken after leaving parliament.
+- The role was taken after leaving parliament. A role held in a gap between two
+  stints in federal parliament counts.
 - The source URL actually confirms the role.
 
 **What counts as a gig.** A gig is a _position held over time_: a board seat,
