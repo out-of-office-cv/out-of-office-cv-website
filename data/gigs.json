@@ -113063,5 +113063,3115 @@
       "by": "claude",
       "note": "The Prime Minister's media release of 31 August 1997 (pmtranscripts.pmc.gov.au/node/21178) lists \"The Hon Mr Bill Hayden AC (QLD)\" under \"The 36 delegates are:\", and its biographies of the non-parliamentary appointees say \"Mr Hayden was Governor-General of Australia from 1989 to 1996\" and Leader of the Opposition, which identifies him. The Conversation article carries the cited quote, saying he was \"chosen by the Howard government as a delegate to the 1998 Constitutional Convention\". Wikipedia lists him among the appointed delegates and gives the dates as 2 to 13 February 1998. This was an appointed seat held for the length of the Convention, consistent with other delegate entries in the dataset. He left parliament in August 1988."
     }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Research Centre for Asian Studies, University of Otago",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://web.archive.org/web/20070829003324/http://www.ccc.newcastle.edu.au/news/profiles/catleybob/index.html"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20070829003324/http://www.ccc.newcastle.edu.au/news/profiles/catleybob/index.html",
+      "quote": "Previous to that he was Professor of Political Studies and Chair of the Research Centre for Asian Studies at the University of Otago in New Zealand",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "bob-catley",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "University of Newcastle Central Coast campus news profile (2003, archived copy read directly) says that before Darwin 'he was Professor of Political Studies and Chair of the Research Centre for Asian Studies at the University of Otago in New Zealand'. The same page identifies him as Member for Adelaide in the House of Representatives from 1990. The page gives no Otago dates, but places the post immediately before his Northern Territory University job, which he held for 'one and a half wets' before the 2003 Newcastle appointment, so it falls after he left parliament in 1993. Distinct from the existing Otago professorship. Two further searches found no second source for the centre role."
+    }
+  },
+  {
+    "role": "Bequests Officer",
+    "organisation": "Australian Labor Party (Victorian Branch)",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22library/partypol/1556243%22"
+    ],
+    "role_evidence": {
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22library/partypol/1556243%22",
+      "quote": "Bequests Officer (P/T) Bob Chynoweth",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "bob-chynoweth"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Tyabb Airfield Community Liaison Group",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22committees/commsen/13087/0004%22",
+      "https://www.aph.gov.au/DocumentStore.ashx?id=11242296-296a-420d-bbcd-809e591e919d"
+    ],
+    "role_evidence": {
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22committees/commsen/13087/0004%22",
+      "quote": "Subsequently the council set up a community liaison group, which was to be made up of representatives from a residents group, the airfield and a few independents and sitting councillors, and Mr Bob Chynoweth, a former member of parliament, as the chair.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "bob-chynoweth",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Senate Rural and Regional Affairs and Transport References Committee Hansard, 21 May 2010 (ParlInfo committees/commsen/13087/0004): witness Mr Davis said the council set up a community liaison group with 'Mr Bob Chynoweth, a former member of parliament, as the chair'. Senator Sterle names it as the 'Tyabb airfield community liaison group' in the same hearing. The council process followed a 2004 airfield study and the group's recommendations went to council about 14 months before the hearing, so the role postdates his leaving parliament in 1996. The second cited source, a submission to the inquiry, confirms the group existed and was council sponsored but does not name him."
+    }
+  },
+  {
+    "role": "Board Member",
+    "organisation": "Australian Centre for Christianity and Culture",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://events.humanitix.com/parish-dinner-2025",
+      "https://web.archive.org/web/20250919025201/https://about.csu.edu.au/community/accc/about/people/board"
+    ],
+    "role_evidence": {
+      "url": "https://events.humanitix.com/parish-dinner-2025",
+      "quote": "Brendan is the ACT's Commissioner for International Engagement and a board member of the Australian Centre for Christianity and Culture.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "brendan-smyth",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Parish Dinner 2025 page says 'Brendan is the ACT's Commissioner for International Engagement and a board member of the Australian Centre for Christianity and Culture', which identifies the former MP. The archived Charles Sturt University board page (September 2025) lists 'Mr Brendan Smyth' among the members. No start date found."
+    }
+  },
+  {
+    "role": "Deputy Chief Minister",
+    "organisation": "ACT Government",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf",
+      "https://www.parliament.act.gov.au/__data/assets/pdf_file/0010/2108548/887d28e200859b5ce45d55d45f23feb10dbf845d.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf",
+      "quote": "Deputy Chief Minister (19 October 2000 - 12 November 2001)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "brendan-smyth",
+    "start_date": "2000-10-19",
+    "end_date": "2001-11-12",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ACT Legislative Assembly's 7th Assembly members list (which also records 'Federal Member for Canberra (1995-1996)') gives 'Deputy Chief Minister (19 October 2000 - 12 November 2001)'. The Companion to the Standing Orders ministry table agrees."
+    }
+  },
+  {
+    "role": "Minister for Urban Services",
+    "organisation": "ACT Government",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf",
+      "https://www.parliament.act.gov.au/__data/assets/pdf_file/0010/2108548/887d28e200859b5ce45d55d45f23feb10dbf845d.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf",
+      "quote": "Minister for Urban Services (31 March 1998 - 19 October 2001)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "brendan-smyth",
+    "start_date": "1998",
+    "end_date": "2001",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ACT Legislative Assembly's 7th Assembly members list (which also records 'Federal Member for Canberra (1995-1996)') gives 'Minister for Urban Services (31 March 1998 - 19 October 2001)'. The Companion to the Standing Orders ministry table lists him in the portfolio in every ministry from 1998 to 12 November 2001. The two differ on exact days, so year-only dates are kept."
+    }
+  },
+  {
+    "role": "Minister for Business, Tourism and the Arts",
+    "organisation": "ACT Government",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf",
+      "https://www.parliament.act.gov.au/__data/assets/pdf_file/0010/2108548/887d28e200859b5ce45d55d45f23feb10dbf845d.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf",
+      "quote": "Minister for Business, Tourism and the Arts (15 December 2000 - 12 November 2001)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "brendan-smyth",
+    "start_date": "2000-12-15",
+    "end_date": "2001-11-12",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ACT Legislative Assembly's 7th Assembly members list (which also records 'Federal Member for Canberra (1995-1996)') gives 'Minister for Business, Tourism and the Arts (15 December 2000 - 12 November 2001)'. The Companion to the Standing Orders ministry table agrees."
+    }
+  },
+  {
+    "role": "Deputy Leader of the Opposition",
+    "organisation": "Australian Capital Territory Legislative Assembly",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf",
+      "https://hansard.act.gov.au/hansard/8th-assembly/2013/HTML/week02/346.htm"
+    ],
+    "role_evidence": {
+      "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf",
+      "quote": "Deputy Leader of the Opposition (2007 - present)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "brendan-smyth",
+    "start_date": "2007",
+    "end_date": "2013-02",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ACT Legislative Assembly's 7th Assembly members list (which also records 'Federal Member for Canberra (1995-1996)') gives 'Deputy Leader of the Opposition (2007 - present)'. In Hansard of 12 February 2013 the new leader, Mr Hanson, names Mr Coe as deputy and calls Smyth 'the outgoing deputy leader', which supports the end date."
+    }
+  },
+  {
+    "role": "Opposition Whip",
+    "organisation": "Australian Capital Territory Legislative Assembly",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf",
+      "quote": "Opposition Whip (2006-2007)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "brendan-smyth",
+    "start_date": "2006",
+    "end_date": "2007",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ACT Legislative Assembly's 7th Assembly members list (which also records 'Federal Member for Canberra (1995-1996)') gives 'Opposition Whip (2006-2007)'."
+    }
+  },
+  {
+    "role": "Chair, Standing Committee on Public Accounts",
+    "organisation": "Australian Capital Territory Legislative Assembly",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf",
+      "quote": "Public Accounts (December 2001 - October 2004, Chair)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "brendan-smyth",
+    "start_date": "2001-12",
+    "end_date": "2004-10",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ACT Legislative Assembly's 7th Assembly members list (which also records 'Federal Member for Canberra (1995-1996)') gives 'Public Accounts (December 2001 - October 2004, Chair)' under standing committee service."
+    }
+  },
+  {
+    "role": "Vice President",
+    "organisation": "Liberal Party of Australia (ACT Division)",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf",
+      "quote": "ACT Division, Vice President (1997)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "brendan-smyth",
+    "start_date": "1997",
+    "end_date": "1997",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ACT Legislative Assembly's 7th Assembly members list (which also records 'Federal Member for Canberra (1995-1996)') gives 'ACT Division, Vice President (1997)' under party positions. He is listed as a Canberra Liberals member, and 1997 is after his March 1996 federal defeat."
+    }
+  },
+  {
+    "role": "Southern Electorate Branch President",
+    "organisation": "Liberal Party of Australia (ACT Division)",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/437337/Members-7th-Assembly-2008.pdf",
+      "quote": "Southern Electorate Branch President (1996-1997)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "brendan-smyth",
+    "start_date": "1996",
+    "end_date": "1997",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ACT Legislative Assembly's 7th Assembly members list (which also records 'Federal Member for Canberra (1995-1996)') gives 'Southern Electorate Branch President (1996-1997)' under party positions. The month he started in 1996 is not given, so it may slightly predate his 2 March 1996 defeat, but the term ran into 1997."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Women's Health Care Association",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://library.dbca.wa.gov.au/static/Journals/082193/082193-2007-2008.pdf",
+      "https://library.dbca.wa.gov.au/static/Journals/082193/082193-2009-2010.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://library.dbca.wa.gov.au/static/Journals/082193/082193-2007-2008.pdf",
+      "quote": "She is chair of the Board of Women’s Health Care Association, independent chair of Woodman Point Waste Water Treatment Plant’s Community Reference Group and a member of the Waste Authority (having been a member of the previous Waste Management Board since 2003).",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "carolyn-jakobsen",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Swan River Trust Annual Report 2007-08 (statutory WA government body, board member profiles) identifies her as \"the inaugural MHR for the Federal electorate of Cowan\" who chaired the Federal Parliamentary Labor Party Caucus 1990-1993, and states \"She is chair of the Board of Women’s Health Care Association\". The quote is on the page, and the 2009-10 annual report repeats the role. Held well after she left parliament in 1993."
+    }
+  },
+  {
+    "role": "Independent Chair",
+    "organisation": "Woodman Point Waste Water Treatment Plant Community Reference Group",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "https://library.dbca.wa.gov.au/static/Journals/082193/082193-2007-2008.pdf",
+      "https://library.dbca.wa.gov.au/static/Journals/082193/082193-2009-2010.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://library.dbca.wa.gov.au/static/Journals/082193/082193-2007-2008.pdf",
+      "quote": "She is chair of the Board of Women’s Health Care Association, independent chair of Woodman Point Waste Water Treatment Plant’s Community Reference Group and a member of the Waste Authority (having been a member of the previous Waste Management Board since 2003).",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "carolyn-jakobsen",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Swan River Trust Annual Report 2007-08 (statutory WA government body, board member profiles) identifies her as \"the inaugural MHR for the Federal electorate of Cowan\" and states she is \"independent chair of Woodman Point Waste Water Treatment Plant’s Community Reference Group\". The quote is on the page, and the 2009-10 annual report repeats the role. Held well after she left parliament in 1993. Distinct from her existing Waste Management Board and Waste Smart WA gigs."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "Australian Citizenship Council",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "http://web.archive.org/web/20060821033626/http://www.aciltasman.com.au/About/Our%20People/johns.html",
+      "https://www.multiculturalaustralia.edu.au/doc/immdept_1.pdf"
+    ],
+    "role_evidence": {
+      "url": "http://web.archive.org/web/20060821033626/http://www.aciltasman.com.au/About/Our%20People/johns.html",
+      "quote": "was a member of the Australian Citizenship Council",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "gary-johns",
+    "start_date": "1998-08",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The archived ACIL Tasman staff bio of the former Member for Petrie says he 'was a member of the Australian Citizenship Council'. The August 1998 immigration department release (immdept_1.pdf) lists 'The Hon Gary Johns' among the council's members."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "Prime Minister's Community Business Partnership",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.acnc.gov.au/sites/default/files/documents/2021-11/2019q2r3_foi_request_doc_6.pdf",
+      "https://pmtranscripts.pmc.gov.au/node/31085"
+    ],
+    "role_evidence": {
+      "url": "https://www.acnc.gov.au/sites/default/files/documents/2021-11/2019q2r3_foi_request_doc_6.pdf",
+      "quote": "He has also served as a member of the Prime Minister’s Community Business Partnership, and as an Associate Commissioner of the Productivity Commission.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "gary-johns",
+    "start_date": "2014-10",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ACNC leadership bio, which identifies him as the Petrie MP 1987-1996, says he 'served as a member of the Prime Minister's Community Business Partnership'. The Prime Minister's release announcing the Partnership (pmtranscripts node 31085) lists 'the Hon. Dr Gary Johns' as a member."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "Independent Advisory Council on Redress",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.sbs.com.au/news/article/advisory-group-named-for-redress-scheme/k0v3sl9so",
+      "https://www.bishop-accountability.org/news2016/11_12/2016_12_16_Williams_MembersRevealed.htm",
+      "https://betterboards.net/author/gary-johns/"
+    ],
+    "role_evidence": {
+      "url": "https://www.sbs.com.au/news/article/advisory-group-named-for-redress-scheme/k0v3sl9so",
+      "quote": "Cheryl Edwardes is among 15 members named on Friday, alongside former Labor minister Gary Johns and recently ousted Liberal senator Helen Kroger.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "gary-johns",
+    "start_date": "2016-12",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "SBS names 'former Labor minister Gary Johns' among the 15 members of the redress advisory group. The member list reproduced at bishop-accountability.org, headed 'The 15 members of the Independent Advisory Council on Redress', includes 'Gary Johns, writer and former Labor Minister (Qld)'."
+    }
+  },
+  {
+    "role": "Founding Director",
+    "organisation": "DonorInform Limited",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "http://web.archive.org/web/2017/https://probonoaustralia.com.au/news/2014/10/pms-community-business-partnership-reborn/",
+      "https://abr.business.gov.au/ABN/View?id=83169567239"
+    ],
+    "role_evidence": {
+      "url": "http://web.archive.org/web/2017/https://probonoaustralia.com.au/news/2014/10/pms-community-business-partnership-reborn/",
+      "quote": "founding Director of DonorInform Limited Dr Gary Johns",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "gary-johns",
+    "start_date": "2014",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Pro Bono Australia's October 2014 report on the Community Business Partnership names 'founding Director of DonorInform Limited Dr Gary Johns', the same person the Prime Minister's release lists as a member. The Australian Business Register confirms DonorInform Limited was an Australian public company in Queensland (4005), with an ABN active from 15 May 2014 to 8 November 2017. The register does not name directors, so no end date is set."
+    }
+  },
+  {
+    "role": "Board Member",
+    "organisation": "Volunteering Australia",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.acnc.gov.au/sites/default/files/documents/2021-11/2019q2r3_foi_request_doc_6.pdf",
+      "https://betterboards.net/author/gary-johns/"
+    ],
+    "role_evidence": {
+      "url": "https://www.acnc.gov.au/sites/default/files/documents/2021-11/2019q2r3_foi_request_doc_6.pdf",
+      "quote": "He was an inaugural board member of Volunteers Australia.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "gary-johns"
+  },
+  {
+    "role": "Adjunct Scholar",
+    "organisation": "Centre for Independent Studies",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.cis.org.au/person/the-hon-dr-gary-johns/",
+      "https://www.cis.org.au/wp-content/uploads/2023/02/PRECIS-2022.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.cis.org.au/person/the-hon-dr-gary-johns/",
+      "quote": "Peter Kurti sat down with two distinguished CIS Adjunct Scholars, Professor Steven Schwartz and Dr Gary Johns, as they consider the interaction of meritocracy and equality of opportunity.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "gary-johns",
+    "start_date": "2022-08",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The CIS page for the former MP calls him one of 'two distinguished CIS Adjunct Scholars'. The CIS annual review PreCIS 2022 lists 'The Hon Dr Gary Johns (from August)' as 'Adjunct Fellow in the Culture, Prosperity & Civil Society Program' and says he joined in mid-August. The title varies between Scholar and Fellow."
+    }
+  },
+  {
+    "role": "Adjunct Professor",
+    "organisation": "University of Queensland",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.cis.org.au/person/the-hon-dr-gary-johns/",
+      "https://www.cis.org.au/wp-content/uploads/2023/02/PRECIS-2022.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.cis.org.au/person/the-hon-dr-gary-johns/",
+      "quote": "He is an adjunct Professor at the University of Queensland.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "gary-johns"
+  },
+  {
+    "role": "Editorial Committee Member",
+    "organisation": "Agenda: A Journal of Policy Analysis and Reform",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "http://web.archive.org/web/20060821033626/http://www.aciltasman.com.au/About/Our%20People/johns.html",
+      "https://press.anu.edu.au/publications/journals/agenda"
+    ],
+    "role_evidence": {
+      "url": "http://web.archive.org/web/20060821033626/http://www.aciltasman.com.au/About/Our%20People/johns.html",
+      "quote": "He is a member of the editorial committee of Agenda (ANU)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "gary-johns",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ANU Press's Agenda page lists 'Dr Gary Johns, Australian Institute for Progress' as a member of the journal's Editorial Committee. The archived ACIL Tasman bio of the former Member for Petrie says he 'is a member of the editorial committee of Agenda (ANU)'."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Australians for Unity",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://nit.com.au/22-09-2023/7783/anti-voice-campaigner-says-indigenous-people-have-learned-to-complain-and-have-a-victim-mindset"
+    ],
+    "role_evidence": {
+      "url": "https://nit.com.au/22-09-2023/7783/anti-voice-campaigner-says-indigenous-people-have-learned-to-complain-and-have-a-victim-mindset",
+      "quote": "Dr Johns is listed as a director of Australians for Unity, an entity of the no campaign.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "gary-johns"
+  },
+  {
+    "role": "Consultant",
+    "organisation": "International Tax and Investment Center",
+    "category": "Professional Services & Management Consulting",
+    "sources": [
+      "https://tobaccocontrol.bmj.com/content/25/4/373.abstract",
+      "https://healthjustice.ph/the-letter-of-the-itic-to-seatca-through-dr-gary-johns/",
+      "https://web.archive.org/web/2016/http://www.healthjustice.ph/wp-content/uploads/2016/05/Gary-Johns_ITIC-document-to-SEATCA.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://tobaccocontrol.bmj.com/content/25/4/373.abstract",
+      "quote": "Dr Gary Johns is an Australian consultant “engaged by ITIC to engage with its critics”.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "gary-johns",
+    "start_date": "2016",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Tobacco Control (BMJ) describes 'Dr Gary Johns' as 'an Australian consultant \"engaged by ITIC to engage with its critics\"'. His letter to SEATCA of 20 April 2016, archived from HealthJustice, is headed 'The Honourable Dr Gary Johns', gives a Queensland address, and is written 'On behalf of my client, the International Tax and Investment Center (ITIC)'. The title and Queensland address match the former MP. The letter also refers to repeated attempts to engage SEATCA, so the work went beyond a single act."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Azark Project Pty Ltd",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "http://web.archive.org/web/20211220104219/http://azark.com.au/directors/",
+      "https://businessnews.com.au/node/388475"
+    ],
+    "role_evidence": {
+      "url": "http://web.archive.org/web/20211220104219/http://azark.com.au/directors/",
+      "quote": "Directors of the Azark Project Pty Ltd Hon. George Gear (Chairman)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "george-gear",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Azark's own directors page (archived 2021-12-20) is headed 'Directors of the Azark Project Pty Ltd' and lists 'Hon. George Gear (Chairman)'. Its bio identifies him as the former federal parliamentarian and minister responsible for the Tax Office, chairman of Novus Capital and mayor of the City of Melville. Business News (August 2018) independently calls Azark Projects 'the George Gear-led company'. Both postdate his leaving parliament in 1996. Not marked as a duplicate of the existing 'Director @ Azark' entry because the title differs, but that entry's rejection note, which says he is not listed as a director, is contradicted by this page."
+    }
+  },
+  {
+    "role": "Chair, Audit and Finance Committee",
+    "organisation": "Airservices Australia",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.airservicesaustralia.com/wp-content/uploads/Airservices_Annual_Report_1997-1998.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.airservicesaustralia.com/wp-content/uploads/Airservices_Annual_Report_1997-1998.pdf",
+      "quote": "Members: Graham Maguire (Chair), Norman Correy, David Lowy (until 17 November 1997), Gail Burke (from 9 February 1998), John Forsyth (ex-officio)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "graham-maguire",
+    "end_date": "1998-06-30",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Airservices Australia Annual Report 1997-98 lists \"Audit and Finance Committee. Members: Graham Maguire (Chair), Norman Correy, David Lowy...\" and says the committee met four times. Its Appendix 3 biography identifies him as \"a senator from South Australia in the Federal Parliament from 1983 until 1993\". The report gives his board term as expiring on 30 June 1998, which supports the end date. Committee chair is a distinct position from the existing Director entry."
+    }
+  },
+  {
+    "role": "Member for Clarence",
+    "organisation": "Parliament of New South Wales",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://frdc.com.au/sites/default/files/2021-07/FRDC_Annual_Report_2013_0.pdf",
+      "https://www.smh.com.au/national/woods-to-quit-house-for-grandkids-20021017-gdfqbh.html",
+      "https://en.wikipedia.org/wiki/Harry_Woods_(Australian_politician)",
+      "https://www.parliament.nsw.gov.au/members/formermembers/Pages/former-member-details.aspx?pk=2044"
+    ],
+    "role_evidence": {
+      "url": "https://frdc.com.au/sites/default/files/2021-07/FRDC_Annual_Report_2013_0.pdf",
+      "quote": "Following this, Harry was elected as the Member for Clarence in the New South Wales Legislative Assembly.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "harry-woods",
+    "start_date": "1996-05-25",
+    "end_date": "2003-03-28",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The quote is in the FRDC 2013 annual report's biography of The Hon. Harry Woods, which also names him as federal member for Page 1990-96. The NSW Parliament former-member record (read via a 2023 Wayback capture; the live page blocks automated fetches) lists \"Member for Clarence\" from 25 May 1996 and Legislative Assembly membership to 28 Mar 2003, and notes his House of Representatives service for Page."
+    }
+  },
+  {
+    "role": "Minister for Regional Development",
+    "organisation": "Government of New South Wales",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://frdc.com.au/sites/default/files/2021-07/FRDC_Annual_Report_2013_0.pdf",
+      "https://www.smh.com.au/national/woods-to-quit-house-for-grandkids-20021017-gdfqbh.html",
+      "https://en.wikipedia.org/wiki/Regional_minister_(New_South_Wales)",
+      "https://www.parliament.nsw.gov.au/members/formermembers/Pages/former-member-details.aspx?pk=2044"
+    ],
+    "role_evidence": {
+      "url": "https://frdc.com.au/sites/default/files/2021-07/FRDC_Annual_Report_2013_0.pdf",
+      "quote": "During his time in New South Wales Parliament he was Minister for Regional Development and Minister for Rural Affairs from 1997–99 and Minister for Local Government, Minister for Regional Development and Minister for Rural Affairs from 1999 until his retirement in 2003.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "harry-woods",
+    "start_date": "1997-12-01",
+    "end_date": "2003-04-02",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The quote is in the FRDC 2013 annual report biography, which identifies him as the former member for Page. The NSW Parliament former-member record (read via a 2023 Wayback capture) lists \"Minister for Regional Development and Minister for Rural Affairs\" from 1 Dec 1997 to 8 Apr 1999, then the same portfolios with Local Government to 2 Apr 2003."
+    }
+  },
+  {
+    "role": "Parliamentary Secretary",
+    "organisation": "Government of New South Wales",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.smh.com.au/national/woods-to-quit-house-for-grandkids-20021017-gdfqbh.html"
+    ],
+    "role_evidence": {
+      "url": "https://www.smh.com.au/national/woods-to-quit-house-for-grandkids-20021017-gdfqbh.html",
+      "quote": "He was rewarded, becoming a parliamentary secretary and then Minister of Regional Development and Rural Affairs in December 1997.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "harry-woods",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The quote is in the Sydney Morning Herald article of 17 October 2002, which covers his loss of the federal seat of Page in March 1996 and his Clarence by-election win, then says \"He was rewarded, becoming a parliamentary secretary and then Minister of Regional Development and Rural Affairs in December 1997.\" That places the role between May 1996 and December 1997. This is the only source found: the NSW Parliament former-member record does not list the post, two searches for the portfolio or exact dates found nothing, and the 1996-97 and 1997-98 Hansard indexes could not be read. Dates left unset."
+    }
+  },
+  {
+    "role": "Executive Committee Member",
+    "organisation": "Evatt Foundation",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": ["https://www.evatt.org.au/?p=30252", "https://www.evatt.org.au/?p=291"],
+    "role_evidence": {
+      "url": "https://www.evatt.org.au/?p=30252",
+      "quote": "For the record, Jeannette has been an executive member since 1996, some 20 years, including serving for six years as the Secretary of the Foundation, from 2000 to 2006.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "jeannette-mchugh",
+    "start_date": "1996",
+    "end_date": "2018-04",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Evatt Foundation's life membership page (https://www.evatt.org.au/?p=30252) carries the quote verbatim: \"Jeannette has been an executive member since 1996, some 20 years\". The Foundation's bio (https://www.evatt.org.au/?p=291) identifies her as the ALP member for Phillip and Grayndler (1983-96) and says she \"was first elected to the Evatt Foundation's Executive in 1996 ... and retired from the Executive in April 2018\". She left parliament on 1996-01-29; the month of her 1996 election is not given, but the seat was held until 2018. Distinct from the existing Secretary (1999-2006) and Patron entries at the same body, though the Secretary term falls within this period."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "National Quality Council",
+    "category": "Education, Academia & Research",
+    "sources": ["https://www.campusreview.com.au/?p=16244"],
+    "role_evidence": {
+      "url": "https://www.campusreview.com.au/?p=16244",
+      "quote": "John Dawkins has been appointed chair of the National Quality Council, which oversees quality assurance and ensures national consistency in the application of the Australian Quality Training Framework.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-dawkins",
+    "start_date": "2010",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Campus Review (published June 2010), headed 'Dawkins to head National Quality Council': 'John Dawkins has been appointed chair of the National Quality Council'. It identifies him as the former education minister and Treasurer, and says he replaces Patrick McKendry, chair 2006-09."
+    }
+  },
+  {
+    "role": "Chair of the Board of Governors",
+    "organisation": "Institute for International Trade, University of Adelaide",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://abnnewswire.net/press/en/70923/Australian-Bauxite-Limited-(ASX-ABZ)-Appoints-John-Dawkins-as-Director.html",
+      "https://www.campusreview.com.au/?p=16244",
+      "https://announcements.asx.com.au/asxpdf/20170330/pdf/43h51s4jds3r9g.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://abnnewswire.net/press/en/70923/Australian-Bauxite-Limited-(ASX-ABZ)-Appoints-John-Dawkins-as-Director.html",
+      "quote": "He chairs the Australian Qualifications Framework Council and the Board of Governors of the Institute for International Trade at the University of Adelaide",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-dawkins",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Campus Review (June 2010) says the former Treasurer 'chairs the board of governors of the Institute for International Trade at Adelaide University'. The Australian Bauxite appointment announcement (7 Dec 2011) and the Hudson Investment Group 2016 annual report say the same. The Mining Monthly article does not mention the role, so it is removed."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "TVET Australia",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.tvetaustralia.com.au/board_of_directors/john_dawkins",
+      "https://www.tvetaustralia.com.au/board_of_directors"
+    ],
+    "role_evidence": {
+      "url": "https://www.tvetaustralia.com.au/board_of_directors/john_dawkins",
+      "quote": "Hon John Dawkins AO Chair",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-dawkins",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "TVET Australia's own board bio is headed 'Hon John Dawkins AO / Chair' and identifies him as the former Treasurer. Its board page (last updated 24 Sep 2010) also lists 'Hon John Dawkins AO - Chair' under 'TVET Australia Board Members'."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Archer Exploration",
+    "category": "Natural Resources (Mining, Oil & Gas)",
+    "sources": [
+      "https://abnnewswire.net/press/en/70923/Australian-Bauxite-Limited-(ASX-ABZ)-Appoints-John-Dawkins-as-Director.html",
+      "https://announcements.asx.com.au/asxpdf/20170330/pdf/43h51s4jds3r9g.pdf",
+      "https://financialreports.eu/filings/archer-materials-limited/boardmanagement-information/2010/38457458/",
+      "https://financialreports.eu/filings/archer-materials-limited/boardmanagement-information/2012/38458604/"
+    ],
+    "role_evidence": {
+      "url": "https://abnnewswire.net/press/en/70923/Australian-Bauxite-Limited-(ASX-ABZ)-Appoints-John-Dawkins-as-Director.html",
+      "quote": "Mr Dawkins is currently a Director of Archer Exploration Limited, and is Chairman of Sovereign Gold Company Limited and Integrated Legal Holdings Limited.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-dawkins",
+    "start_date": "2010",
+    "end_date": "2012",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Australian Bauxite's announcement of 7 Dec 2011, which identifies him as the former Treasurer, says 'Mr Dawkins is currently a Director of Archer Exploration Limited'. Dates come from search extracts of Archer's own notices, as the filing pages block automated fetches: a 28 April 2010 notice that he had joined the board, and a 25 May 2012 notice that he intended to resign within the next week."
+    }
+  },
+  {
+    "role": "Non-Executive Director",
+    "organisation": "Hudson Investment Group",
+    "category": "Financial Services and Banking",
+    "sources": ["https://announcements.asx.com.au/asxpdf/20160331/pdf/43668b2cln9sy4.pdf"],
+    "role_evidence": {
+      "url": "https://announcements.asx.com.au/asxpdf/20160331/pdf/43668b2cln9sy4.pdf",
+      "quote": "John Dawkins Non-Executive Director appointed 1 Jun 2015, retired 7 Dec 2015",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-dawkins",
+    "start_date": "2015-06-01",
+    "end_date": "2015-12-07",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Hudson Investment Group annual report 2015, directors' table: 'John Dawkins, Non-Executive Director, Appointed 1 Jun 2015 and retired 7 Dec 2015'. The text names 'John Dawkins AO', and the 2016 annual report identifies him as the former Treasurer of Australia. The researcher's quote differs slightly from the page wording ('and retired', not ', retired')."
+    }
+  },
+  {
+    "role": "Dean",
+    "organisation": "Macquarie Graduate School of Management",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://crawford.anu.edu.au/people/john-hewson-am",
+      "https://www.mq.edu.au/__data/assets/pdf_file/0003/1292322/MQBS65132_MGSM-Memorabilia-Photos-PDF_Leadership_A4_FA_DIGITAL-HR.pdf",
+      "https://www.wheelercentre.com/people/john-hewson"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Professor of Management and Dean, Macquarie Graduate School of Management",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "start_date": "2002-08",
+    "end_date": "2004",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Macquarie University's MGSM leadership list names \"Professor John Hewson, Dean, Macquarie Graduate School of Management (August 2002)\", with the next dean from 2004. The Wheeler Centre biography of the former Liberal leader gives two years as Dean."
+    }
+  },
+  {
+    "role": "Professor of Management",
+    "organisation": "Macquarie University",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://crawford.anu.edu.au/people/john-hewson-am",
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://www.moneymanagement.com.au/news/people-products/john-hewson-named-chairman-equiti-capital"
+    ],
+    "role_evidence": {
+      "url": "https://crawford.anu.edu.au/people/john-hewson-am",
+      "quote": "Professor of Management and Dean Macquarie Graduate School of Management at Macquarie University",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "His ANU Crawford School profile, which identifies him as the former opposition leader, says he was \"Professor of Management and Dean Macquarie Graduate School of Management at Macquarie University\". Money Management (2011) separately lists \"professor of management at Macquarie University\"."
+    }
+  },
+  {
+    "role": "Member, Advisory Council",
+    "organisation": "ABN AMRO Australia",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://www.wheelercentre.com/people/john-hewson",
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://www.moneymanagement.com.au/news/people-products/john-hewson-named-chairman-equiti-capital"
+    ],
+    "role_evidence": {
+      "url": "https://www.wheelercentre.com/people/john-hewson",
+      "quote": "was, until December 2004, a member of the advisory council of ABN AMRO (having previously been chairman of the bank)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "end_date": "2004-12",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Wheeler Centre biography says he \"was, until December 2004, a member of the advisory council of ABN AMRO (having previously been chairman of the bank)\". Separate position from the existing Chairman entry."
+    }
+  },
+  {
+    "role": "Member, Advisory Board",
+    "organisation": "Institute for Applied Ecology, University of Canberra",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://www.saxton.com.au/speakers/john-hewson"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Professorial Fellow, Thinker-in-Residence, and Member Advisory Board, Institute of Applied Ecology, University of Canberra (Current)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Adviser",
+    "organisation": "Grand Challenge on Inequality, University of New South Wales",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://www.unsw.edu.au/newsroom/news/2017/02/inequality-grand-challenge-kicks-into-gear"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Advisor, UNSW Grand Challenge on Inequality (Current)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "UNSW Newsroom (February 2017) says the Inequality Grand Challenge has \"an external advisory board comprising former Opposition Leader Dr John Hewson\" and others."
+    }
+  },
+  {
+    "role": "Member, External Advisory Committee",
+    "organisation": "School of Business, Western Sydney University",
+    "category": "Education, Academia & Research",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Member, External Advisory Committee, School of Business, WSU (Current)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Director",
+    "organisation": "Sir Roland Wilson Foundation",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://www.saxton.com.au/speakers/john-hewson",
+      "https://srwfoundation.anu.edu.au/former-board-members"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Director, The Sir Roland Wilson Foundation, ANU (Current)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Foundation's own ANU page lists \"Professor John Hewson AM\" among \"Former Sir Roland Wilson Foundation Board members\"; Saxton and his career summary describe the seat as director."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Moran Healthcare Group",
+    "category": "Health, Medical & Aged Care",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Director, Moran Healthcare Group, Chairman, Pulse Health, Chairman, People First Retirement Living",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Pulse Health",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://www.smartcompany.com.au/finance/hewsons-corporate-bad-luck-continues-with-elderslie/",
+      "https://web.archive.org/web/20160228103941/http://pulsehealth.net.au/files/8d17778528a98caNotice-of-Meeting-22-November-2007.pdf",
+      "https://web.archive.org/web/20160228103849/http://pulsehealth.net.au/files/080930-Annual-Report-2008.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Director, Moran Healthcare Group, Chairman, Pulse Health, Chairman, People First Retirement Living",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "start_date": "2007",
+    "end_date": "2007",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Pulse Health's notice for its 22 November 2007 meeting is signed \"Dr John Hewson, Chairman\". The 2008 annual report, whose biography identifies the former MP for Wentworth, says Stuart James became chairman effective 1 January 2008 and Hewson became Deputy Chairman. The 2009 report dates his board appointment to 8 May 2007."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "People First Retirement Living",
+    "category": "Health, Medical & Aged Care",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Director, Moran Healthcare Group, Chairman, Pulse Health, Chairman, People First Retirement Living",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Director",
+    "organisation": "GRD Limited",
+    "category": "Science, Engineering & Technical Professions",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Director, GRD and Minproc Engineers",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Director",
+    "organisation": "Minproc Engineers",
+    "category": "Science, Engineering & Technical Professions",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Director, GRD and Minproc Engineers",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Belle Property",
+    "category": "Professional Services & Management Consulting",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://web.archive.org/web/20230314192621/https://crescentwealth.com.au/about/our-people/john-hewson"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Belle Property",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Crescent Wealth's corporate biography of Hewson as its own director, which identifies the former Liberal leader, says he is \"Chairman of The John Hewson Group Pty Limited, Global Renewables Limited, Universal Bus Company Pty Ltd (UBC), Strategic Capital Management Limited and Belle Property Pty Ltd\". This names Belle Property Pty Ltd. The biography is undated in substance, so no dates are added."
+    }
+  },
+  {
+    "role": "Deputy Chair",
+    "organisation": "Television Shopping Network",
+    "category": "Retail, Hospitality & Tourism",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Deputy Chairman, The Television Shopping Network",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Director",
+    "organisation": "IT&T Services",
+    "category": "Telecommunications & Network Infrastructure",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Director, IT&T Services",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Strategic Capital Management",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://web.archive.org/web/20230314192621/https://crescentwealth.com.au/about/our-people/john-hewson"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Strategic Capital Management",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Crescent Wealth's corporate biography of Hewson as its own director, which identifies the former Liberal leader, says he is \"Chairman of The John Hewson Group Pty Limited, Global Renewables Limited, Universal Bus Company Pty Ltd (UBC), Strategic Capital Management Limited and Belle Property Pty Ltd\". This names Strategic Capital Management Limited. The biography is undated in substance, so no dates are added."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Australian Bus Manufacturing Company",
+    "category": "Science, Engineering & Technical Professions",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Australian Bus Manufacturing Company, and Deputy Chairman, The Qingdao Pacific Coach Company",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Deputy Chair",
+    "organisation": "Qingdao Pacific Coach Company",
+    "category": "Science, Engineering & Technical Professions",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Australian Bus Manufacturing Company, and Deputy Chairman, The Qingdao Pacific Coach Company",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Director",
+    "organisation": "E.G. Funds Management",
+    "category": "Financial Services and Banking",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Director, E.G.Funds Management- current",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Global Renewables Limited",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://web.archive.org/web/20230314192621/https://crescentwealth.com.au/about/our-people/john-hewson"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Global Renewables Limited",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Crescent Wealth's corporate biography of Hewson as its own director, which identifies the former Liberal leader, says he is \"Chairman of The John Hewson Group Pty Limited, Global Renewables Limited, Universal Bus Company Pty Ltd (UBC), Strategic Capital Management Limited and Belle Property Pty Ltd\". This names Global Renewables Limited. The biography is undated in substance, so no dates are added."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Energy Mad",
+    "category": "Energy (Renewables & Traditional)",
+    "sources": [
+      "https://www.investsmart.com.au/investment-news/cbd/38408",
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/"
+    ],
+    "role_evidence": {
+      "url": "https://www.investsmart.com.au/investment-news/cbd/38408",
+      "quote": "Although he left before the float, Hewson used to be chairman of Energy Mad",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The InvestSMART CBD column on the \"former opposition leader\" says \"Hewson used to be chairman of Energy Mad, receiving 2 million shares as part of his pay package\" and left before the float."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Natural Fuels Limited",
+    "category": "Energy (Renewables & Traditional)",
+    "sources": [
+      "https://www.businessnews.com.au/article/Hewson-to-chair-Natural-Fuel",
+      "https://www.smartcompany.com.au/finance/hewsons-corporate-bad-luck-continues-with-elderslie/",
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/"
+    ],
+    "role_evidence": {
+      "url": "https://www.businessnews.com.au/article/Hewson-to-chair-Natural-Fuel",
+      "quote": "Subiaco renewable energy company Natural Fuel Ltd has appointed former Prime Ministerial-hopeful John Hewson as chairman.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "start_date": "2006",
+    "end_date": "2007-10-30",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Business News reports that Natural Fuel Ltd \"has appointed former Prime Ministerial-hopeful John Hewson as chairman\". SmartCompany says he resigned as chairman and dates his resignation as a director to 30 October 2007."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "GlobalDC Limited",
+    "category": "Technology (Software, IT & Digital Services)",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://web.archive.org/web/20110609204715/http://www.trilateral.org/download/file/TC_list_8-10(1).pdf",
+      "https://web.archive.org/web/20160228103849/http://pulsehealth.net.au/files/080930-Annual-Report-2008.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, GlobalDC Limited",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Trilateral Commission membership list (August 2010) has \"John R. Hewson, Chairman, GlobalDC; former Leader of the Federal Opposition, Australia\". Pulse Health's 2008 annual report also says he \"is currently Chairman Global DC\"."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Elderslie Finance",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://www.smartcompany.com.au/finance/hewsons-corporate-bad-luck-continues-with-elderslie/",
+      "https://investsmart.com.au/investment-news/leftovers-for-the-doctor/2541",
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/"
+    ],
+    "role_evidence": {
+      "url": "https://www.smartcompany.com.au/finance/hewsons-corporate-bad-luck-continues-with-elderslie/",
+      "quote": "ASIC documents show Hewson resigned as chairman of Elderslie on 3 June.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "end_date": "2008-06-03",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "SmartCompany (13 June 2008) reports the former Liberal leader's resignation as chairman of Elderslie Finance Corporation and says \"ASIC documents show Hewson resigned as chairman of Elderslie on 3 June\"."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Pisces Group",
+    "category": "Technology (Software, IT & Digital Services)",
+    "sources": [
+      "https://www.smartcompany.com.au/finance/hewsons-corporate-bad-luck-continues-with-elderslie/",
+      "https://www.smartcompany.com.au/technology/20090604-technology-company-chaired-by-john-hewson-in-administration/"
+    ],
+    "role_evidence": {
+      "url": "https://www.smartcompany.com.au/finance/hewsons-corporate-bad-luck-continues-with-elderslie/",
+      "quote": "In mid-April, Hewson became chairman of privately-owned IT company Pisces Group",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "start_date": "2008-04",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "SmartCompany (June 2008) says \"In mid-April, Hewson became chairman of privately-owned IT company Pisces Group\". Its June 2009 report calls Pisces \"chaired by former Liberal party leader John Hewson\"."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Network Entertainment",
+    "category": "Media, Communications & Public Relations",
+    "sources": ["https://investsmart.com.au/investment-news/leftovers-for-the-doctor/2541"],
+    "role_evidence": {
+      "url": "https://investsmart.com.au/investment-news/leftovers-for-the-doctor/2541",
+      "quote": "Network Entertainment, of which he was founding chairman and for whom he helped raise $12 million in 1996, went into administration after just seven months.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "start_date": "1996",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Michael Evans's column, republished by InvestSMART, says of the former prime ministerial aspirant: \"Network Entertainment, of which he was founding chairman and for whom he helped raise $12 million in 1996, went into administration after just seven months\". A search found no second source."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "CBD Online",
+    "category": "Technology (Software, IT & Digital Services)",
+    "sources": ["https://investsmart.com.au/investment-news/leftovers-for-the-doctor/2541"],
+    "role_evidence": {
+      "url": "https://investsmart.com.au/investment-news/leftovers-for-the-doctor/2541",
+      "quote": "And as chairman of the dotcom hopeful CBD Online, well, you get the point.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The same Michael Evans column, republished by InvestSMART, describes the former prime ministerial aspirant \"as chairman of the dotcom hopeful CBD Online\". A search found no second source."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Touring Car Entrants Group of Australia",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://www.carsales.com.au/editorial/details/motorsport-where-the-power-is-in-v8-supercars-3995/",
+      "http://moreongore.blogspot.com/2007/10/gore-files-hello-and-welcome-to-gore.html"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Touring Car Entrants Group of Australia, and Director, V8 Supercars Australia",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Carsales motorsport coverage describes him as \"new Touring Car Entrants Group (TEGA) chairman and former federal Liberal Party leader\". The site blocks automated fetches, so that text was read through search results only. An October 2007 blog post, opened directly, also calls the former Liberal leader \"the current chairman of TEGA\". Dates are left out because Wikipedia has him leaving in June 2006, which conflicts with the 2007 coverage."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "V8 Supercars Australia",
+    "category": "Arts, Culture & Sport",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Touring Car Entrants Group of Australia, and Director, V8 Supercars Australia",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Chair",
+    "organisation": "General Security Australia",
+    "category": "Defence & Military and Security",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://insurancenews.com.au/daily/brokerage-chairman-sues-a-current-affair",
+      "https://insurancenews.com.au/daily/former-brokerage-chairman-and-a-current-affair-settle-lawsuit"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, GSA (General Security Australia)- (Current)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "end_date": "2020",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "insuranceNEWS (7 July 2020) names the \"Chairman of Sydney-based GSA Insurance Brokers and former Liberal Party leader John Hewson\"; an insurance trade directory lists the broker as General Security Australia Insurance Brokers. A 13 April 2021 report calls him the former chairman, replaced after Steadfast bought control in August 2020."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Signature Gold Limited",
+    "category": "Natural Resources (Mining, Oil & Gas)",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://web.archive.org/web/20130410020717/http://www.signaturegold.com.au/irm/content/John-Hewson.aspx"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Signature Gold Limited",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Signature Gold's own website (archived 2013) lists \"Dr. John Hewson, Non-Executive Independent Chairman\" and says he was Leader of the Federal Opposition."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Equiti Capital Limited",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://www.investordaily.com.au/equiti-capital-names-hewson-chairman",
+      "https://www.moneymanagement.com.au/news/people-products/john-hewson-named-chairman-equiti-capital",
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/"
+    ],
+    "role_evidence": {
+      "url": "https://www.investordaily.com.au/equiti-capital-names-hewson-chairman",
+      "quote": "Equiti Capital has appointed former federal opposition leader John Hewson as chairman.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "start_date": "2011",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Investor Daily and Money Management (16 August 2011) both report that Equiti Capital appointed the former federal opposition leader as chairman."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Shartru Capital Limited",
+    "category": "Financial Services and Banking",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Shartru Capital Limited",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Shartru Wealth Management",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://www.adviservoice.com.au/2012/11/shartru-wealth-opens-first-office-in-newcastle/"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Shartru Wealth Management",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Chair",
+    "organisation": "RESI Financial Services",
+    "category": "Financial Services and Banking",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, RESI Financial Services",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Larus Energy",
+    "category": "Natural Resources (Mining, Oil & Gas)",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://web.archive.org/web/20130410160552/http://larusenergy.com.au/IRM/Company/ShowPage.aspx/PDFs/1521-48856235/BoardManagementChangesandFutureDirection"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Larus Energy, Australia and PNG",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "start_date": "2013-02",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Larus Energy's shareholder update of 13 February 2013 lists \"Dr. John Hewson as Executive Chairman\" of the new board and says he led the Liberal Party."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "North Queensland Bio-Energy Corporation",
+    "category": "Energy (Renewables & Traditional)",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://www.nqbioenergy.com.au/news.php?newsid=58",
+      "https://www.nqbioenergy.com.au/print.php?pageid=83"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Director, North Queensland Bio-Energy Corporation (Current)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The company's announcement says \"Dr John Hewson AM, has joined the North Queensland Bio-Energy Corporation Limited (NQBE) Board of Directors\" and identifies him as Leader of the Opposition from 1990 to 1994. Its board page lists \"Dr John Hewson (Director)\"."
+    }
+  },
+  {
+    "role": "Executive Director",
+    "organisation": "Core Fuel Limited",
+    "category": "Energy (Renewables & Traditional)",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Executive Director, Core Fuel Limited",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Executive Director",
+    "organisation": "Core Graphite Limited",
+    "category": "Natural Resources (Mining, Oil & Gas)",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Executive Director, Core Graphite Limited",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Momentum Wealth Limited",
+    "category": "Financial Services and Banking",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Momentum Wealth Limited",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Momentum Developments Limited",
+    "category": "Professional Services & Management Consulting",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Momentum Developments Limited",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Momentum Energy and Resources Limited",
+    "category": "Energy (Renewables & Traditional)",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Momentum Energy and Resources Limited",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Adviser",
+    "organisation": "Tsing Agri-Tech Fund",
+    "category": "Agriculture, Forestry & Fisheries",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Advisor, Tsing Agri-Tech Fund",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Northern Metropolitan Cemeteries Trust",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://web.archive.org/web/20201029011940/https://nmclm.com.au/about-us/our-board/",
+      "https://crawford.anu.edu.au/people/john-hewson-am"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Northern Metropolitan Cemeteries Trust for NSW Government (Current)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Northern Cemeteries' own board page (archived October 2020) lists \"Dr John Hewson (Chair) AM\". His ANU profile also lists \"Northern Metropolitan Cemeteries Land Manager\" among his main positions."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "John Hewson Group",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://web.archive.org/web/20230314192621/https://crescentwealth.com.au/about/our-people/john-hewson",
+      "https://salaam.com.au/finance/about/our-people/john-hewson"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, The John Hewson Group- investment banking, start-ups, turnarounds, property- (Current)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Crescent Wealth's corporate biography of the former Liberal leader says he is \"Chairman of The John Hewson Group Pty Limited\". Salaam's biography describes him as \"heading The John Hewson Group\"."
+    }
+  },
+  {
+    "role": "Australian Adviser",
+    "organisation": "Infosys Limited",
+    "category": "Technology (Software, IT & Digital Services)",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Australian Advisor, Infosys Limited",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Adviser",
+    "organisation": "WSN Environmental Solutions",
+    "category": "Environment, Climate & Sustainability",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Advisor, WSN Environmental Solutions",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Port Augusta Graphite Energy",
+    "category": "Energy (Renewables & Traditional)",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman. Port Augusta Graphite Energy P/L (Current)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Chair",
+    "organisation": "Solastor",
+    "category": "Energy (Renewables & Traditional)",
+    "sources": [
+      "https://www.indailysa.com.au/news/archive/2016/06/07/port-augusta-solar-thermal-attracts-investors-hewson",
+      "https://reneweconomy.com.au/hewson-backed-company-plans-170mw-solar-thermal-baseload-power-plant-for-port-augusta-76729/",
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/"
+    ],
+    "role_evidence": {
+      "url": "https://www.indailysa.com.au/news/archive/2016/06/07/port-augusta-solar-thermal-attracts-investors-hewson",
+      "quote": "Hewson, the chairman of Solastor, said that beyond some possible loans from the Clean Energy Finance Corporation",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "InDaily (7 June 2016) calls the former Liberal leader \"the chairman of Solastor\", and RenewEconomy (3 June 2016) refers to \"the company's chairman, prominent economist and former leader of the Liberal Party, Dr John Hewson\"."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "CDPWaste2Energy",
+    "category": "Energy (Renewables & Traditional)",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Director, CDPWaste2Energy P/L",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Non-Executive Director",
+    "organisation": "Crescent Wealth",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://www.superreview.com.au/former-liberal-leader-joins-crescent-wealth-board",
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://web.archive.org/web/20230314192621/https://crescentwealth.com.au/about/our-people/john-hewson"
+    ],
+    "role_evidence": {
+      "url": "https://www.superreview.com.au/former-liberal-leader-joins-crescent-wealth-board",
+      "quote": "Australian superannuation fund, Crescent Wealth, has strengthened its governance with the appointment of former Liberal Party leader, John Hewson, to its board.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "start_date": "2019",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Super Review (18 December 2018) reports the appointment of the former Liberal leader to Crescent Wealth's board from the new year. The fund's archived page lists him as \"Non-Executive Director\"."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Salaam Finance",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://salaam.com.au/finance/about/our-people/john-hewson",
+      "https://www.adviservoice.com.au/2024/07/bill-moss-ao-frank-ganis-and-dr-rehman-join-salaam-finance/"
+    ],
+    "role_evidence": {
+      "url": "https://salaam.com.au/finance/about/our-people/john-hewson",
+      "quote": "Prof. John Hewson AM Chair",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Salaam Finance's own page lists \"Prof. John Hewson AM, Chair\" and identifies the former Liberal leader. AdviserVoice (July 2024) also calls him \"Chairman of the home-finance business\"."
+    }
+  },
+  {
+    "role": "Non-Executive Chair",
+    "organisation": "DomaCom",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://themarketonline.com.au/domacom-asxdcl-appoints-new-chairman-and-ceo-in-board-reshuffle-2022-04-04",
+      "https://www.moneymanagement.com.au/news/people-products/domacom-founder-departs-business-management-shake",
+      "https://www.adviservoice.com.au/2024/08/domacom-loan-funding-entitlement-offer-underwriting-and-board-reorganisation/"
+    ],
+    "role_evidence": {
+      "url": "https://themarketonline.com.au/domacom-asxdcl-appoints-new-chairman-and-ceo-in-board-reshuffle-2022-04-04",
+      "quote": "DomaCom (DCL) has appointed Dr John Hewson as the company’s Non-Executive Chairman",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "start_date": "2022-04-04",
+    "end_date": "2024-08",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Market Online (4 April 2022) reports that DomaCom \"has appointed Dr John Hewson as the company's Non-Executive Chairman\" and identifies the former Liberal leader. A company statement published 19 August 2024 announced his resignation from the board."
+    }
+  },
+  {
+    "role": "Chair, Investment Advisory Committee",
+    "organisation": "Australian Olympic Foundation",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://www.olympics.com.au/news/aoc-thanks-john-hewson-am-for-24-years-as-chair-of-australian-olympic-foundation-investment-advisory-committee-and-appoints-paul-batchelor-as-chair",
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://www.moneymanagement.com.au/news/people-products/john-hewson-named-chairman-equiti-capital"
+    ],
+    "role_evidence": {
+      "url": "https://www.olympics.com.au/news/aoc-thanks-john-hewson-am-for-24-years-as-chair-of-australian-olympic-foundation-investment-advisory-committee-and-appoints-paul-batchelor-as-chair",
+      "quote": "AOC thanks John Hewson AM for 24 years as Chair of Australian Olympic Foundation Investment Advisory Committee and appoints Paul Batchelor as Chair",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "end_date": "2025-01",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Australian Olympic Committee (20 January 2025) thanks him for \"24 years as Chair of Australian Olympic Foundation Investment Advisory Committee\" and says he has stepped down. Money Management links the role to the former Liberal leader."
+    }
+  },
+  {
+    "role": "Chair, Advisory Board",
+    "organisation": "Cambodian Children's Fund",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Advisory Board, Cambodian Children’s Fund",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson"
+  },
+  {
+    "role": "Member",
+    "organisation": "Kyoto Protocol Ratification Advisory Group",
+    "category": "Environment, Climate & Sustainability",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Member, Kyoto Protocol Ratification Advisory Group (formed by NSW, Victorian and South Australian Governments, 02/03)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "start_date": "2002",
+    "end_date": "2003"
+  },
+  {
+    "role": "Olympic Attaché",
+    "organisation": "Netherlands Olympic Team",
+    "category": "Arts, Culture & Sport",
+    "sources": ["https://www.transparencytaskforce.org/ambasador/john-hewson/"],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Olympic Attache- Netherlands Olympic Team Sydney 2000 Games",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "end_date": "2000"
+  },
+  {
+    "role": "Chair",
+    "organisation": "National Business Leaders' Forum on Sustainable Development",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "https://bioenergyaustralia.org.au/john-hewson",
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://www.wheelercentre.com/people/john-hewson",
+      "https://www.nqbioenergy.com.au/news.php?newsid=58"
+    ],
+    "role_evidence": {
+      "url": "https://bioenergyaustralia.org.au/john-hewson",
+      "quote": "He chaired the National Business Leaders’ Forum for Sustainable Development, that brought former Vice President Al Gore to Australia in 2003",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Bioenergy Australia's biography of the former Liberal leader says he \"chaired the National Business Leaders' Forum for Sustainable Development\". North Queensland Bio-Energy's biography says he chaired it for six years."
+    }
+  },
+  {
+    "role": "Chair, Advisory Committee",
+    "organisation": "RepuTex",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://web.archive.org/web/2022/https://probonoaustralia.com.au/news/2003/10/reputex-rates-top-100-companies/"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, RepuTex Advisory Committee",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Pro Bono Australia (17 October 2003) names \"RepuTex rating committee chairman and former federal opposition leader John Hewson\". Wikipedia describes the same position as chairing a community advisory committee for RepuTex in 2003 and 2004."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Carbon Economy Task Force",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://web.archive.org/web/20090914190132/http://www.globalaccesspartners.org/carbon.pdf",
+      "https://www.openforum.com.au/?p=3499"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Chairman, Carbon Economy Task Force 2009",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "start_date": "2009-02",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Global Access Partners' own document says its Low-Carbon Economy Task Force \"will be chaired by Dr John Hewson\". His February 2009 Open Forum biography, which identifies the former Liberal leader, says he takes on \"the role of Chairman of the GAP initiated Carbon Economy Taskforce\" that month."
+    }
+  },
+  {
+    "role": "Patron",
+    "organisation": "Australians for Just Refugee Programs",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://web.archive.org/web/20030425182708/http://www.ajustaustralia.com:80/about/patrons.php"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Patron, Australians For Just Refugee Programs (Current)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The organisation's own Patrons page (archived April 2003, under its later name A Just Australia) lists \"John Hewson AM\". His career summary lists the same patronage, which ties it to the former MP."
+    }
+  },
+  {
+    "role": "Special Adviser on Infrastructure Financing",
+    "organisation": "United Nations Economic and Social Commission for Asia and the Pacific",
+    "category": "Diplomacy & International Relations",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://web.archive.org/web/20110609204715/http://www.trilateral.org/download/file/TC_list_8-10(1).pdf",
+      "https://web.archive.org/web/20130410160552/http://larusenergy.com.au/IRM/Company/ShowPage.aspx/PDFs/1521-48856235/BoardManagementChangesandFutureDirection"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "The Special Advisor to the Under Secretary of the United Nations and the Executive Secretary on Infrastructure Financing, UNESCAP",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Trilateral Commission list (August 2010) describes the former opposition leader as \"Special Adviser to the Under Secretary of the United Nations; Executive Secretary UNESCAP on Infrastructure Financing\". Larus Energy's February 2013 update says he \"was recently Special Advisor on Infrastructure Finance to the Executive Director UNESCAP\"."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "Trilateral Commission",
+    "category": "Diplomacy & International Relations",
+    "sources": [
+      "https://www.moneymanagement.com.au/news/people-products/john-hewson-named-chairman-equiti-capital",
+      "https://web.archive.org/web/20110609204715/http://www.trilateral.org/download/file/TC_list_8-10(1).pdf",
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/"
+    ],
+    "role_evidence": {
+      "url": "https://www.moneymanagement.com.au/news/people-products/john-hewson-named-chairman-equiti-capital",
+      "quote": "is a member of the Trilateral Commission",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Commission's own August 2010 membership list includes \"John R. Hewson ... former Leader of the Federal Opposition, Australia\". Money Management (2011) says he \"is a member of the Trilateral Commission\"."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "South Australian Low Carbon Economy Experts Panel",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.indailysa.com.au/news/archive/2015/09/09/state-govt-appoints-hewson-as-climate-change-adviser",
+      "https://www.wheelercentre.com/people/john-hewson",
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/"
+    ],
+    "role_evidence": {
+      "url": "https://www.indailysa.com.au/news/archive/2015/09/09/state-govt-appoints-hewson-as-climate-change-adviser",
+      "quote": "The State Government has appointed economist and former Liberal Party leader John Hewson to advise on reducing carbon emissions in the SA economy.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "start_date": "2015-09",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "InDaily (9 September 2015) reports that the former Liberal leader was appointed by the State Government and joins the \"SA low carbon economy experts\" panel."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "National Standing Committee on Energy and the Environment",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://crawford.anu.edu.au/people/john-hewson-am"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Member, National Standing Committee on Energy and the Environment (Current)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "His ANU Crawford School profile, which identifies the former opposition leader, lists him \"as Member, SteerCo Australian Sustainable Finance Roadmap, National Standing Committee for Energy and the Environment\"."
+    }
+  },
+  {
+    "role": "Member, Steering Committee",
+    "organisation": "Australian Sustainable Finance Roadmap",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://crawford.anu.edu.au/people/john-hewson-am",
+      "https://www.saxton.com.au/speakers/john-hewson",
+      "https://wbcsd.org/news/australia-bcsd-australia-welcomes-the-creation-of-the-australian-sustainable-finance-initiative"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Member, SteerCo, Australian Sustainable Finance Roadmap",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "WBCSD (2 April 2019) says \"The Chair of BCSD Australia, Dr. John Hewson, is part of the steering committee for the Initiative\", whose task was to create the Sustainable Finance Roadmap. His ANU profile lists \"Member, SteerCo Australian Sustainable Finance Roadmap\"."
+    }
+  },
+  {
+    "role": "Ambassador",
+    "organisation": "Women for Election Australia",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://events.humanitix.com.au/host/5b14b9fae15ef3000fe748e6",
+      "https://crawford.anu.edu.au/people/john-hewson-am"
+    ],
+    "role_evidence": {
+      "url": "https://events.humanitix.com.au/host/5b14b9fae15ef3000fe748e6",
+      "quote": "WFEA has recently appointed some high profile Ambassadors, Ann Sherry AO, Anna Bligh AC, Diana Ryall AM, and John Hewson AM to join the team.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Women for Election Australia's host page says it \"recently appointed some high profile Ambassadors\", including John Hewson AM. His ANU profile lists him \"as an Ambassador Women for Election Australia\"."
+    }
+  },
+  {
+    "role": "Columnist",
+    "organisation": "Australian Financial Review",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "https://www.openforum.com.au/?p=3499",
+      "https://web.archive.org/web/20160228103849/http://pulsehealth.net.au/files/080930-Annual-Report-2008.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.transparencytaskforce.org/ambasador/john-hewson/",
+      "quote": "Regular Columnist Australian Financial Review (more than 15 years)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "john-hewson",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "His February 2009 Open Forum biography, which identifies the former Liberal leader, says he \"writes a regular opinion column for the Australian Financial Review\". Pulse Health's 2008 annual report says he \"writes a regular column in the Australian Financial Review\"."
+    }
+  },
+  {
+    "role": "Member, Standing Committee",
+    "organisation": "Synod of the Anglican Diocese of Sydney",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://anglican.org.au/wp-content/uploads/2019/05/2014-Book-6-Information-for-Synod-Members.pdf",
+      "https://synod.sydneyanglicans.net/s/sfsites/c/sfc/servlet.shepherd/document/download/069RF00000p2BiAYAU"
+    ],
+    "role_evidence": {
+      "url": "https://anglican.org.au/wp-content/uploads/2019/05/2014-Book-6-Information-for-Synod-Members.pdf",
+      "quote": "Karin first joined the Sydney Standing Committee in 1993 has served on many bodies in the Anglican Church including the Sydney Synod, General Synod and the Social Issues Committee.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "karin-sowada",
+    "start_date": "1993",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The 2014 General Synod Book 6 member profile (CEO, Anglican Deaconess Ministries, married to Armon Hicks; matches the former senator) states 'Karin first joined the Sydney Standing Committee in 1993'. The Standing Committee's 2026 annual report (54th Synod, Book 1) lists Dr Karin Sowada among laypersons elected by South Sydney Regional Electors as at 30 June 2026. Service between 1993 and 2026 may not have been continuous. Distinct from the existing General Synod Standing Committee entry."
+    }
+  },
+  {
+    "role": "Deputy Chair of Committee",
+    "organisation": "Synod of the Anglican Diocese of Sydney",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://synod.sydneyanglicans.net/s/sfsites/c/sfc/servlet.shepherd/document/download/069Ol00000MaTMzIAN"
+    ],
+    "role_evidence": {
+      "url": "https://synod.sydneyanglicans.net/s/sfsites/c/sfc/servlet.shepherd/document/download/069Ol00000MaTMzIAN",
+      "quote": "Deputy Chair or Deputy Chairs of Committee: Canon Phillip Colgan Mr Michael Easton Dr Karin Sowada",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "karin-sowada",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Diocese of Sydney's list of officers appointed at the first session of the 53rd Synod (2023, 2024 and 2025) names 'Deputy Chair or Deputy Chairs of Committee: Canon Phillip Colgan, Mr Michael Easton, Dr Karin Sowada', a three-year office. Same person as the Sydney lay Synod member profiled in General Synod's 2014 Book 6. The start date is left unset: a search result summary of a General Synod profile gave 2011, but that PDF now returns 404 and could not be read."
+    }
+  },
+  {
+    "role": "Member, Family Violence Working Group",
+    "organisation": "General Synod of the Anglican Church of Australia",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://anglican.org.au/wp-content/uploads/2022/03/8-GS18-2022-report-Family-Violence-Working-Group.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://anglican.org.au/wp-content/uploads/2022/03/8-GS18-2022-report-Family-Violence-Working-Group.pdf",
+      "quote": "On December 2017, the Primate appointed the Reverend Tracy Lauersen as Convenor of the group, followed by the appointment of Dr Karin Sowada, the Right Reverend Genieve Blackwell, the Reverend Scott Holmes, the Reverend Canon Sandy Grant and Dr Naomi Priest as members of the group.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "karin-sowada",
+    "end_date": "2022",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The working group's own report to the 18th General Synod lists Dr Karin Sowada under Membership and says the Primate appointed Rev Tracy Lauersen as Convenor in December 2017, 'followed by the appointment of Dr Karin Sowada ... as members of the group', for a term concluding after the 18th General Synod (May 2022). The report also identifies her as 'Sydney, member of General Synod Standing Committee'. The exact date of her own appointment is not given, so the start date is left unset."
+    }
+  },
+  {
+    "role": "Chair, Nomination and Appointments Committee",
+    "organisation": "General Synod of the Anglican Church of Australia",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://anglican.org.au/wp-content/uploads/2026/07/Book-2-Standing-Committee-Report-for-Portal.pdf",
+      "https://anglican.org.au/wp-content/uploads/2022/05/Book-2-Standing-Committee-Report-2.pdf",
+      "https://anglican.org.au/governance/standing-committee/nominations-and-appointments-committee/"
+    ],
+    "role_evidence": {
+      "url": "https://anglican.org.au/wp-content/uploads/2026/07/Book-2-Standing-Committee-Report-for-Portal.pdf",
+      "quote": "Nomination and Appointments Committee Dr Karin Sowada (Chair)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "karin-sowada",
+    "end_date": "2026",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Standing Committee report to the 19th General Synod (August 2026) lists 'Nomination and Appointments Committee: Dr Karin Sowada (Chair)'. The 2022 report lists her as a member without the chair title, so the start date is unknown. The committee's current page on anglican.org.au names Ven Canon Arthur Copeman as Chair and no longer lists her, so the end date is set to 2026."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Audit Quality Review Board",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://aphref.aph.gov.au/house/committee/laca/constitutionalreform/bios/lavarch.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://aphref.aph.gov.au/house/committee/laca/constitutionalreform/bios/lavarch.pdf",
+      "quote": "Director, Audit Quality Review Board (AQRB), which monitors processes by which audit firms seek to ensure their compliance with professional standards and legal obligations regarding independence and audit quality with respect to financial audits of publicly-listed companies.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "michael-lavarch",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The biography of Lavarch published by the House of Representatives Legal and Constitutional Affairs Committee (aph.gov.au) lists, under directorships he 'holds', 'Director, Audit Quality Review Board (AQRB), which monitors processes by which audit firms seek to ensure their compliance with professional standards'. It identifies him as the former Attorney-General and was written while he was QUT dean (from March 2004), so the role is post-parliamentary. Two searches for an independent AQRB source found nothing, and his later CV omits the role."
+    }
+  },
+  {
+    "role": "Board Member",
+    "organisation": "Interim Truth and Treaty Body (Queensland)",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://web.archive.org/web/2025id_/https://documents.parliament.qld.gov.au/com/CSSC-0A12/PTB2022-AE18/Transcript%20-%2013%20March%202023%20-%20CSC%20-%20Hearing%20-%20Inquiry%20into%20the%20Path%20to%20Treaty%20Bill%202023.pdf",
+      "https://documents.parliament.qld.gov.au/com/CSSC-0A12/PTB2022-AE18/Transcript%20-%2013%20March%202023%20-%20CSC%20-%20Hearing%20-%20Inquiry%20into%20the%20Path%20to%20Treaty%20Bill%202023.pdf",
+      "https://documents.parliament.qld.gov.au/com/CSSC-0A12/PTB2022-AE18/17%20April%202023_%20Final%20Public%20Hearing%20-%20Inquiry%20into%20the%20Path%20to%20Treaty%20Bill%202023.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/2025id_/https://documents.parliament.qld.gov.au/com/CSSC-0A12/PTB2022-AE18/Transcript%20-%2013%20March%202023%20-%20CSC%20-%20Hearing%20-%20Inquiry%20into%20the%20Path%20to%20Treaty%20Bill%202023.pdf",
+      "quote": "LAVARCH, Professor Michael, Board Member and Chair of the Legal Advisory Committee, Interim Truth and Treaty Body",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "michael-lavarch",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Queensland Parliament's Community Support and Services Committee transcript of 13 March 2023 (archive copy; the live URL returned 504) lists 'LAVARCH, Professor Michael, Board Member and Chair of the Legal Advisory Committee, Interim Truth and Treaty Body'. The committee's 17 April 2023 transcript lists 'LAVARCH, Emeritus Professor Michael AO, Board Member, Interim Truth and Treaty Body' and the chair calls him 'Emeritus Professor the Hon. Michael Lavarch AO, board member'. Separate body from the existing Eminent Panel and Treaty Advancement Committee entries."
+    }
+  },
+  {
+    "role": "Chair, Legal Advisory Committee",
+    "organisation": "Interim Truth and Treaty Body (Queensland)",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://web.archive.org/web/2025id_/https://documents.parliament.qld.gov.au/com/CSSC-0A12/PTB2022-AE18/Transcript%20-%2013%20March%202023%20-%20CSC%20-%20Hearing%20-%20Inquiry%20into%20the%20Path%20to%20Treaty%20Bill%202023.pdf",
+      "https://documents.parliament.qld.gov.au/com/CSSC-0A12/PTB2022-AE18/Transcript%20-%2013%20March%202023%20-%20CSC%20-%20Hearing%20-%20Inquiry%20into%20the%20Path%20to%20Treaty%20Bill%202023.pdf",
+      "https://documents.parliament.qld.gov.au/com/CSSC-0A12/PTB2022-AE18/submissions/00000021.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/2025id_/https://documents.parliament.qld.gov.au/com/CSSC-0A12/PTB2022-AE18/Transcript%20-%2013%20March%202023%20-%20CSC%20-%20Hearing%20-%20Inquiry%20into%20the%20Path%20to%20Treaty%20Bill%202023.pdf",
+      "quote": "LAVARCH, Professor Michael, Board Member and Chair of the Legal Advisory Committee, Interim Truth and Treaty Body",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "michael-lavarch",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The 13 March 2023 Queensland Parliament transcript lists him as 'Board Member and Chair of the Legal Advisory Committee, Interim Truth and Treaty Body'. The body's own submission on the Path to Treaty Bill is signed 'Professor Michael Lavarch AO, Chair, Legal Advisory Committee, ITTB'. A distinct position from the board seat. Both were read in archive copies because the live parliament URLs returned 504."
+    }
+  },
+  {
+    "role": "Deputy Chief Commissioner",
+    "organisation": "Australian Skills Quality Authority",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://thepienews.com/news/australian-intled-welcomes-regulatory-commissioners/",
+      "https://aiec.idp.com/uploads/pdf/PDFs%20AIEC%202017/AIEC2017_22A_1247_Michael_Lavarch.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://thepienews.com/news/australian-intled-welcomes-regulatory-commissioners/",
+      "quote": "Rice replaces Michael Lavarch who served as ASQA's deputy commissioner and commissioner over his six-year tenure.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "michael-lavarch",
+    "end_date": "2018-04",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "His slides for the Australian International Education Conference, 12 October 2017, are headed 'Prof. the Hon. Michael Lavarch AO, Deputy Chief Commissioner and Commissioner, Risk Intelligence and Regulatory Support'. The PIE News article carries the cited quote, saying he 'served as ASQA's deputy commissioner and commissioner over his six-year tenure'. The deputy chief post is a different position from the existing Commissioner entry. ASQA's own 2018 announcement of his successor appeared in search results but could not be opened."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "Consultative Group on Constitutional Change",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.michaellavarch.com/",
+      "https://www.michaellavarch.com/wp-content/uploads/2018/08/Michael-Lavarch-CV.pdf",
+      "https://hansard.act.gov.au/hansard/5th-assembly/2003/HTML/week11/3909.htm",
+      "https://aphref.aph.gov.au/house/committee/laca/constitutionalreform/bios/lavarch.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.michaellavarch.com/",
+      "quote": "Member, Prime Minister’s Consultative Group on Constitutional Change",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "michael-lavarch",
+    "start_date": "2003",
+    "end_date": "2004",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ACT Hansard (2003) describes 'a consultative group on constitutional change, consisting of a leading constitutional academic, Jack Richardson, and two former federal attorneys-generals, Mr Lavarch from the Labor Party and Mr Brown from the Liberal Party'. The aph.gov.au biography says 'in 2003 he was appointed by Prime Minister Howard to an expert panel' on conflicts between the houses. The quote is on michaellavarch.com, and his CV says the group reported in January 2004."
+    }
+  },
+  {
+    "role": "Elected Delegate",
+    "organisation": "1998 Australian Constitutional Convention",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.michaellavarch.com/wp-content/uploads/2018/08/Michael-Lavarch-CV.pdf",
+      "https://aphref.aph.gov.au/house/committee/laca/constitutionalreform/bios/lavarch.pdf",
+      "https://www.aec.gov.au/elections/constitutional_convention/files/report.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.michaellavarch.com/wp-content/uploads/2018/08/Michael-Lavarch-CV.pdf",
+      "quote": "I was elected to the convention as a delegate from Queensland.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "michael-lavarch",
+    "start_date": "1998-02",
+    "end_date": "1998-02",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The AEC's 1997 Constitutional Convention Election Report lists 'Michael LAVARCH, Australian Republican Movement' among the elected Queensland delegates. The aph.gov.au biography of the former Attorney-General says he was 'an elected delegate from Queensland to the 1998 National Constitutional Convention'. The quote is in his CV. This was an elected seat, consistent with the delegate entries already on the site."
+    }
+  },
+  {
+    "role": "Reviewer",
+    "organisation": "Migration Review Tribunal and Refugee Review Tribunal",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.michaellavarch.com/wp-content/uploads/2018/08/Michael-Lavarch-CV.pdf",
+      "https://web.archive.org/web/2025id_/https://www.aat.gov.au/aat/files/MRDAnnualReports/ar1112/part-1.html",
+      "https://www.aat.gov.au/aat/files/MRDAnnualReports/ar1112/part-1.html"
+    ],
+    "role_evidence": {
+      "url": "https://www.michaellavarch.com/wp-content/uploads/2018/08/Michael-Lavarch-CV.pdf",
+      "quote": "In late 2011 I was invited by the Minister for Immigration and Citizenship to undertake a review of the Migration Review Tribunal and the Refugee Review Tribunal.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "michael-lavarch",
+    "start_date": "2011",
+    "end_date": "2012",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The MRT-RRT Annual Report 2011-12, Principal Member's report (archive copy; the live page did not show the text) says 'Professor the Hon Michael Lavarch, AO was commissioned to investigate possible ways to reduce the tribunals' on-hand caseload (the Lavarch Review)' and that the Minister agreed to implement the recommendations. The quote is in his CV. A commissioned review running from late 2011 into 2012."
+    }
+  },
+  {
+    "role": "Independent Reviewer",
+    "organisation": "Australian Labor Party (NSW Branch)",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://thenewdaily.com.au/news/state/nsw/2019/10/13/nsw-labour-sweeping-review-lavarch",
+      "https://theconversation.com/labor-announces-inquiry-by-former-attorney-general-lavarch-into-scandal-ridden-nsw-head-office-125209",
+      "https://jodieharrison.com.au/news/latest-news/jodie-heartened-by-lavarch-review-into-the-nsw-labor-head-office/",
+      "https://d3n8a8pro7vhmx.cloudfront.net/nswlabor/pages/12952/attachments/original/1575588789/Lavarch_Review_-_Interim_Report."
+    ],
+    "role_evidence": {
+      "url": "https://thenewdaily.com.au/news/state/nsw/2019/10/13/nsw-labour-sweeping-review-lavarch",
+      "quote": "The review will be conducted by Professor Michael Lavarch, a former federal attorney-general who served under then-prime minister Paul Keating.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "michael-lavarch",
+    "start_date": "2019-10",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The New Daily, 13 October 2019, carries the quote: 'The review will be conducted by Professor Michael Lavarch, a former federal attorney-general'. The Conversation says the same. The review's interim report, dated 4 December 2019, names him as author with Dr Stephen Mills and reproduces Labor's announcement of his 'appointment ... to lead the review'. No final report was found, so no end date is given."
+    }
+  },
+  {
+    "role": "Fellow",
+    "organisation": "Australian Academy of Law",
+    "category": "Legal & Judicial",
+    "sources": [
+      "https://www.michaellavarch.com/wp-content/uploads/2018/08/Michael-Lavarch-CV.pdf",
+      "https://www.michaellavarch.com/",
+      "https://academyoflaw.org.au/Sys/PublicProfile/35294455"
+    ],
+    "role_evidence": {
+      "url": "https://www.michaellavarch.com/wp-content/uploads/2018/08/Michael-Lavarch-CV.pdf",
+      "quote": "In 2007 I was appointed as an ex officio Fellow of the Australian Academy of Law (AAL).",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "michael-lavarch",
+    "start_date": "2007",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Australian Academy of Law's own member profile for 'Michael Lavarch AO', 'formerly Commonwealth Attorney-General', gives 'Membership level: Fellow'. His CV carries the quote and the 2007 appointment date."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "Council of Australian Law Deans",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.michaellavarch.com/wp-content/uploads/2018/08/Michael-Lavarch-CV.pdf",
+      "https://www.michaellavarch.com/",
+      "https://theconversation.com/profiles/michael-lavarch-5167"
+    ],
+    "role_evidence": {
+      "url": "https://www.michaellavarch.com/wp-content/uploads/2018/08/Michael-Lavarch-CV.pdf",
+      "quote": "Member, Council of Australian Law Deans (CALD)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "michael-lavarch",
+    "start_date": "2004",
+    "end_date": "2012",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "His Conversation profile, which identifies him as QUT Executive Dean of Law and a former MP, lists him as 'Executive Member of the Council of Australian Law Deans'. His CV carries the quote with the dates 2004-2012, matching his term as dean. General membership is a different position from the existing entry for chairing the Council's Standing Committee on Legal Practice."
+    }
+  },
+  {
+    "role": "Member, Advisory Committee",
+    "organisation": "Review of Legal Education and Training in Victoria",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://aphref.aph.gov.au/house/committee/laca/constitutionalreform/bios/lavarch.pdf",
+      "https://www.lawyersweekly.com.au/news/1653-hulls-announces-legal-education-review"
+    ],
+    "role_evidence": {
+      "url": "https://aphref.aph.gov.au/house/committee/laca/constitutionalreform/bios/lavarch.pdf",
+      "quote": "Member of the Advisory Committee reviewing legal education and training in Victoria;",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "michael-lavarch",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The aph.gov.au committee biography of the former Attorney-General lists 'Member of the Advisory Committee reviewing legal education and training in Victoria'. Lawyers Weekly confirms the review: Susan Campbell 'and the advisory committee' were to report to Attorney-General Hulls by July 2006, which places the role after parliament. Lawyers Weekly does not name the committee members."
+    }
+  },
+  {
+    "role": "Founding Member",
+    "organisation": "Law Opportunity Foundation Limited",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://aphref.aph.gov.au/house/committee/laca/constitutionalreform/bios/lavarch.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://aphref.aph.gov.au/house/committee/laca/constitutionalreform/bios/lavarch.pdf",
+      "quote": "Founding member of the Law Opportunity Foundation Limited.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "michael-lavarch"
+  },
+  {
+    "role": "Director",
+    "organisation": "Lavarch Productions",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://www.michaellavarch.com/wp-content/uploads/2018/08/Michael-Lavarch-CV.pdf",
+      "https://www.wheelercentre.com/people/michael-lavarch/",
+      "https://www.michaellavarch.com/"
+    ],
+    "role_evidence": {
+      "url": "https://www.michaellavarch.com/wp-content/uploads/2018/08/Michael-Lavarch-CV.pdf",
+      "quote": "Director, Lavarch Productions",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "michael-lavarch"
+  },
+  {
+    "role": "Member, Transition Team for Director-General elect Gro Harlem Brundtland",
+    "organisation": "World Health Organization",
+    "category": "Diplomacy & International Relations",
+    "sources": [
+      "https://www.harmreductionaustralia.org.au/neal-blewett/",
+      "https://lakartidningen.se/digitala-arkivet/digitala-arkivet-1998/fortruppen-har-berett-marken-for-gro-harlem-brundtland-stora-forvantningar-pa-wh/"
+    ],
+    "role_evidence": {
+      "url": "https://www.harmreductionaustralia.org.au/neal-blewett/",
+      "quote": "From 1994-98 he was Australian High Commissioner in London, and during that time served on the Executive Board of the WHO, and in 1988 was a member of the transition team for Gro Harlem Bruntland, Director-General elect of the WHO.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "neal-blewett",
+    "start_date": "1998",
+    "end_date": "1998",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Läkartidningen (Swedish Medical Association journal, July 1998) reports on Brundtland's 'förtrupp (transition team)' in Geneva and names 'Neal Blewett från Australien' among the five people coordinating its working groups alongside the secretariat. The Harm Reduction Australia bio, which identifies him as the former Bonython MP and Health Minister, states he 'was a member of the transition team for Gro Harlem Bruntland, Director-General elect of the WHO'. The bio's '1988' is a typo for 1998: Brundtland was nominated in January 1998 and took office on 21 July 1998. This is separate from his existing WHO Executive Board entry."
+    }
+  },
+  {
+    "role": "Spokesperson",
+    "organisation": "Stallholders and Traders Action Group (Queen Victoria Market)",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.3aw.com.au/?p=1160",
+      "https://www.cbdnews.com.au/stag-ups-the-ante/",
+      "https://web.archive.org/web/2023/https://philcleary.com.au/"
+    ],
+    "role_evidence": {
+      "url": "https://www.3aw.com.au/?p=1160",
+      "quote": "Spokesman for the Stallholders and Traders Action Group, Phil Cleary, told Tom Elliott that the traders do want the market to be refurbished but not as the Lord Mayor has proposed.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "philip-cleary",
+    "start_date": "2016",
+    "end_date": "2019",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "3AW (5 March 2017) calls him 'Spokesman for the Stallholders and Traders Action Group, Phil Cleary'; the quote is on the page. CBD News (24 April 2019) has 'Spokesperson Phil Cleary told CBD News, the group had recently incorporated'. Neither mentions parliament, but his own site, which describes him as a former independent member of the Australian Parliament, says 'Between 2016 and 2019 he was the spokesperson for the campaign that stopped a proposed destructive excavation at the Queen Victoria Market'. That also supports the dates."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Real Republic Group",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://web.archive.org/web/20160731115503/http://www.abc.net.au/pm/stories/s62609.htm",
+      "https://greenleft.org.au/node/26096"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20160731115503/http://www.abc.net.au/pm/stories/s62609.htm",
+      "quote": "The director of the Real Republic Group, Phil Cleary, talking to Elizabeth Jackson.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "philip-cleary",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The ABC PM transcript of 27 October 1999 twice calls him 'the director of the Real Republic Group, Phil Cleary'; the quote is on the page. Green Left (17 February 1999) settles identity: it names 'former federal independent MPs Ted Mack and Phil Cleary' and says 'Cleary and Mack have formed a group, Real Republic (RR), to campaign for a no vote'. It gives Mack as chairperson, which is consistent with Cleary being director."
+    }
+  },
+  {
+    "role": "Elected Delegate",
+    "organisation": "1998 Australian Constitutional Convention",
+    "category": "Politics, Campaigning & Party Operations",
+    "sources": [
+      "https://www.greenleft.org.au/node/24267",
+      "https://www.aec.gov.au/elections/constitutional_convention/files/report.pdf",
+      "https://en.wikipedia.org/wiki/Phil_Cleary",
+      "https://en.wikipedia.org/wiki/1998_Australian_Constitutional_Convention"
+    ],
+    "role_evidence": {
+      "url": "https://www.greenleft.org.au/node/24267",
+      "quote": "Just Republic candidate Pat O'Shane and Independent Australia delegate Phil Cleary were outspoken against the exclusion of a model with a directly elected president from the promised referendum.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "philip-cleary",
+    "start_date": "1998-02-02",
+    "end_date": "1998-02-13",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The AEC's 1997 Constitutional Convention Election Report lists 'Phil CLEARY (Ungrouped) Phil Cleary - Independent Australia' for Victoria under 'Elected Delegates (listed in order of election)'. The Green Left quote calling him 'Independent Australia delegate Phil Cleary' is on the page. Neither source mentions his time in parliament; Wikipedia's article on the former MP for Wills gives his later party as Independent Australia and categorises him as a 1998 Convention delegate. He left parliament in March 1996, and the convention ran 2-13 February 1998."
+    }
+  },
+  {
+    "role": "Junior Coach",
+    "organisation": "West Coburg Football Club",
+    "category": "Arts, Culture & Sport",
+    "sources": ["https://www.platinumspeakers.com.au/speaker/phil-cleary/"],
+    "role_evidence": {
+      "url": "https://www.platinumspeakers.com.au/speaker/phil-cleary/",
+      "quote": "In 2008 he coached West Coburg’s under 16 team to a premiership and in 2011 coached the under 18s to a further premiership, in teams which produced AFL players Brandon Ellis and Adam Saad.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "philip-cleary"
+  },
+  {
+    "role": "Acting Under Secretary General, Humanitarian Values and Diplomacy",
+    "organisation": "International Federation of Red Cross and Red Crescent Societies",
+    "category": "Diplomacy & International Relations",
+    "sources": [
+      "https://www.aies.net.au/content/media/ner/national_emergency_response_vol_26_iss_3_winter_13.pdf",
+      "https://www.roberttickner.com/about"
+    ],
+    "role_evidence": {
+      "url": "https://www.aies.net.au/content/media/ner/national_emergency_response_vol_26_iss_3_winter_13.pdf",
+      "quote": "In 2012, Robert was seconded to the International Federation of Red Cross and Red Crescent Societies in Geneva to act as Under Secretary General for Humanitarian Values and Diplomacy.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "robert-tickner",
+    "start_date": "2012",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The author bio in the Australian Institute of Emergency Services journal (National Emergency Response, vol. 26 no. 3, winter 2013) contains the quote verbatim: 'In 2012, Robert was seconded to the International Federation of Red Cross and Red Crescent Societies in Geneva to act as Under Secretary General for Humanitarian Values and Diplomacy.' The same bio identifies him as the former federal Minister for Aboriginal and Torres Strait Islander Affairs. His own site corroborates two separate terms: he 'twice served as Under Secretary General ... returning to Australia from the second secondment in 2016'. This is the first secondment, with a different portfolio from the existing 'Acting Under Secretary General, Partnerships' entry that ended in 2016, so it is not a duplicate. No source found gives an end date."
+    }
+  },
+  {
+    "role": "State Recovery Controller, Wooroloo Bushfire",
+    "organisation": "Government of Western Australia",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://news.dfes.wa.gov.au/media-releases-feature-stories/recovery-begins-for-the-perth-hills-bushfires",
+      "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/New-Chair-appointed-to-State-Emergency-Management-Committee-20231027",
+      "https://dfes.wa.gov.au/annualreport2021/wooroloo-bushfire/",
+      "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf",
+      "https://www.dfes.wa.gov.au/documents/Wooroloo_Bushfire_Recovery_Newsletter_November2021.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://news.dfes.wa.gov.au/media-releases-feature-stories/recovery-begins-for-the-perth-hills-bushfires",
+      "quote": "The State Recovery Coordination Group is comprised of State and Local Government representatives and not-for-profit organisations, with Dr Ron Edwards appointed as the State Recovery Controller.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "ronald-edwards",
+    "start_date": "2021-02",
+    "end_date": "2021",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The DFES media release says 'Dr Ron Edwards appointed as the State Recovery Controller' after the February 2021 Wooroloo bushfire. The Governor-General's Australia Day 2026 Honours List media notes, entry for Dr Ronald Frederick Edwards (which also lists 'Member for Stirling, Western Australia, 1983-1993') lists 'State Recovery Controller, Aftermath of Wooroloo Bushfire, Western Australia, 2021'. The DFES November 2021 recovery newsletter says he 'has finished his term as State Recovery Controller', which supports the 2021 end date."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "Australian Social Inclusion Board",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf",
+      "https://pmtranscripts.pmc.gov.au/node/24489"
+    ],
+    "role_evidence": {
+      "url": "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf",
+      "quote": "Member, Australian Social Inclusion Board, Department of Prime Minister and Cabinet, 2008-early 2010s.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "ronald-edwards",
+    "start_date": "2008",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Australia Day 2026 Honours List media notes, entry for Dr Ronald Frederick Edwards (which also lists 'Member for Stirling, Western Australia, 1983-1993') lists 'Member, Australian Social Inclusion Board, Department of Prime Minister and Cabinet, 2008-early 2010s'. The PM Transcripts page announcing the board's members profiles Dr Ron Edwards and says he 'was a Member of the House of Representatives from 1983-1993'."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Seafood Experience Australia",
+    "category": "Agriculture, Forestry & Fisheries",
+    "sources": [
+      "https://www.perthmint.com/globalassets/assets/documents/annual-reports/the-perth-mint-annual-report-2011-12.pdf",
+      "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.perthmint.com/globalassets/assets/documents/annual-reports/the-perth-mint-annual-report-2011-12.pdf",
+      "quote": "Ron Edwards is Chairman of Seafood Experience Australia, the promotion arm of the Australian seafood industry.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "ronald-edwards",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Perth Mint 2011-12 annual report's director biography says 'Ron Edwards is Chairman of Seafood Experience Australia, the promotion arm of the Australian seafood industry', and the same biography says he was formerly 'the Member for Stirling in the Federal Parliament'. The Governor-General's 2026 honours notes list 'Former Chair, Seafood Experience Australia'."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Rock Lobster Industry Advisory Committee",
+    "category": "Agriculture, Forestry & Fisheries",
+    "sources": [
+      "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf",
+      "quote": "Chair, Rock Lobster Industry Advisory Committee, 2014-2020.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "ronald-edwards",
+    "start_date": "2014",
+    "end_date": "2020"
+  },
+  {
+    "role": "Board Member",
+    "organisation": "Australian Landcare Council",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "https://www.perthmint.com/globalassets/assets/documents/annual-reports/the-perth-mint-annual-report-2012-13.pdf",
+      "https://www.perthmint.com/globalassets/assets/documents/annual-reports/the-perth-mint-annual-report-2013-14.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.perthmint.com/globalassets/assets/documents/annual-reports/the-perth-mint-annual-report-2012-13.pdf",
+      "quote": "Dr Edwards is a Board Member of the Potato Marketing Corporation and the Australian Landcare Council.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "ronald-edwards"
+  },
+  {
+    "role": "Board Member",
+    "organisation": "Young Lives Matter Foundation, University of Western Australia",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf",
+      "quote": "Board Member, Young Lives Matter Foundation, The University of Western Australia, since 2018.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "ronald-edwards",
+    "start_date": "2018",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Australia Day 2026 Honours List media notes, entry for Dr Ronald Frederick Edwards (which also lists 'Member for Stirling, Western Australia, 1983-1993') lists 'Board Member, Young Lives Matter Foundation, The University of Western Australia, since 2018'. A search for a second source naming him found none."
+    }
+  },
+  {
+    "role": "Non-Executive Director",
+    "organisation": "Youth Focus",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf",
+      "quote": "Non-Executive Director, Youth Focus, 2010s.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "ronald-edwards",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Australia Day 2026 Honours List media notes, entry for Dr Ronald Frederick Edwards (which also lists 'Member for Stirling, Western Australia, 1983-1993') lists 'Non-Executive Director, Youth Focus, 2010s', well after he left parliament. A search for a second source naming him found none."
+    }
+  },
+  {
+    "role": "Board Member",
+    "organisation": "Bizlink",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf",
+      "quote": "Board Member, Bizlink, 1990s.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "ronald-edwards"
+  },
+  {
+    "role": "Director",
+    "organisation": "Australian Council on Smoking and Health",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf",
+      "quote": "Director, Australian Council on Smoking and Health, 1996-2000.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "ronald-edwards",
+    "start_date": "1996",
+    "end_date": "2000",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Australia Day 2026 Honours List media notes, entry for Dr Ronald Frederick Edwards (which also lists 'Member for Stirling, Western Australia, 1983-1993') lists 'Director, Australian Council on Smoking and Health, 1996-2000', after he left parliament. A search for a second source, including ACOSH's own history pages, found none naming him."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Anglican Youth Ministries",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf",
+      "quote": "Former Chair, Anglican Youth Ministries.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "ronald-edwards"
+  },
+  {
+    "role": "Member, COVID-19 response",
+    "organisation": "State Emergency Control Group",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.gg.gov.au/sites/default/files/2026-01/AD26%20-%20Honours%20List%20Media%20Notes%20-%20Order%20of%20Australia%20-%20AM%20Member.pdf",
+      "quote": "Member, COVID-19 response State Emergency Control Group, 2020-2022.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "ronald-edwards",
+    "start_date": "2020",
+    "end_date": "2022",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Governor-General's Australia Day 2026 Honours List media notes, entry for Dr Ronald Frederick Edwards (which also lists 'Member for Stirling, Western Australia, 1983-1993') lists 'Member, COVID-19 response State Emergency Control Group, 2020-2022', separately from his chairing of the State Emergency Management Committee. WA government documents call the body the State Emergency Coordination Group; the SEMC 2020-21 annual report records its meetings but does not name Edwards as a member."
+    }
+  },
+  {
+    "role": "Consultant, resources and seafood industries",
+    "organisation": "Self-employed",
+    "category": "Professional Services & Management Consulting",
+    "sources": [
+      "https://www.perthmint.com/globalassets/assets/documents/annual-reports/the-perth-mint-annual-report-2012-13.pdf",
+      "https://www.perthmint.com/globalassets/assets/documents/annual-reports/the-perth-mint-annual-report-2013-14.pdf",
+      "https://www.perthmint.com/globalassets/assets/documents/annual-reports/the-perth-mint-annual-report-2014-15.pdf",
+      "https://pmtranscripts.pmc.gov.au/node/24489"
+    ],
+    "role_evidence": {
+      "url": "https://www.perthmint.com/globalassets/assets/documents/annual-reports/the-perth-mint-annual-report-2012-13.pdf",
+      "quote": "He also works as a consultant in the resources and seafood industries.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "ronald-edwards",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Perth Mint 2012-13 annual report's director biography says 'He also works as a consultant in the resources and seafood industries', and the same biography says he was formerly 'the Member for Stirling in the Federal Parliament'. The 2011-12, 2013-14 and 2014-15 reports repeat the statement, and the PM Transcripts profile from 2008 says he 'now works as a project consultant in the private sector'."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Thiess Services",
+    "category": "Environment, Climate & Sustainability",
+    "sources": ["https://www.ovations.com.au/speakers/ros-kelly"],
+    "role_evidence": {
+      "url": "https://www.ovations.com.au/speakers/ros-kelly",
+      "quote": "She is also a Director of Thiess Pty Ltd and Thiess Services, Member of the International Council for Normandy Minerals and on the Steering Committee for Environment, Health and Safety for North Ltd.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "roslyn-kelly",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Ovations speaker profile identifies her as the former federal Environment Minister who left politics in 1995 and states 'She is also a Director of Thiess Pty Ltd and Thiess Services' (quote confirmed on the page). Thiess Services is named separately from Thiess Pty Ltd, so this is not the existing Thiess Pty Ltd entry. Ovations is the only source found that names the Thiess Services seat; the NBCF 2005-06 annual report and an ANU biography independently confirm her Thiess Pty Ltd role. Two targeted searches and a check for archived Thiess sites found no board listing or dates for Thiess Services."
+    }
+  },
+  {
+    "role": "Trustee",
+    "organisation": "National Breast Cancer Foundation",
+    "category": "Health, Medical & Aged Care",
+    "sources": [
+      "https://www.womenaustralia.info/biogs/AWE0772b.htm",
+      "https://web.archive.org/web/20070831043716/http://www.nbcf.org.au/content/upload/files/resources/Annual_Report_05-06.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://www.womenaustralia.info/biogs/AWE0772b.htm",
+      "quote": "She is currently on the Board of Trustees of the National Breast Cancer Foundation, a trustee for the World Wide Fund for Nature and a board member of the Westpac Emergency Helicopter Service.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "roslyn-kelly",
+    "start_date": "2003-06",
+    "end_date": "2005-03",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The NBCF 2005-06 annual report profiles 'The Hon Ros Kelly AO', a member of Federal Parliament and former Cabinet Minister, and states 'Ros became a Trustee for the NBCF in June 2003 and Chair in March 2005.' The Australian Women's Register entry (created 27 February 2004) also says she is 'currently on the Board of Trustees of the National Breast Cancer Foundation' (quote confirmed on the page). The trusteeship preceded the existing Chair entry and is a different position. End date is when she became Chair."
+    }
+  },
+  {
+    "role": "Deputy Chair",
+    "organisation": "NSW Ministerial Advisory Committee on Ageing",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://web.archive.org/web/20040827054751/http://www.maca.nsw.gov.au/free.htm",
+      "https://web.archive.org/web/20060819124539/http://www.maca.nsw.gov.au/pdf/halfyearlyreportjuly-dec05.pdf",
+      "https://web.archive.org/web/20060819124605/http://www.maca.nsw.gov.au/pdf/halfyearlyreportdec04.pdf",
+      "https://web.archive.org/web/20060819125029/http://www.maca.nsw.gov.au/pdf/halfyearlyreportjuly2003.pdf",
+      "https://web.archive.org/web/20190531103711/https://www.aph.gov.au/~/media/wopapub/senate/committee/superannuation_ctte/completed_inquiries/2002_04/retirement/report/app02_pdf.ashx"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20040827054751/http://www.maca.nsw.gov.au/free.htm",
+      "quote": "Ross Free, is our Deputy Chair and a former minister in the Federal Parliament, holding portfolios ranging from Schools, Science and Technology as well as Minister assisting the Treasurer and Minister assisting the Prime Minister.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "ross-free",
+    "start_date": "2003",
+    "end_date": "2005",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The committee's own archived bio page (maca.nsw.gov.au/free.htm) contains the quote: \"Ross Free, is our Deputy Chair and a former minister in the Federal Parliament, holding portfolios ranging from Schools, Science and Technology...\", which identifies the former Member for Lindsay. The July 2003 report lists \"The Hon Ross Free (Deputy Chairperson)\", the 2004 and 2005 meeting tables list him as Deputy Chair, and the July-December 2005 report thanks outgoing member \"the Hon Ross Free who was Deputy Chair, also for three years\". The Senate committee's hearing list for 5 May 2003 also names him as Deputy Chair of the NSW Committee on Ageing. Dates 2003 to 2005 fit: Heather Johnson was Deputy Chair in the 2002 report."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "NSW Ministerial Advisory Committee on Ageing",
+    "category": "Government, Public Administration & Civil Service",
+    "sources": [
+      "https://web.archive.org/web/20060819124044/http://www.maca.nsw.gov.au/pdf/annualreport2002.pdf",
+      "https://web.archive.org/web/20040827054751/http://www.maca.nsw.gov.au/free.htm"
+    ],
+    "role_evidence": {
+      "url": "https://web.archive.org/web/20060819124044/http://www.maca.nsw.gov.au/pdf/annualreport2002.pdf",
+      "quote": "MEMBERS The Hon Eric Bedford Ms Raeleen Berriman Mrs Nan Bosler Mr Harry Collins Mr John Cormack The Hon Ross Free",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "ross-free",
+    "end_date": "2003",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The committee's Report for 2002 lists \"The Hon Ross Free\" under MEMBERS with 8 meetings attended, and names Heather Johnson as Deputy Chair, so he was an ordinary member that year. The quote matches the report's member column. The report gives no biography; the committee's own bio page (added as a source) identifies the same Ross Free as the former federal minister for Schools, Science and Technology. He was Deputy Chair by May 2003, which supports the 2003 end date. No start date was found in the sources checked."
+    }
+  },
+  {
+    "role": "Special Envoy for Australia's United Nations Security Council Candidature",
+    "organisation": "Australian Government",
+    "category": "Diplomacy & International Relations",
+    "sources": [
+      "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22chamber/hansards/1995-12-01/0330%22",
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0102.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22chamber/hansards/1995-12-01/0330%22",
+      "quote": "In his capacity as Special Envoy for Australia's Security Council candidature, Stephen Loosley was overseas for 12 days",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "start_date": "1995",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Senate Hansard, 1 Dec 1995 (QoN 2597): Gareth Evans answers on Loosley's 12 days overseas 'In his capacity as Special Envoy for Australia's Security Council candidature', after he left the Senate. ASPI's 2001-02 annual report also says he was appointed an Ambassador for the UN Security Council election."
+    }
+  },
+  {
+    "role": "Member",
+    "organisation": "Community Consultation Team, Defence White Paper 2000",
+    "category": "Defence & Military and Security",
+    "sources": [
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0405.pdf",
+      "https://aph.gov.au/binaries/hansard/joint/commttee/j4023.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0405.pdf",
+      "quote": "In 2000, he was a member of The Government’s Community Consultation Team for the Defence White Paper.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "start_date": "2000",
+    "end_date": "2000",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ASPI annual report 2004-05: 'In 2000, he was a member of The Government's Community Consultation Team for the Defence White Paper.' The joint committee Hansard of 30 June 2000 lists 'LOOSLEY, Mr Stephen, Member, Community Consultation Team'."
+    }
+  },
+  {
+    "role": "Chair",
+    "organisation": "Community Consultation Panel, Defence White Paper 2009",
+    "category": "Defence & Military and Security",
+    "sources": [
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0809.pdf",
+      "https://www.australiandefence.com.au/FFC58590-F806-11DD-8DFE0050568C22C9",
+      "https://danielberinson.blogspot.com/2008/09/defence-white-paper-2008-public.html"
+    ],
+    "role_evidence": {
+      "url": "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0809.pdf",
+      "quote": "served as Chairman of the Community Consultation Team for the 2009 Defence White Paper.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "start_date": "2008",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ASPI annual report 2008-09: 'served as Chairman of the Community Consultation Team for the 2009 Defence White Paper'. Australian Defence Magazine says he was 'appointed Chairman of the Community Consultation Panel for the Defence White Paper'."
+    }
+  },
+  {
+    "role": "Columnist",
+    "organisation": "Sunday Telegraph",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0506.pdf",
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0607.pdf",
+      "https://www.crikey.com.au/2017/04/05/20-more-politicians-who-have-been-paid-by-rupert-murdoch/"
+    ],
+    "role_evidence": {
+      "url": "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0506.pdf",
+      "quote": "He is a columnist for the Sunday Telegraph (Sydney) and the New Zealand Herald (Auckland).",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ASPI annual reports 2005-06 and 2006-07: 'He is a columnist for the Sunday Telegraph (Sydney)'. Crikey also lists him as a paid columnist for the paper. ASPI's 2007-08 report calls him a former columnist."
+    }
+  },
+  {
+    "role": "Columnist",
+    "organisation": "New Zealand Herald",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0506.pdf",
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0607.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0506.pdf",
+      "quote": "He is a columnist for the Sunday Telegraph (Sydney) and the New Zealand Herald (Auckland).",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ASPI annual reports 2005-06 and 2006-07 describe him as a columnist for 'the New Zealand Herald (Auckland)'. ASPI's 2007-08 report calls him a former columnist."
+    }
+  },
+  {
+    "role": "Columnist",
+    "organisation": "The Australian",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0607.pdf",
+      "https://www.crikey.com.au/2017/04/05/20-more-politicians-who-have-been-paid-by-rupert-murdoch/",
+      "https://www.maynereport.com/articles/2023/07/09-1955-4991.html"
+    ],
+    "role_evidence": {
+      "url": "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0607.pdf",
+      "quote": "He is a columnist for the Sunday Telegraph (Sydney), The Australian and the New Zealand Herald (Auckland).",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ASPI annual report 2006-07: 'He is a columnist for the Sunday Telegraph (Sydney), The Australian and the New Zealand Herald (Auckland).' Crikey also lists him as a paid columnist for The Australian. Later ASPI reports say 'occasional contributor'. Separate from the existing book reviewer entry."
+    }
+  },
+  {
+    "role": "Columnist",
+    "organisation": "Sky News Australia",
+    "category": "Media, Communications & Public Relations",
+    "sources": ["https://www.uts.edu.au/for-students/alumni/your-alumni-community/uts-ambassadors"],
+    "role_evidence": {
+      "url": "https://www.uts.edu.au/for-students/alumni/your-alumni-community/uts-ambassadors",
+      "quote": "he authors a regular column on international security for Sky News Australia",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "UTS alumni ambassadors page, in a biography that identifies him as the former senator: 'he authors a regular column on international security for Sky News Australia'. This is the only source found for the column; two searches for the columns themselves returned nothing."
+    }
+  },
+  {
+    "role": "Strategic Adviser",
+    "organisation": "News Corp",
+    "category": "Media, Communications & Public Relations",
+    "sources": [
+      "https://www.crikey.com.au/2017/04/05/20-more-politicians-who-have-been-paid-by-rupert-murdoch/",
+      "https://www.maynereport.com/articles/2023/07/09-1955-4991.html"
+    ],
+    "role_evidence": {
+      "url": "https://www.crikey.com.au/2017/04/05/20-more-politicians-who-have-been-paid-by-rupert-murdoch/",
+      "quote": "former senator and national president of the ALP who has been a paid columnist for The Sunday Telegraph and The Australian , along with a News Corp strategic adviser.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley"
+  },
+  {
+    "role": "Director",
+    "organisation": "Sydney Writers' Festival",
+    "category": "Arts, Culture & Sport",
+    "sources": [
+      "https://www.australiandefence.com.au/FFC58590-F806-11DD-8DFE0050568C22C9",
+      "https://www.uts.edu.au/for-students/current-students/managing-your-course/graduation/speakers-and-speeches/2009-and-older/stephen-loosley",
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0809.pdf",
+      "https://beattiesbookblog.blogspot.com/2008/06/sydney-writers-festival-this-is-stephen.html"
+    ],
+    "role_evidence": {
+      "url": "https://www.australiandefence.com.au/FFC58590-F806-11DD-8DFE0050568C22C9",
+      "quote": "he serves on the boards of the Partnership Executive of the National Rugby League, the Australian-American Leadership Dialogue and the Sydney Writer’s Festival",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Australian Defence Magazine: 'he serves on the boards of ... the Sydney Writer's Festival'. ASPI annual reports 2007-08 and 2008-09 and the UTS graduation speaker page also list him on the festival's board."
+    }
+  },
+  {
+    "role": "Member, Vice-Chancellor's Advisory Committee",
+    "organisation": "University of Wollongong",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0809.pdf",
+      "https://www.australiandefence.com.au/FFC58590-F806-11DD-8DFE0050568C22C9",
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_1314.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0809.pdf",
+      "quote": "Currently, he is the Chairman of the Committee for Sydney and a member of the Vice-Chancellor’s Advisory Committee, University of Wollongong.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ASPI annual report 2008-09: 'a member of the Vice-Chancellor's Advisory Committee, University of Wollongong'. Repeated in ASPI reports from 2007-08 to 2013-14 and in Australian Defence Magazine."
+    }
+  },
+  {
+    "role": "Sydney Advisory Board Member",
+    "organisation": "Salvation Army",
+    "category": "Nonprofit, NGO and Charity",
+    "sources": [
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0910.pdf",
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0809.pdf",
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0708.pdf"
+    ],
+    "role_evidence": {
+      "url": "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_0910.pdf",
+      "quote": "European Australian Business Council (Deputy Chair); Salvation Army Sydney Advisory Board.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ASPI annual reports 2007-08, 2008-09 and 2009-10 list 'Salvation Army Sydney Advisory Board' among his boards. From 2010-11 the reports name the Territorial Advisory Board instead, so this is treated as a separate, earlier seat. The existing Territorial entry starts in 2008, which overlaps with it."
+    }
+  },
+  {
+    "role": "Advisory Board Member",
+    "organisation": "Thales Australia",
+    "category": "Defence & Military and Security",
+    "sources": [
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_1011.pdf",
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_1112.pdf",
+      "https://michaelwest.com.au/stephen-loosley-am/"
+    ],
+    "role_evidence": {
+      "url": "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_1011.pdf",
+      "quote": "the Advisory Boards of Thales Australia and Veolia Australia",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "start_date": "2010",
+    "end_date": "2015",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ASPI annual report 2010-11: serves on 'the Advisory Boards of Thales Australia and Veolia Australia'. Michael West gives 'Member, Thales Advisory Board (2010-2019), including Chair (2015-2019)'. Separate from the existing chair entry."
+    }
+  },
+  {
+    "role": "Advisory Board Member",
+    "organisation": "Veolia Australia and New Zealand",
+    "category": "Environment, Climate & Sustainability",
+    "sources": [
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_1011.pdf",
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_1112.pdf",
+      "https://www.uts.edu.au/for-students/alumni/your-alumni-community/uts-ambassadors",
+      "http://web.archive.org/web/20221206040115/https://www.thalesgroup.com/en/australia-board-directors/stephen-loosley-am"
+    ],
+    "role_evidence": {
+      "url": "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_1011.pdf",
+      "quote": "the Advisory Boards of Thales Australia and Veolia Australia",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ASPI annual reports 2010-11 and 2011-12: 'the Advisory Boards of Thales Australia and Veolia Australia'. His Thales board biography and UTS biography say he served on the advisory board of Veolia (Australia/NZ)."
+    }
+  },
+  {
+    "role": "Advisory Board Member",
+    "organisation": "Crescent Capital Partners",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_1213.pdf",
+      "https://www.uts.edu.au/for-students/alumni/your-alumni-community/uts-ambassadors",
+      "https://blenheimpartners.com/episode-144-stephen-loosley-am/",
+      "http://web.archive.org/web/20221206040115/https://www.thalesgroup.com/en/australia-board-directors/stephen-loosley-am"
+    ],
+    "role_evidence": {
+      "url": "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_1213.pdf",
+      "quote": "the Advisory Boards of Thales Australia and Crescent Capital;",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ASPI annual report 2012-13: 'the Advisory Boards of Thales Australia and Crescent Capital'. His Thales and UTS biographies repeat it, and Blenheim Partners names the firm as Crescent Capital Partners."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "LESL Services Pty Ltd",
+    "category": "Professional Services & Management Consulting",
+    "sources": [
+      "https://www.pmc.gov.au/sites/default/files/foi-logs/FOI-2017-131.pdf",
+      "https://lobbyists.elections.nsw.gov.au/whoisontheregister"
+    ],
+    "role_evidence": {
+      "url": "https://www.pmc.gov.au/sites/default/files/foi-logs/FOI-2017-131.pdf",
+      "quote": "Stephen Loosley Director",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The PM&C lobbyist register release (FOI-2017-131) lists 'LESL Services Pty Ltd (Stephen Loosley)' and gives his position under that entity's ID (1437) as Director. The NSW register lists Stephen Loosley under LESL Services with Minter Ellison as a client; he was Minter Ellison's strategic counsel, which confirms identity."
+    }
+  },
+  {
+    "role": "Director",
+    "organisation": "Cover-More Travel Insurance",
+    "category": "Financial Services and Banking",
+    "sources": [
+      "https://www.uts.edu.au/for-students/alumni/your-alumni-community/uts-ambassadors",
+      "https://s3-ap-southeast-2.amazonaws.com/ad-aspi/2017-07/ASPI-AR_1314.pdf",
+      "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22publications/tabledpapers/2fb241f9-d766-47db-85f1-642f6eeac45d%22",
+      "http://web.archive.org/web/20221206040115/https://www.thalesgroup.com/en/australia-board-directors/stephen-loosley-am"
+    ],
+    "role_evidence": {
+      "url": "https://www.uts.edu.au/for-students/alumni/your-alumni-community/uts-ambassadors",
+      "quote": "He has also served on the Board of CoverMore Travel Insurance (2013-2016)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "start_date": "2013",
+    "end_date": "2016",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "ASPI annual report 2013-14: 'He also serves on the Board of CoverMore Travel Insurance.' The 2014-15 report repeats it. His Thales and UTS biographies give the dates 2013-2016."
+    }
+  },
+  {
+    "role": "Corporate Councillor",
+    "organisation": "Asia Society Australia",
+    "category": "Diplomacy & International Relations",
+    "sources": [
+      "https://www.uts.edu.au/for-students/alumni/your-alumni-community/uts-ambassadors",
+      "http://web.archive.org/web/20221206040115/https://www.thalesgroup.com/en/australia-board-directors/stephen-loosley-am"
+    ],
+    "role_evidence": {
+      "url": "https://www.uts.edu.au/for-students/alumni/your-alumni-community/uts-ambassadors",
+      "quote": "Stephen serves as a Corporate Councillor of the Asia Society (Australia)",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "His Thales Australia board biography and the UTS alumni ambassadors page both say he 'serves as a Corporate Councillor of the Asia Society (Australia)'. Separate from the existing director and deputy chair entries."
+    }
+  },
+  {
+    "role": "Non-Resident Senior Fellow",
+    "organisation": "United States Studies Centre, University of Sydney",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://www.ussc.edu.au/books/the-alliance-at-70/about-the-contributors",
+      "https://www.ussc.edu.au/a-foreign-affair-december-edition-with-stephen-loosley"
+    ],
+    "role_evidence": {
+      "url": "https://www.ussc.edu.au/books/the-alliance-at-70/about-the-contributors",
+      "quote": "Stephen Loosley AM is a Non-Resident Senior Fellow at the United States Studies Centre.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "United States Studies Centre contributor page: 'Stephen Loosley AM is a Non-Resident Senior Fellow at the United States Studies Centre. He was a Senator for New South Wales from 1990 to 1995'. A different title from the existing Visiting Fellow entry."
+    }
+  },
+  {
+    "role": "Governor",
+    "organisation": "American Chamber of Commerce in Australia",
+    "category": "Professional Services & Management Consulting",
+    "sources": ["https://www.uts.edu.au/for-students/alumni/your-alumni-community/uts-ambassadors"],
+    "role_evidence": {
+      "url": "https://www.uts.edu.au/for-students/alumni/your-alumni-community/uts-ambassadors",
+      "quote": "Stephen serves as a Governor of AmCham",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "UTS alumni ambassadors page, in a biography that identifies him as the former senator: 'Stephen serves as a Governor of AmCham'. This is the only source found. The current AmCham Council of Governors page does not name him, and archived copies from 2018 to 2022 did not show a readable list of names."
+    }
+  },
+  {
+    "role": "Alumni Ambassador",
+    "organisation": "University of Technology Sydney",
+    "category": "Education, Academia & Research",
+    "sources": [
+      "https://blenheimpartners.com/episode-144-stephen-loosley-am/",
+      "https://www.uts.edu.au/for-students/alumni/your-alumni-community/uts-ambassadors"
+    ],
+    "role_evidence": {
+      "url": "https://blenheimpartners.com/episode-144-stephen-loosley-am/",
+      "quote": "He is an Ambassador for the University of Technology, Sydney",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "stephen-loosley",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "Blenheim Partners: 'He is an Ambassador for the University of Technology, Sydney'. UTS lists him on its own alumni ambassadors page."
+    }
+  },
+  {
+    "role": "Strategic Advisor to the Board",
+    "organisation": "Biometrics Institute",
+    "category": "Technology (Software, IT & Digital Services)",
+    "sources": [
+      "https://www.biometricsinstitute.org/20-year-anniversary-report-terry-aulich/",
+      "https://www.biometricsinstitute.org/supplier_directory/aulich/"
+    ],
+    "role_evidence": {
+      "url": "https://www.biometricsinstitute.org/20-year-anniversary-report-terry-aulich/",
+      "quote": "As a strategic advisor to the Board in those days, I watched three very important decisions being made.",
+      "accessed": "2026-12-22"
+    },
+    "pollie_slug": "terrence-aulich",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "The Biometrics Institute's own 20-year report page (15 September 2021), signed by Terry Aulich of Aulich & Co., says: \"As a strategic advisor to the Board in those days, I watched three very important decisions being made.\" The Institute's supplier directory page says Aulich & Co is the strategic advisor to the Institute and identifies Terry Aulich as a former Senator, which settles identity. The Institute was founded in 2001, after he left the Senate in 1993. \"In those days\" indicates the role has ended, but no source gives start or end dates. This is a separate position from the existing Chair, Privacy Experts Group entry."
+    }
   }
 ]
