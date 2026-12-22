@@ -13,7 +13,8 @@
 // The archive throttles anonymous saves after a couple of hundred, answering
 // HTTP 520 within a second, the same status it gives for a page it could not
 // capture. A run of failures is therefore read as throttling: the run stops and
-// forgets that streak, so a later run tries those URLs again.
+// forgets that streak, so a later run tries those URLs again. A request that
+// gets no answer at all says nothing about the page, and is never recorded.
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -82,7 +83,12 @@ async function save(url: string): Promise<{ snapshot: string } | { error: string
   return { error: "HTTP 429" };
 }
 
-async function archive(url: string, before: ArchiveOutcome | undefined): Promise<ArchiveOutcome> {
+type Unreachable = { unreachable: string };
+
+async function archive(
+  url: string,
+  before: ArchiveOutcome | undefined,
+): Promise<ArchiveOutcome | Unreachable> {
   const now = new Date();
   const at = now.toISOString();
   const attempts = (before && "attempts" in before ? before.attempts : 0) + 1;
@@ -92,7 +98,7 @@ async function archive(url: string, before: ArchiveOutcome | undefined): Promise
     const saved = await save(url);
     return "snapshot" in saved ? { at, ...saved } : { at, ...saved, attempts };
   } catch (err) {
-    return { at, error: err instanceof Error ? err.message : String(err), attempts };
+    return { unreachable: err instanceof Error ? err.message : String(err) };
   }
 }
 
@@ -123,6 +129,12 @@ async function main() {
       if (!url) break;
       const before = state[url];
       const outcome = await archive(url, before);
+      if ("unreachable" in outcome) {
+        failed++;
+        streak.push([url, before]);
+        console.log(`no answer (${outcome.unreachable}) ${url}`);
+        continue;
+      }
       state[url] = outcome;
       write();
       if ("snapshot" in outcome) {
