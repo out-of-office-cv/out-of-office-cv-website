@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import { GIG_CATEGORIES } from "../src/types";
 import { GigSchema, GigsArraySchema } from "../data/gigs-schema";
+import { loadGigs, loadPollies } from "../src/loaders";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const gigsJsonPath = resolve(__dirname, "../data/gigs.json");
@@ -38,6 +39,16 @@ describe("gigs.json schema validation", () => {
         expect(() => new URL(source)).not.toThrow();
       }
     }
+  });
+
+  it("files every gig under a pollie that exists", () => {
+    const dataDir = resolve(__dirname, "../data");
+    const slugs = new Set(loadPollies(dataDir).map((p) => p.slug));
+    const orphans = loadGigs(dataDir)
+      .filter((g) => !slugs.has(g.pollie_slug))
+      .map((g) => `${g.pollie_slug}: ${g.role}, ${g.organisation}`);
+
+    expect(orphans).toEqual([]);
   });
 
   it("has valid category values", () => {

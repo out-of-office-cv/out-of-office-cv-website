@@ -10452,8 +10452,17 @@
     "role": "Managing Director",
     "organisation": "Grandview Innovations Pty Ltd",
     "category": "Professional Services & Management Consulting",
-    "sources": ["https://www.linkedin.com/in/gavan-o-connor-56301b59/"],
-    "pollie_slug": "gavan-oconnor"
+    "sources": [
+      "https://www.linkedin.com/in/gavan-o-connor-56301b59/",
+      "https://au.linkedin.com/in/gavan-o-connor-56301b59",
+      "https://abr.business.gov.au/ABN/View?abn=90131199589"
+    ],
+    "pollie_slug": "gavan-oconnor",
+    "verification": {
+      "decision": "verified",
+      "by": "claude",
+      "note": "LinkedIn profile (gavan-o-connor-56301b59) title names him Managing Director of Grandview Innovations Pty Ltd; indexed profile content lists Federal Member for Corio, Shadow Minister for Agriculture and Monash study, matching the former MP and ruling out a namesake. ABN Lookup confirms Grandview Innovations Pty Ltd (ABN 90 131 199 589) as an active company at North Geelong (adjoining Corio), registered May 2008 shortly after he left parliament."
+    }
   },
   {
     "role": "Founder and Principal",
@@ -13247,7 +13256,9 @@
       "https://www.qamh.org.au/team/cathy-otoole/",
       "https://www.qamh.org.au/members-events/category/member-events/",
       "https://www.qamh.org.au/wp-content/uploads/2025/08/QAMH-Annual-Report-2023_website-issue.pdf",
-      "https://www.qamh.org.au/wp-content/uploads/2026/11/2025-2026-ANNUAL-REPORT-Website-Final.pdf"
+      "https://www.qamh.org.au/wp-content/uploads/2026/11/2025-2026-ANNUAL-REPORT-Website-Final.pdf",
+      "https://www.qamh.org.au/wp-content/uploads/2025/08/QAMH-2024-Annual-Report-website-file.pdf",
+      "https://www.qamh.org.au/cathy-otoole/"
     ],
     "role_evidence": {
       "url": "https://www.qamh.org.au/wp-content/uploads/2025/08/QAMH-Annual-Report-2023_website-issue.pdf",
@@ -17772,147 +17783,6 @@
     }
   },
   {
-    "role": "Member of the House of Assembly",
-    "organisation": "Parliament of Tasmania",
-    "category": "Politics, Campaigning & Party Operations",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Michelle_O'Byrne",
-      "https://www.parliament.tas.gov.au/resources/about-parliament/historyindex/members/obyrnem742",
-      "https://www.foreignminister.gov.au/minister/penny-wong/media-release/ambassador-gender-equality-0"
-    ],
-    "pollie_slug": "michelle-o-byrne",
-    "start_date": "2006-03-18",
-    "end_date": "2025-07-19",
-    "verification": {
-      "decision": "verified",
-      "by": "claude"
-    }
-  },
-  {
-    "role": "Parliamentary Secretary to the Premier",
-    "organisation": "Parliament of Tasmania",
-    "category": "Government, Public Administration & Civil Service",
-    "sources": ["https://en.wikipedia.org/wiki/Michelle_O'Byrne"],
-    "pollie_slug": "michelle-o-byrne",
-    "start_date": "2006-03-18",
-    "end_date": "2006-10-01",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "Role confirmed as her first state government position after election in March 2006, held until her first ministerial appointment in October 2006. The web archive source was inaccessible but the role is corroborated by web search results drawing from that archived page and Wikipedia."
-    }
-  },
-  {
-    "role": "Minister for Community Development",
-    "organisation": "Parliament of Tasmania",
-    "category": "Government, Public Administration & Civil Service",
-    "sources": ["https://en.wikipedia.org/wiki/Michelle_O'Byrne"],
-    "pollie_slug": "michelle-o-byrne",
-    "start_date": "2006-10-01",
-    "end_date": "2008-02-01",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "Role confirmed as October 2006 to February 2008 per multiple corroborating sources."
-    }
-  },
-  {
-    "role": "Minister for Environment, Parks, Heritage and the Arts",
-    "organisation": "Parliament of Tasmania",
-    "category": "Environment, Climate & Sustainability",
-    "sources": ["https://en.wikipedia.org/wiki/Michelle_O'Byrne"],
-    "pollie_slug": "michelle-o-byrne",
-    "start_date": "2008-02-01",
-    "end_date": "2010-03-20",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "Role confirmed from February 2008 until the 2010 state election."
-    }
-  },
-  {
-    "role": "Minister for Tourism",
-    "organisation": "Parliament of Tasmania",
-    "category": "Retail, Hospitality & Tourism",
-    "sources": ["https://en.wikipedia.org/wiki/Michelle_O'Byrne"],
-    "pollie_slug": "michelle-o-byrne",
-    "start_date": "2008-09-01",
-    "end_date": "2010-03-20",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "Role confirmed from September 2008 in the Bartlett Government until the 2010 state election."
-    }
-  },
-  {
-    "role": "Minister for Health, Children and Sport & Recreation",
-    "organisation": "Parliament of Tasmania",
-    "category": "Health, Medical & Aged Care",
-    "sources": ["https://en.wikipedia.org/wiki/Michelle_O'Byrne"],
-    "pollie_slug": "michelle-o-byrne",
-    "start_date": "2010-03-20",
-    "end_date": "2014-03-15",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "Role confirmed from after the 2010 election until Labor's defeat in the 2014 state election."
-    }
-  },
-  {
-    "role": "Deputy Leader of the Opposition",
-    "organisation": "Australian Labor Party (Tasmania)",
-    "category": "Politics, Campaigning & Party Operations",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Michelle_O'Byrne",
-      "https://www.parliament.tas.gov.au/resources/about-parliament/historyindex/members/obyrnem742"
-    ],
-    "pollie_slug": "michelle-o-byrne",
-    "start_date": "2014-04-03",
-    "end_date": "2021-06-17",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "Dates corrected per the Tasmanian Parliament's official history index, which records 3 April 2014 to 17 June 2021. The gig had slightly different dates (31 March and 15 May 2021)."
-    }
-  },
-  {
-    "role": "Speaker of the House of Assembly",
-    "organisation": "Parliament of Tasmania",
-    "category": "Government, Public Administration & Civil Service",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Michelle_O'Byrne",
-      "https://noosaonlinenews.com.au/tasmanian-speaker-and-long-time-labor-mp-michelle-obyrne-set-to-retire-from-parliament/",
-      "https://www.parliament.tas.gov.au/resources/about-parliament/historyindex/members/obyrnem742"
-    ],
-    "pollie_slug": "michelle-o-byrne",
-    "start_date": "2024-05-15",
-    "end_date": "2025-07-19",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "Start date corrected to 15 May 2024 per the Tasmanian Parliament's official history index. The gig had 14 May 2024."
-    }
-  },
-  {
-    "role": "Ambassador for Gender Equality",
-    "organisation": "Department of Foreign Affairs and Trade",
-    "category": "Diplomacy & International Relations",
-    "sources": [
-      "https://www.theindiansun.com.au/2025/08/18/michelle-obyrne-named-australias-new-ambassador-for-gender-equality/",
-      "https://www.theepochtimes.com/world/michelle-obyrne-named-australias-new-ambassador-for-gender-equality-5902535",
-      "https://en.wikipedia.org/wiki/Michelle_O'Byrne",
-      "https://www.foreignminister.gov.au/minister/penny-wong/media-release/ambassador-gender-equality-0",
-      "https://www.dfat.gov.au/about-us/our-people/homs/ambassador-for-gender-equality"
-    ],
-    "pollie_slug": "michelle-o-byrne",
-    "start_date": "2025-08-18",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "Appointment announced 18 August 2025 by Foreign Minister Penny Wong and Minister for Women Katy Gallagher. Confirmed by multiple sources including the official DFAT listing."
-    }
-  },
-  {
     "role": "Director of Community Engagement",
     "organisation": "University of Adelaide",
     "category": "Education, Academia & Research",
@@ -22247,7 +22117,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Michelle_O'Byrne",
       "https://www.parliament.tas.gov.au/resources/about-parliament/historyindex/members/obyrnem742",
-      "https://www.dfat.gov.au/about-us/our-people/homs/ambassador-for-gender-equality"
+      "https://www.dfat.gov.au/about-us/our-people/homs/ambassador-for-gender-equality",
+      "https://www.foreignminister.gov.au/minister/penny-wong/media-release/ambassador-gender-equality-0"
     ],
     "role_evidence": {
       "url": "https://www.dfat.gov.au/about-us/our-people/homs/ambassador-for-gender-equality",
@@ -22377,7 +22248,8 @@
     "category": "Government, Public Administration & Civil Service",
     "sources": [
       "https://en.wikipedia.org/wiki/Michelle_O'Byrne",
-      "https://www.parliament.tas.gov.au/resources/about-parliament/historyindex/members/obyrnem742"
+      "https://www.parliament.tas.gov.au/resources/about-parliament/historyindex/members/obyrnem742",
+      "https://noosaonlinenews.com.au/tasmanian-speaker-and-long-time-labor-mp-michelle-obyrne-set-to-retire-from-parliament/"
     ],
     "role_evidence": {
       "url": "https://www.parliament.tas.gov.au/resources/about-parliament/historyindex/members/obyrnem742",
@@ -22398,7 +22270,10 @@
     "category": "Diplomacy & International Relations",
     "sources": [
       "https://www.theindiansun.com.au/2025/08/18/michelle-obyrne-named-australias-new-ambassador-for-gender-equality/",
-      "https://www.dfat.gov.au/about-us/our-people/homs/ambassador-for-gender-equality"
+      "https://www.dfat.gov.au/about-us/our-people/homs/ambassador-for-gender-equality",
+      "https://www.theepochtimes.com/world/michelle-obyrne-named-australias-new-ambassador-for-gender-equality-5902535",
+      "https://en.wikipedia.org/wiki/Michelle_O'Byrne",
+      "https://www.foreignminister.gov.au/minister/penny-wong/media-release/ambassador-gender-equality-0"
     ],
     "role_evidence": {
       "url": "https://www.theindiansun.com.au/2025/08/18/michelle-obyrne-named-australias-new-ambassador-for-gender-equality/",
@@ -31563,7 +31438,10 @@
     "sources": [
       "https://www.businessnews.com.au/Person/Kelly-ODwyer",
       "https://www.hmccapital.com.au/investor-centre/?page=board-of-directors",
-      "https://barrenjoey.com/our-people-kelly-odwyer/"
+      "https://barrenjoey.com/our-people-kelly-odwyer/",
+      "https://www.hmccapital.com.au/investor-centre/asx-announcements/home-consortium-announces-board-changes/",
+      "https://australianpropertyjournal.com.au/2020/10/19/homeco-reveals-new-board",
+      "https://www.aicd.com.au/about-aicd/authors-speakers/n-t/kelly-odwyer.html"
     ],
     "role_evidence": {
       "url": "https://barrenjoey.com/our-people-kelly-odwyer/",
@@ -31584,7 +31462,8 @@
     "sources": [
       "https://au.linkedin.com/in/kelly-o-dwyer-b5872a38",
       "https://www.hmccapital.com.au/investment-strategies/real-estate/healthco-healthcare-wellness-reit/",
-      "https://www.themarketsdaily.com/2025/09/04/kelly-odwyer-buys-21658-shares-of-healthco-healthcare-and-wellness-reit-asxhcw-stock.html"
+      "https://www.themarketsdaily.com/2025/09/04/kelly-odwyer-buys-21658-shares-of-healthco-healthcare-and-wellness-reit-asxhcw-stock.html",
+      "https://www.aicd.com.au/about-aicd/authors-speakers/n-t/kelly-odwyer.html"
     ],
     "role_evidence": {
       "url": "https://www.hmccapital.com.au/investment-strategies/real-estate/healthco-healthcare-wellness-reit/",
@@ -31606,7 +31485,10 @@
       "https://barrenjoey.com/our-people-kelly-odwyer/",
       "https://www.businessnews.com.au/Person/Kelly-ODwyer",
       "https://au.linkedin.com/in/kelly-o-dwyer-b5872a38",
-      "https://announcements.asx.com.au/asxpdf/20260701/pdf/07177bkygsqg8t.pdf"
+      "https://announcements.asx.com.au/asxpdf/20260701/pdf/07177bkygsqg8t.pdf",
+      "https://en.wikipedia.org/wiki/Kelly_O%27Dwyer",
+      "https://www.financialstandard.com.au/news/o-dwyer-joins-barrenjoey-179330762",
+      "https://en.wikipedia.org/wiki/Barrenjoey_Capital_Partners"
     ],
     "role_evidence": {
       "url": "https://barrenjoey.com/our-people-kelly-odwyer/",
@@ -31630,7 +31512,9 @@
       "https://www.eqt.com.au/about-us/media-centre/news-items/press-releases/2021/kelly-odwyer-joins-equity-trustees-board",
       "https://www.businessnews.com.au/Person/Kelly-ODwyer",
       "https://www.ifa.com.au/news/29677-equity-trustees-faces-adviser-revolt-over-o-dwyer-appointment",
-      "https://web.archive.org/web/20240303224050/https://www.eqt.com.au/about-us/media-centre/news-items/press-releases/2021/kelly-odwyer-joins-equity-trustees-board"
+      "https://web.archive.org/web/20240303224050/https://www.eqt.com.au/about-us/media-centre/news-items/press-releases/2021/kelly-odwyer-joins-equity-trustees-board",
+      "https://www.adviservoice.com.au/2021/03/eqt-holdings-limited-board-appointment/",
+      "https://www.moneymanagement.com.au/news/people-products/eqt-appoints-kelly-odwyer-non-exec-director"
     ],
     "role_evidence": {
       "url": "https://web.archive.org/web/20240303224050/https://www.eqt.com.au/about-us/media-centre/news-items/press-releases/2021/kelly-odwyer-joins-equity-trustees-board",
@@ -31714,7 +31598,9 @@
     "category": "Education, Academia & Research",
     "sources": [
       "https://kellyodwyer.com.au/",
-      "https://web.archive.org/web/20250221143347/https://www.caulfieldgs.vic.edu.au/our-leadership/school-council/"
+      "https://web.archive.org/web/20250221143347/https://www.caulfieldgs.vic.edu.au/our-leadership/school-council/",
+      "https://www.aicd.com.au/about-aicd/authors-speakers/n-t/kelly-odwyer.html",
+      "https://acncpubfilesprodstorage.blob.core.windows.net/public/d6e60144-3aaf-e811-a962-000d3ad24a0d-7ce8effa-d6bc-4d26-b5f5-cf68b363aa83-Financial%20Report-96c19ed2-2650-f111-bec7-7ced8d33fe37-Caulfield_Grammar_School_FY2025.pdf"
     ],
     "role_evidence": {
       "url": "https://web.archive.org/web/20250221143347/https://www.caulfieldgs.vic.edu.au/our-leadership/school-council/",
@@ -56861,22 +56747,6 @@
     }
   },
   {
-    "role": "Managing Director",
-    "organisation": "Grandview Innovations Pty Ltd",
-    "category": "Professional Services & Management Consulting",
-    "sources": [
-      "https://www.linkedin.com/in/gavan-o-connor-56301b59/",
-      "https://au.linkedin.com/in/gavan-o-connor-56301b59",
-      "https://abr.business.gov.au/ABN/View?abn=90131199589"
-    ],
-    "pollie_slug": "gavan-o-connor",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "LinkedIn profile (gavan-o-connor-56301b59) title names him Managing Director of Grandview Innovations Pty Ltd; indexed profile content lists Federal Member for Corio, Shadow Minister for Agriculture and Monash study, matching the former MP and ruling out a namesake. ABN Lookup confirms Grandview Innovations Pty Ltd (ABN 90 131 199 589) as an active company at North Geelong (adjoining Corio), registered May 2008 shortly after he left parliament."
-    }
-  },
-  {
     "role": "Barrister",
     "organisation": "Inns of Court",
     "category": "Legal & Judicial",
@@ -57946,7 +57816,7 @@
     }
   },
   {
-    "role": "Adviser",
+    "role": "Founding Partner",
     "organisation": "Sayers Group",
     "category": "Professional Services & Management Consulting",
     "sources": [
@@ -57955,11 +57825,17 @@
       "https://www.aph.gov.au/DocumentStore.ashx?id=cb7ea63d-9fea-4a74-93ef-1346ddbccef1"
     ],
     "pollie_slug": "mathias-cormann",
-    "start_date": "2020-12-01",
+    "start_date": "2020-12",
     "verification": {
       "decision": "verified",
       "by": "claude",
-      "note": "Confirmed by Sayers Group's sworn answers to Questions on Notice from the Parliamentary Joint Committee on Corporations and Financial Services (aph.gov.au, published 3 July 2024): 'Mr Cormann agreed to join Sayers Group, then a start-up advisory and investment business... as a founding partner... Mr Cormann undertook a series of speaking engagements at client functions for the firm.' Equity allocated 31 December 2020; activities 'ceased prior to taking up his position with the OECD' (June 2021), consistent with the recorded start_date of 2020-12-01. Corroborated by two The Klaxon articles quoting Sayers Group's earlier response to a Senate inquiry. No source uses the literal word 'Adviser,' but all confirm a genuine, dated post-parliamentary working relationship consistent with the role tag."
+      "note": "Deciding page: Sayers Group's answers of 3 July 2024 to the Parliamentary Joint Committee on Corporations and Financial Services (aph.gov.au PDF, read in full with curl and a browser user agent; WebFetch gets a 403). It says he 'agreed to join Sayers Group ... as a founding partner', that he 'did not perform work for any specific clients or in relation to specific projects', and that he 'undertook a series of speaking engagements at client functions for the firm'. It answers 'No' to consulting or advisory work on any government agency contract. Nothing in it describes him as an adviser. Caveat on the corrected title: the same document says an employment contract 'was never executed as Mr Cormann was appointed OECD Secretary General', and The Klaxon quotes the firm's earlier response that equity was allocated 'in the anticipation that he may join Sayers Group as a Partner' and says he never became one. Founding partner is the only role the firm names, and he held equity 'on the same terms as other founding partners'. Dates: the equity was allocated on 31 December 2020 and The Klaxon quotes 'December 2020', so the recorded day of 1 December is unsupported and the start is reduced to the month. His activities 'ceased prior to taking up his position with the OECD' (1 June 2021); no page gives the exact date, so the end year of 2021 is inferred from that. He kept the equity until its return took effect on 25 October 2023. The Klaxon articles were read through WebFetch."
+    },
+    "end_date": "2021",
+    "role_evidence": {
+      "url": "https://www.aph.gov.au/DocumentStore.ashx?id=cb7ea63d-9fea-4a74-93ef-1346ddbccef1",
+      "quote": "Mr Cormann agreed to join Sayers Group, then a start-up advisory and investment business in the process of establishment as a founding partner, with the intention to keep working for the firm had the application to join the OECD been unsuccessful.",
+      "accessed": "2026-12-22"
     }
   },
   {
@@ -58666,131 +58542,6 @@
       "accessed": "2026-12-21"
     },
     "pollie_slug": "jann-mcfarlane"
-  },
-  {
-    "role": "Non-Executive Director",
-    "organisation": "Barrenjoey Capital Partners",
-    "category": "Financial Services and Banking",
-    "sources": [
-      "https://barrenjoey.com/our-people-kelly-odwyer/",
-      "https://en.wikipedia.org/wiki/Kelly_O%27Dwyer",
-      "https://www.financialstandard.com.au/news/o-dwyer-joins-barrenjoey-179330762",
-      "https://en.wikipedia.org/wiki/Barrenjoey_Capital_Partners"
-    ],
-    "pollie_slug": "kelly-o-dwyer",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "AICD's official bio confirms she is 'a non-executive director of ... Barrenjoey Capital Partners Group Holdings Pty Ltd'. Barrenjoey Capital Partners' Wikipedia article states 'In April 2021, former government minister Kelly O'Dwyer was added to the board of directors as the firm sought to raise female representation.' Financial Standard's article 'O'Dwyer joins Barrenjoey' is dated 13 Apr 2021, corroborating the April 2021 timing (this conflicts with Kelly O'Dwyer's own Wikipedia page, which states April 2022 — I judged the Barrenjoey-specific sources more reliable for this detail)."
-    },
-    "start_date": "2021-04-13"
-  },
-  {
-    "role": "Non-Executive Director",
-    "organisation": "Equity Trustees",
-    "category": "Financial Services and Banking",
-    "sources": [
-      "https://www.adviservoice.com.au/2021/03/eqt-holdings-limited-board-appointment/",
-      "https://www.moneymanagement.com.au/news/people-products/eqt-appoints-kelly-odwyer-non-exec-director",
-      "https://www.ifa.com.au/news/29677-equity-trustees-faces-adviser-revolt-over-o-dwyer-appointment"
-    ],
-    "pollie_slug": "kelly-o-dwyer",
-    "start_date": "2021-03-30",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "adviservoice.com.au confirms: 'EQT Holdings Limited (ASX: EQT) has announced the appointment of The Hon. Kelly O'Dwyer as a non-executive director to its Board,' dated 30 Mar 2021, matching the recorded start_date exactly."
-    }
-  },
-  {
-    "role": "Non-Executive Director",
-    "organisation": "HMC Capital",
-    "category": "Financial Services and Banking",
-    "sources": [
-      "https://www.hmccapital.com.au/investor-centre/asx-announcements/home-consortium-announces-board-changes/",
-      "https://australianpropertyjournal.com.au/2020/10/19/homeco-reveals-new-board",
-      "https://www.aicd.com.au/about-aicd/authors-speakers/n-t/kelly-odwyer.html"
-    ],
-    "pollie_slug": "kelly-o-dwyer",
-    "start_date": "2020-11-18",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "AICD bio confirms she is 'a non-executive director of HMC Capital (ASX:HMC).' Fresh search confirms she was elected at Home Consortium's AGM held 18 November 2020, matching the recorded start_date exactly."
-    }
-  },
-  {
-    "role": "Non-Executive Director",
-    "organisation": "HealthCo Healthcare and Wellness REIT",
-    "category": "Health, Medical & Aged Care",
-    "sources": [
-      "https://www.hmccapital.com.au/investment-strategies/real-estate/healthco-healthcare-wellness-reit/",
-      "https://www.aicd.com.au/about-aicd/authors-speakers/n-t/kelly-odwyer.html"
-    ],
-    "pollie_slug": "kelly-o-dwyer",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "HMC Capital's own site lists 'The Hon. Kelly O'Dwyer - Non-Executive Director'. AICD bio corroborates: 'non-executive director of ... HealthCo Healthcare and Wellness REIT (ASX:HCW)'."
-    }
-  },
-  {
-    "role": "Corporate Council Member",
-    "organisation": "European Australian Business Council",
-    "category": "Diplomacy & International Relations",
-    "sources": [
-      "https://www.aicd.com.au/about-aicd/authors-speakers/n-t/kelly-odwyer.html",
-      "https://www.eabc.com.au/about/corporate-council-members/"
-    ],
-    "pollie_slug": "kelly-o-dwyer",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "EABC's own official Corporate Council Members page lists 'Hon Kelly O'Dwyer' among members — a stronger, organisation-issued source than the AICD bio alone, which also corroborates the role."
-    }
-  },
-  {
-    "role": "School Council Member",
-    "organisation": "Caulfield Grammar School",
-    "category": "Education, Academia & Research",
-    "sources": [
-      "https://www.aicd.com.au/about-aicd/authors-speakers/n-t/kelly-odwyer.html",
-      "https://acncpubfilesprodstorage.blob.core.windows.net/public/d6e60144-3aaf-e811-a962-000d3ad24a0d-7ce8effa-d6bc-4d26-b5f5-cf68b363aa83-Financial%20Report-96c19ed2-2650-f111-bec7-7ced8d33fe37-Caulfield_Grammar_School_FY2025.pdf"
-    ],
-    "pollie_slug": "kelly-o-dwyer",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "Caulfield Grammar School's FY2025 Annual Report (filed with the ACNC) states: 'The School Council gratefully acknowledges the service of Hon Kelly O'Dwyer, who has concluded her tenure following a valued period of contribution since her appointment in 2019,' and lists her ceased 31 July 2025. AICD bio also corroborates."
-    },
-    "end_date": "2025-07-31"
-  },
-  {
-    "role": "Chair",
-    "organisation": "Queensland Alliance for Mental Health",
-    "category": "Health, Medical & Aged Care",
-    "sources": [
-      "https://www.qamh.org.au/wp-content/uploads/2025/08/QAMH-2024-Annual-Report-website-file.pdf",
-      "https://www.qamh.org.au/cathy-otoole/"
-    ],
-    "pollie_slug": "cathy-o-toole",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "Confirmed by QAMH's own 2024 Annual Report: section header 'Message from the Board Chair — Cathy O'Toole', and the board-member table lists 'Cathy O'Toole — Skills-Based Director — Chair of Board since November 2022'."
-    }
-  },
-  {
-    "role": "President",
-    "organisation": "Community Mental Health Australia",
-    "category": "Health, Medical & Aged Care",
-    "sources": ["https://cmha.org.au/tag/cathy-otoole/", "https://cmha.org.au/author/wp_user/"],
-    "pollie_slug": "cathy-o-toole",
-    "verification": {
-      "decision": "verified",
-      "by": "claude",
-      "note": "Confirmed by CMHA's own website (tag page): recent articles from June 2025 and October 2025 both quote her as 'Community Mental Health Australia (CMHA) President Cathy O'Toole'."
-    }
   },
   {
     "role": "Community Host (Conversation and Dialogue Events)",
@@ -63252,7 +63003,9 @@
       "https://cmha.org.au/our-board/",
       "https://cmha.org.au/1-in-7-australians-living-in-poverty/",
       "https://www.qamh.org.au/wp-content/uploads/2025/08/QAMH-Annual-Report-2023_website-issue.pdf",
-      "https://web.archive.org/web/20240115/https://cmha.org.au/about-us/cmha-board-or-people/"
+      "https://web.archive.org/web/20240115/https://cmha.org.au/about-us/cmha-board-or-people/",
+      "https://cmha.org.au/tag/cathy-otoole/",
+      "https://cmha.org.au/author/wp_user/"
     ],
     "pollie_slug": "cathy-otoole",
     "verification": {
@@ -66973,7 +66726,8 @@
     "category": "Diplomacy & International Relations",
     "sources": [
       "https://www.aicd.com.au/about-aicd/authors-speakers/n-t/kelly-odwyer.html",
-      "https://eabc.com.au/about/corporate-council-members/"
+      "https://eabc.com.au/about/corporate-council-members/",
+      "https://www.eabc.com.au/about/corporate-council-members/"
     ],
     "role_evidence": {
       "url": "https://www.aicd.com.au/about-aicd/authors-speakers/n-t/kelly-odwyer.html",
@@ -101564,7 +101318,10 @@
     "role": "Parliamentary Secretary to the Premier",
     "organisation": "Tasmanian Government",
     "category": "Government, Public Administration & Civil Service",
-    "sources": ["https://www.examiner.com.au/story/2085854/labor-michelle-obyrne/"],
+    "sources": [
+      "https://www.examiner.com.au/story/2085854/labor-michelle-obyrne/",
+      "https://en.wikipedia.org/wiki/Michelle_O'Byrne"
+    ],
     "role_evidence": {
       "url": "https://www.examiner.com.au/story/2085854/labor-michelle-obyrne/",
       "quote": "Michelle entered State Parliament as Labor Member for Bass on 18 March, 2006 and immediately became Parliamentary Secretary to the Premier.",
