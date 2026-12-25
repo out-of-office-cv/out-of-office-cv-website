@@ -48,10 +48,12 @@ const bys = [...new Set(events.map((e) => e.by))].toSorted();
   <nav class="years" aria-label="Activity by year">
     <span class="caps years-label">Year</span>
     <ul role="list">
-      {years.map((y) => <li>
-        <a href={y.href} aria-current={y.year === year ? "page" : undefined}>{y.year}</a>
-        <span class="year-count">{y.count.toLocaleString("en-AU")}</span>
-      </li>)}
+      {years.map((y) => (
+        <li>
+          <a href={y.href} aria-current={y.year === year ? "page" : undefined}>{y.year}</a>
+          <span class="year-count">{y.count.toLocaleString("en-AU")}</span>
+        </li>
+      ))}
     </ul>
   </nav>
   <ActivityFilters {actions} {bys} total={events.length} client:load />

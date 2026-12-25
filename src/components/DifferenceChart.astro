@@ -65,29 +65,35 @@ const rows = totals.map(({ category }) => {
           All
           <span class="n">{gigs(totalGigs)}</span>
         </th>
-        {matrix.columns.map((column) => <th role="columnheader" scope="col">
-          {column.name}
-          <span class="n">{gigs(column.total)}</span>
-        </th>)}
+        {matrix.columns.map((column) => (
+          <th role="columnheader" scope="col">
+            {column.name}
+            <span class="n">{gigs(column.total)}</span>
+          </th>
+        ))}
       </tr>
     </thead>
     <tbody role="rowgroup">
-      {rows.map((row) => <tr role="row">
-        <th role="rowheader" scope="row">{row.category}</th>
-        <td role="cell" class="overall">
-          <span class="track">
-            <span class="bar" style={`--size:${row.size}`} />
-          </span>
-          <span class="value">{row.share}</span>
-        </td>
-        {row.cells.map((cell) => <td role="cell" title={cell.title}>
-          <span class="zero" aria-hidden="true">
-            <span class:list={["bar", cell.side]} style={`--size:${cell.size}`} />
-            {cell.label && <span class:list={["label", cell.side]}>{cell.label}</span>}
-          </span>
-          <span class="visually-hidden">{cell.text}</span>
-        </td>)}
-      </tr>)}
+      {rows.map((row) => (
+        <tr role="row">
+          <th role="rowheader" scope="row">{row.category}</th>
+          <td role="cell" class="overall">
+            <span class="track">
+              <span class="bar" style={`--size:${row.size}`} />
+            </span>
+            <span class="value">{row.share}</span>
+          </td>
+          {row.cells.map((cell) => (
+            <td role="cell" title={cell.title}>
+              <span class="zero" aria-hidden="true">
+                <span class:list={["bar", cell.side]} style={`--size:${cell.size}`} />
+                {cell.label && <span class:list={["label", cell.side]}>{cell.label}</span>}
+              </span>
+              <span class="visually-hidden">{cell.text}</span>
+            </td>
+          ))}
+        </tr>
+      ))}
     </tbody>
   </table>
 </div>

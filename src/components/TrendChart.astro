@@ -20,23 +20,25 @@ const percent = (share: number, digits = 0) => `${(share * 100).toFixed(digits)}
 ---
 
 <ul class="trends" role="list">
-  {trends.map(({ category, shares }) => <li>
-    <span class="name">{category}</span>
-    <svg
-      viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
-      role="img"
-      aria-label={names.map((name, i) => `${name} ${percent(shares[i], 1)}`).join(", ")}
-    >
-      <line class="base" x1="0" x2={WIDTH} y1={y(0)} y2={y(0)} />
-      <polyline class="line" points={shares.map((share, i) => `${x(i)},${y(share)}`).join(" ")} />
-      <circle class="dot" cx={x(0)} cy={y(shares[0])} r="3" />
-      <circle class="dot end" cx={x(shares.length - 1)} cy={y(shares.at(-1)!)} r="4" />
-    </svg>
-    <span class="ends">
-      <span>{names[0]} <b>{percent(shares[0])}</b></span>
-      <span>{names.at(-1)} <b>{percent(shares.at(-1)!)}</b></span>
-    </span>
-  </li>)}
+  {trends.map(({ category, shares }) => (
+    <li>
+      <span class="name">{category}</span>
+      <svg
+        viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
+        role="img"
+        aria-label={names.map((name, i) => `${name} ${percent(shares[i], 1)}`).join(", ")}
+      >
+        <line class="base" x1="0" x2={WIDTH} y1={y(0)} y2={y(0)} />
+        <polyline class="line" points={shares.map((share, i) => `${x(i)},${y(share)}`).join(" ")} />
+        <circle class="dot" cx={x(0)} cy={y(shares[0])} r="3" />
+        <circle class="dot end" cx={x(shares.length - 1)} cy={y(shares.at(-1)!)} r="4" />
+      </svg>
+      <span class="ends">
+        <span>{names[0]} <b>{percent(shares[0])}</b></span>
+        <span>{names.at(-1)} <b>{percent(shares.at(-1)!)}</b></span>
+      </span>
+    </li>
+  ))}
 </ul>
 
 <style>

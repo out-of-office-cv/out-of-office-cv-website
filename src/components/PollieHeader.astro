@@ -19,16 +19,18 @@ const { name, division, state, party, house, leftOfficeDate, leftOfficeAgo, phot
 
 <header class="pollie-masthead">
   <div class="masthead-grid">
-    {photoUrl && <div class="portrait-frame">
-      <img
-        src={photoUrl}
-        alt={`Portrait of ${name}`}
-        width="144"
-        height="180"
-        class="portrait"
-        fetchpriority="high"
-      />
-    </div>}
+    {photoUrl && (
+      <div class="portrait-frame">
+        <img
+          src={photoUrl}
+          alt={`Portrait of ${name}`}
+          width="144"
+          height="180"
+          class="portrait"
+          fetchpriority="high"
+        />
+      </div>
+    )}
     <div class="info">
       <h1 class="pollie-name">{name}</h1>
       <div class="markers">
@@ -36,21 +38,25 @@ const { name, division, state, party, house, leftOfficeDate, leftOfficeAgo, phot
         <PollieBadge house={house}>{house === "senate" ? "Senator" : "MP"}</PollieBadge>
       </div>
       <dl class="meta">
-        {division && <div class="meta-row">
-          <dt class="caps">Electorate</dt>
-          <dd>{division}</dd>
-        </div>}
+        {division && (
+          <div class="meta-row">
+            <dt class="caps">Electorate</dt>
+            <dd>{division}</dd>
+          </div>
+        )}
         <div class="meta-row">
           <dt class="caps">State</dt>
           <dd>{state}</dd>
         </div>
-        {leftOfficeDate && <div class="meta-row">
-          <dt class="caps">Left office</dt>
-          <dd>
-            {leftOfficeDate}
-            <span class="meta-qualifier">({leftOfficeAgo})</span>
-          </dd>
-        </div>}
+        {leftOfficeDate && (
+          <div class="meta-row">
+            <dt class="caps">Left office</dt>
+            <dd>
+              {leftOfficeDate}
+              <span class="meta-qualifier">({leftOfficeAgo})</span>
+            </dd>
+          </div>
+        )}
       </dl>
     </div>
   </div>

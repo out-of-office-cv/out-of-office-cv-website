@@ -41,36 +41,40 @@ function getHostname(url: string): string {
     </p>
   ) : (
     <ol class="gig-list" role="list">
-      {sortedGigs.map((gig) => <li
-        class:list={["gig", gig.verification?.decision !== "verified" && "gig-unverified"]}
-      >
-        <div class="gig-headline">
-          <span class="gig-role">{gig.role}</span>
-          <span class="gig-at">at</span>
-          <span class="gig-org">{gig.organisation}</span>
-          {gig.verification?.decision !== "verified" && <span class="unverified-tag">
-            · unverified
-          </span>}
-        </div>
-        <div class="gig-meta">
-          <PollieBadge category>{gig.category}</PollieBadge>
-          {getDateRange(gig) && <span class="gig-dates">{getDateRange(gig)}</span>}
-        </div>
-        <div class="gig-sources">
-          <span class="caps sources-label">
-            {gig.sources.length === 1 ? "Source" : "Sources"}
-          </span>
-          <span class="sources-list">
-            {gig.sources.map((source, i) => <>
-              <a href={source} target="_blank" rel="noopener" class="source-link">
-                {getHostname(source)}
-                {gig.sources.length > 1 && <span class="visually-hidden">(source {i + 1})</span>}
-              </a>
-              {i < gig.sources.length - 1 && <span class="source-sep">·</span>}
-            </>)}
-          </span>
-        </div>
-      </li>)}
+      {sortedGigs.map((gig) => (
+        <li class:list={["gig", gig.verification?.decision !== "verified" && "gig-unverified"]}>
+          <div class="gig-headline">
+            <span class="gig-role">{gig.role}</span>
+            <span class="gig-at">at</span>
+            <span class="gig-org">{gig.organisation}</span>
+            {gig.verification?.decision !== "verified" && (
+              <span class="unverified-tag"> · unverified </span>
+            )}
+          </div>
+          <div class="gig-meta">
+            <PollieBadge category>{gig.category}</PollieBadge>
+            {getDateRange(gig) && <span class="gig-dates">{getDateRange(gig)}</span>}
+          </div>
+          <div class="gig-sources">
+            <span class="caps sources-label">
+              {gig.sources.length === 1 ? "Source" : "Sources"}
+            </span>
+            <span class="sources-list">
+              {gig.sources.map((source, i) => (
+                <>
+                  <a href={source} target="_blank" rel="noopener" class="source-link">
+                    {getHostname(source)}
+                    {gig.sources.length > 1 && (
+                      <span class="visually-hidden">(source {i + 1})</span>
+                    )}
+                  </a>
+                  {i < gig.sources.length - 1 && <span class="source-sep">·</span>}
+                </>
+              ))}
+            </span>
+          </div>
+        </li>
+      ))}
     </ol>
   )}
 </section>

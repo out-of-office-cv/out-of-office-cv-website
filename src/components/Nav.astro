@@ -16,9 +16,11 @@ const currentPath = Astro.url.pathname;
     </a>
     <nav aria-label="Primary">
       <ul class="nav-links">
-        {links.map(({ href, label }) => <li>
-          <a href={href} aria-current={currentPath === href ? "page" : undefined}>{label}</a>
-        </li>)}
+        {links.map(({ href, label }) => (
+          <li>
+            <a href={href} aria-current={currentPath === href ? "page" : undefined}>{label}</a>
+          </li>
+        ))}
       </ul>
     </nav>
   </div>

@@ -33,7 +33,7 @@
     "@astrojs/svelte": "^9.1.7",
     "@types/node": "^26.6.12",
     "astro": "^7.5.2",
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.98.0",
     "postcss-html": "^2.0.1",
     "remark-smartypants": "^3.1.0",

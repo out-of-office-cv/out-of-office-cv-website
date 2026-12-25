@@ -19,81 +19,84 @@ const initials = (name: string) =>
     .join("");
 ---
 
-{polliesByDecade.map((group, groupIndex) => <section
-  class="decade-section"
-  data-decade={group.decade}
->
-  <header class="decade-header">
-    <h2 class="decade-heading">{group.decade}</h2>
-    <span class="decade-count caps">
-      <span data-visible-count>{group.pollies.length}</span>
-      <span data-entry-label>{group.pollies.length === 1 ? "entry" : "entries"}</span>
-    </span>
-  </header>
-  <ol class="entry-list" role="list">
-    {group.pollies.map((pollie, i) => <li
-      class="entry"
-      data-slug={pollie.slug}
-      data-division={pollie.division}
-      data-state={pollie.state}
-      data-party={pollie.party.trim()}
-      data-house={pollie.house}
-    >
-      <a href={`/pollies/${pollie.slug}/`} class="entry-link">
-        {pollie.photoUrl ? (
-          <img
-            src={pollie.photoUrl}
-            alt=""
-            width="48"
-            height="60"
-            class="entry-portrait"
-            loading={groupIndex === 0 && i < EAGER_PORTRAITS ? "eager" : "lazy"}
-            decoding="async"
-            data-initials={initials(pollie.name)}
-          />
-        ) : (
-          <span class="entry-portrait entry-portrait-placeholder" aria-hidden="true">
-            {initials(pollie.name)}
-          </span>
-        )}
-        <div class="entry-body">
-          <span class="entry-name">{pollie.name}</span>
-          <span class="entry-meta">
-            <span class={`marker marker-${getPartyColour(pollie.party) ?? "default"}`}>
-              {pollie.party}
+{polliesByDecade.map((group, groupIndex) => (
+  <section class="decade-section" data-decade={group.decade}>
+    <header class="decade-header">
+      <h2 class="decade-heading">{group.decade}</h2>
+      <span class="decade-count caps">
+        <span data-visible-count>{group.pollies.length}</span>
+        <span data-entry-label>{group.pollies.length === 1 ? "entry" : "entries"}</span>
+      </span>
+    </header>
+    <ol class="entry-list" role="list">
+      {group.pollies.map((pollie, i) => (
+        <li
+          class="entry"
+          data-slug={pollie.slug}
+          data-division={pollie.division}
+          data-state={pollie.state}
+          data-party={pollie.party.trim()}
+          data-house={pollie.house}
+        >
+          <a href={`/pollies/${pollie.slug}/`} class="entry-link">
+            {pollie.photoUrl ? (
+              <img
+                src={pollie.photoUrl}
+                alt=""
+                width="48"
+                height="60"
+                class="entry-portrait"
+                loading={groupIndex === 0 && i < EAGER_PORTRAITS ? "eager" : "lazy"}
+                decoding="async"
+                data-initials={initials(pollie.name)}
+              />
+            ) : (
+              <span class="entry-portrait entry-portrait-placeholder" aria-hidden="true">
+                {initials(pollie.name)}
+              </span>
+            )}
+            <div class="entry-body">
+              <span class="entry-name">{pollie.name}</span>
+              <span class="entry-meta">
+                <span class={`marker marker-${getPartyColour(pollie.party) ?? "default"}`}>
+                  {pollie.party}
+                </span>
+                <span class={`marker marker-${pollie.house}`}>
+                  {pollie.house === "senate" ? "Senator" : "MP"}
+                </span>
+                <span class="entry-location">
+                  {[pollie.division, pollie.state].filter(Boolean).join(", ")}
+                </span>
+              </span>
+            </div>
+            <span class="entry-gigs">
+              {pollie.gigCount.verified > 0 && (
+                <span class="gig-count">
+                  <span class="gig-number">{pollie.gigCount.verified}</span>
+                  <span class="gig-label">{pollie.gigCount.verified === 1 ? "gig" : "gigs"}</span>
+                  {pollie.gigCount.unverified > 0 && (
+                    <span class="gig-plus"> + {pollie.gigCount.unverified} unverified </span>
+                  )}
+                </span>
+              )}
+              {pollie.gigCount.verified === 0 && pollie.gigCount.unverified > 0 && (
+                <span class="gig-count gig-count-unverified">
+                  <span class="gig-number">{pollie.gigCount.unverified}</span>
+                  <span class="gig-label">unverified</span>
+                </span>
+              )}
+              {pollie.gigCount.verified === 0 && pollie.gigCount.unverified === 0 && (
+                <span class="gig-count gig-count-empty">
+                  <span class="gig-label">—</span>
+                </span>
+              )}
             </span>
-            <span class={`marker marker-${pollie.house}`}>
-              {pollie.house === "senate" ? "Senator" : "MP"}
-            </span>
-            <span class="entry-location">
-              {[pollie.division, pollie.state].filter(Boolean).join(", ")}
-            </span>
-          </span>
-        </div>
-        <span class="entry-gigs">
-          {pollie.gigCount.verified > 0 && <span class="gig-count">
-            <span class="gig-number">{pollie.gigCount.verified}</span>
-            <span class="gig-label">{pollie.gigCount.verified === 1 ? "gig" : "gigs"}</span>
-            {pollie.gigCount.unverified > 0 && <span class="gig-plus">
-              + {pollie.gigCount.unverified} unverified
-            </span>}
-          </span>}
-          {pollie.gigCount.verified === 0 && pollie.gigCount.unverified > 0 && <span
-            class="gig-count gig-count-unverified"
-          >
-            <span class="gig-number">{pollie.gigCount.unverified}</span>
-            <span class="gig-label">unverified</span>
-          </span>}
-          {pollie.gigCount.verified === 0 && pollie.gigCount.unverified === 0 && <span
-            class="gig-count gig-count-empty"
-          >
-            <span class="gig-label">—</span>
-          </span>}
-        </span>
-      </a>
-    </li>)}
-  </ol>
-</section>)}
+          </a>
+        </li>
+      ))}
+    </ol>
+  </section>
+))}
 
 <script>
   // A portrait the APH no longer serves becomes the same initials placeholder

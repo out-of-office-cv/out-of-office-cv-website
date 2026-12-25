@@ -74,10 +74,12 @@ function fmtPct(p: number): string {
             </tr>
           </thead>
           <tbody>
-            {data.categoryTotals.map((row) => <tr>
-              <th scope="row">{row.category}</th>
-              <td>{row.count}</td>
-            </tr>)}
+            {data.categoryTotals.map((row) => (
+              <tr>
+                <th scope="row">{row.category}</th>
+                <td>{row.count}</td>
+              </tr>
+            ))}
           </tbody>
         </table>
       </div>
@@ -118,19 +120,25 @@ function fmtPct(p: number): string {
           <thead>
             <tr>
               <th scope="col">Category</th>
-              {partyMatrix.columns.map((col) => <th scope="col">{col.name}</th>)}
+              {partyMatrix.columns.map((col) => (
+                <th scope="col">{col.name}</th>
+              ))}
             </tr>
           </thead>
           <tbody>
-            {categoryOrder.map((cat) => <tr>
-              <th scope="row">{cat}</th>
-              {partyMatrix.columns.map((col) => {
-                const cell = partyMatrix.cell(cat, col.name);
-                return <td>
-                  {cell ? `${cell.count} (${fmtPct(cell.proportion)})` : "—"}
-                </td>;
-              })}
-            </tr>)}
+            {categoryOrder.map((cat) => (
+              <tr>
+                <th scope="row">{cat}</th>
+                {partyMatrix.columns.map((col) => {
+                  const cell = partyMatrix.cell(cat, col.name);
+                  return (
+                    <td>
+                      {cell ? `${cell.count} (${fmtPct(cell.proportion)})` : "—"}
+                    </td>
+                  );
+                })}
+              </tr>
+            ))}
           </tbody>
         </table>
       </div>
@@ -143,19 +151,25 @@ function fmtPct(p: number): string {
           <thead>
             <tr>
               <th scope="col">Category</th>
-              {decadeMatrix.columns.map((col) => <th scope="col">{col.name}</th>)}
+              {decadeMatrix.columns.map((col) => (
+                <th scope="col">{col.name}</th>
+              ))}
             </tr>
           </thead>
           <tbody>
-            {categoryOrder.map((cat) => <tr>
-              <th scope="row">{cat}</th>
-              {decadeMatrix.columns.map((col) => {
-                const cell = decadeMatrix.cell(cat, col.name);
-                return <td>
-                  {cell ? `${cell.count} (${fmtPct(cell.proportion)})` : "—"}
-                </td>;
-              })}
-            </tr>)}
+            {categoryOrder.map((cat) => (
+              <tr>
+                <th scope="row">{cat}</th>
+                {decadeMatrix.columns.map((col) => {
+                  const cell = decadeMatrix.cell(cat, col.name);
+                  return (
+                    <td>
+                      {cell ? `${cell.count} (${fmtPct(cell.proportion)})` : "—"}
+                    </td>
+                  );
+                })}
+              </tr>
+            ))}
           </tbody>
         </table>
       </div>
