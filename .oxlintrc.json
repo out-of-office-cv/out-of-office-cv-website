@@ -4,6 +4,7 @@
   "categories": {
     "correctness": "error"
   },
+  "options": { "typeAware": true },
   "ignorePatterns": ["dist/", ".astro/", ".worktrees/", ".vitepress/"],
   "overrides": [
     {

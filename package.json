@@ -34,7 +34,7 @@
     "@types/node": "^26.6.12",
     "astro": "^7.5.2",
     "oxfmt": "^0.84.0",
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.99.0",
     "postcss-html": "^2.0.1",
     "remark-smartypants": "^3.1.0",
     "stylelint": "^18.2.0",
@@ -42,6 +42,7 @@
     "stylelint-config-standard": "^41.1.0",
     "svelte": "^5.61.1",
     "svelte-check": "^4.8.1",
+    "tsrs": "^7.1.0",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
